@@ -184492,6 +184492,25 @@
           "letter_sent": true,
           "score": 0
         },
+        "8274523": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-11-28T19:15:29+00:00",
+          "job": {
+            "company": "Elastic",
+            "id": "8274523",
+            "location": "United States",
+            "posted_at": "2026-11-28T11:51:35-05:00",
+            "source": "greenhouse",
+            "title": "Senior Software Engineer - Serverless - Platform Control Plane",
+            "updated_at": "2026-11-28T11:51:35-05:00",
+            "url": "https://jobs.elastic.co/jobs?gh_jid=8274523&gh_jid=8274523"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:elastic:8274523"
+        },
         "8274546": {
           "alerted": true,
           "category": "Low priority",
@@ -188954,6 +188973,25 @@
           "score": 0,
           "tohuman_future": true,
           "tohuman_key": "greenhouse:elastic:8416659"
+        },
+        "8422866": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-11-28T19:15:29+00:00",
+          "job": {
+            "company": "Elastic",
+            "id": "8422866",
+            "location": "Canada",
+            "posted_at": "2026-11-28T11:51:33-05:00",
+            "source": "greenhouse",
+            "title": "Senior Software Developer - Serverless - Platform Control Plane",
+            "updated_at": "2026-11-28T11:51:33-05:00",
+            "url": "https://jobs.elastic.co/jobs?gh_jid=8422866&gh_jid=8422866"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:elastic:8422866"
         }
       },
       "started_at": "2026-11-04T04:15:02+00:00"
@@ -276467,6 +276505,25 @@
           "letter_sent": true,
           "score": 0
         },
+        "7780376": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-11-28T19:15:29+00:00",
+          "job": {
+            "company": "Okta",
+            "id": "7780376",
+            "location": "Bengaluru",
+            "posted_at": "2026-10-22T03:41:58-04:00",
+            "source": "greenhouse",
+            "title": "Senior Software Engineer - (Java & System design)",
+            "updated_at": "2026-11-28T10:37:07-05:00",
+            "url": "https://www.okta.com/company/careers/opportunity/7780376?gh_jid=7780376"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:okta:7780376"
+        },
         "7780488": {
           "alerted": true,
           "category": "Low priority",
@@ -284966,6 +285023,25 @@
           "score": 0,
           "tohuman_future": true,
           "tohuman_key": "greenhouse:okta:8411579"
+        },
+        "8411945": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-11-28T19:15:29+00:00",
+          "job": {
+            "company": "Okta",
+            "id": "8411945",
+            "location": "Bengaluru",
+            "posted_at": "2026-11-26T03:13:45-05:00",
+            "source": "greenhouse",
+            "title": "Sr. Director, Finance, Legal & People Business Systems",
+            "updated_at": "2026-11-28T12:03:56-05:00",
+            "url": "https://www.okta.com/company/careers/opportunity/8411945?gh_jid=8411945"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:okta:8411945"
         },
         "8415766": {
           "alerted": true,
