@@ -339907,6 +339907,25 @@
           "letter_sent": true,
           "score": 0
         },
+        "7423809": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-11-29T07:57:38+00:00",
+          "job": {
+            "company": "Samsara",
+            "id": "7423809",
+            "location": "Remote - US",
+            "posted_at": "2025-12-02T12:12:45-05:00",
+            "source": "greenhouse",
+            "title": "Enterprise Core Account Executive - Public Sector",
+            "updated_at": "2026-11-29T01:00:06-05:00",
+            "url": "https://www.samsara.com/company/careers/roles/7423809?gh_jid=7423809"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:samsara:7423809"
+        },
         "7431070": {
           "alerted": true,
           "category": "Low priority",
@@ -342635,6 +342654,25 @@
           "letter_sent": true,
           "score": 0
         },
+        "8202839": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-11-29T07:57:38+00:00",
+          "job": {
+            "company": "Samsara",
+            "id": "8202839",
+            "location": "Remote - US",
+            "posted_at": "2026-09-25T13:41:01-04:00",
+            "source": "greenhouse",
+            "title": "Specialist Seller - Tracking Label - Select Enterprise",
+            "updated_at": "2026-11-29T01:00:06-05:00",
+            "url": "https://www.samsara.com/company/careers/roles/8202839?gh_jid=8202839"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:samsara:8202839"
+        },
         "8202872": {
           "alerted": true,
           "category": "Low priority",
@@ -342702,6 +342740,44 @@
           },
           "letter_sent": true,
           "score": 0
+        },
+        "8205120": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-11-29T07:57:38+00:00",
+          "job": {
+            "company": "Samsara",
+            "id": "8205120",
+            "location": "Remote - DC; Remote - FL; Remote - US",
+            "posted_at": "2026-09-15T16:03:47-04:00",
+            "source": "greenhouse",
+            "title": "Mid-Market Account Executive - Public Sector  (Southeast)",
+            "updated_at": "2026-11-29T01:00:06-05:00",
+            "url": "https://www.samsara.com/company/careers/roles/8205120?gh_jid=8205120"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:samsara:8205120"
+        },
+        "8205132": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-11-29T07:57:38+00:00",
+          "job": {
+            "company": "Samsara",
+            "id": "8205132",
+            "location": "Remote - CT; Remote - NY; Remote - PA; Remote - US",
+            "posted_at": "2026-09-15T16:08:37-04:00",
+            "source": "greenhouse",
+            "title": "Mid-Market Account Executive - Public Sector  (Northeast)",
+            "updated_at": "2026-11-29T01:00:06-05:00",
+            "url": "https://www.samsara.com/company/careers/roles/8205132?gh_jid=8205132"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:samsara:8205132"
         },
         "8205139": {
           "alerted": true,
