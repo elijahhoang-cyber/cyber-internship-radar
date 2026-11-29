@@ -135992,6 +135992,25 @@
           "tohuman_future": true,
           "tohuman_key": "greenhouse:coinbase:8406680"
         },
+        "8407169": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-11-29T00:41:08+00:00",
+          "job": {
+            "company": "Coinbase",
+            "id": "8407169",
+            "location": "Remote - USA",
+            "posted_at": "2026-11-28T18:52:19-05:00",
+            "source": "greenhouse",
+            "title": "Senior Product Designer",
+            "updated_at": "2026-11-28T18:52:19-05:00",
+            "url": "https://www.coinbase.com/careers/positions/8407169?gh_jid=8407169"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:coinbase:8407169"
+        },
         "8411576": {
           "alerted": true,
           "category": "Low priority",
@@ -184530,6 +184549,25 @@
           "tohuman_future": true,
           "tohuman_key": "greenhouse:elastic:8274546"
         },
+        "8274558": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-11-29T00:41:08+00:00",
+          "job": {
+            "company": "Elastic",
+            "id": "8274558",
+            "location": "United Kingdom",
+            "posted_at": "2026-11-28T14:29:16-05:00",
+            "source": "greenhouse",
+            "title": "Senior Software Engineer - Serverless - Platform Control Plane",
+            "updated_at": "2026-11-28T14:29:16-05:00",
+            "url": "https://jobs.elastic.co/jobs?gh_jid=8274558&gh_jid=8274558"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:elastic:8274558"
+        },
         "8276131": {
           "alerted": true,
           "category": "Low priority",
@@ -188992,6 +189030,82 @@
           "score": 0,
           "tohuman_future": true,
           "tohuman_key": "greenhouse:elastic:8422866"
+        },
+        "8423008": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-11-29T00:41:08+00:00",
+          "job": {
+            "company": "Elastic",
+            "id": "8423008",
+            "location": "Ireland",
+            "posted_at": "2026-11-28T14:29:18-05:00",
+            "source": "greenhouse",
+            "title": "Senior Software Engineer - Serverless - Platform Control Plane",
+            "updated_at": "2026-11-28T14:29:18-05:00",
+            "url": "https://jobs.elastic.co/jobs?gh_jid=8423008&gh_jid=8423008"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:elastic:8423008"
+        },
+        "8423009": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-11-29T00:41:08+00:00",
+          "job": {
+            "company": "Elastic",
+            "id": "8423009",
+            "location": "Spain",
+            "posted_at": "2026-11-28T14:29:20-05:00",
+            "source": "greenhouse",
+            "title": "Senior Software Engineer - Serverless - Platform Control Plane",
+            "updated_at": "2026-11-28T14:29:20-05:00",
+            "url": "https://jobs.elastic.co/jobs?gh_jid=8423009&gh_jid=8423009"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:elastic:8423009"
+        },
+        "8423010": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-11-29T00:41:08+00:00",
+          "job": {
+            "company": "Elastic",
+            "id": "8423010",
+            "location": "Portugal",
+            "posted_at": "2026-11-28T14:29:23-05:00",
+            "source": "greenhouse",
+            "title": "Senior Software Engineer - Serverless - Platform Control Plane",
+            "updated_at": "2026-11-28T14:29:23-05:00",
+            "url": "https://jobs.elastic.co/jobs?gh_jid=8423010&gh_jid=8423010"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:elastic:8423010"
+        },
+        "8423011": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-11-29T00:41:08+00:00",
+          "job": {
+            "company": "Elastic",
+            "id": "8423011",
+            "location": "Greece",
+            "posted_at": "2026-11-28T14:29:25-05:00",
+            "source": "greenhouse",
+            "title": "Senior Software Engineer - Serverless - Platform Control Plane",
+            "updated_at": "2026-11-28T14:29:25-05:00",
+            "url": "https://jobs.elastic.co/jobs?gh_jid=8423011&gh_jid=8423011"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:elastic:8423011"
         }
       },
       "started_at": "2026-11-04T04:15:02+00:00"
