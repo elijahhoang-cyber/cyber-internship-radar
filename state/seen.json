@@ -337898,6 +337898,25 @@
           "tohuman_future": true,
           "tohuman_key": "greenhouse:rubrik:8366954"
         },
+        "8366991": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-11-29T16:44:32+00:00",
+          "job": {
+            "company": "Rubrik Job Board",
+            "id": "8366991",
+            "location": "Germany, Remote",
+            "posted_at": "2026-11-24T07:06:38-05:00",
+            "source": "greenhouse",
+            "title": "Account Executive, Product Sales Specialist (Unstructured Data) - DACH ",
+            "updated_at": "2026-11-29T09:08:28-05:00",
+            "url": "https://www.rubrik.com/company/careers/departments/job.8366991?gh_jid=8366991"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:rubrik:8366991"
+        },
         "8367390": {
           "alerted": true,
           "category": "Low priority",
