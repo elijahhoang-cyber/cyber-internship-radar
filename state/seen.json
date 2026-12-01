@@ -586890,8 +586890,9 @@
         "input_words": 260,
         "month": "2026-12",
         "notified": false,
+        "output_words": 254,
         "reserved_words": 370,
-        "status": "attempted"
+        "status": "verified"
       },
       "lever:zoox:f35b2447-360f-4945-8ae8-16870e8d7558": {
         "delivered": "original",
