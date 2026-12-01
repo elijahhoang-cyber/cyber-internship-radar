@@ -258261,7 +258261,7 @@
             "updated_at": "2026-12-01T14:09:32-05:00",
             "url": "https://lucidmotors.com/careers/search/5290758007?gh_jid=5290758007"
           },
-          "letter_sent": false,
+          "letter_sent": true,
           "score": 90,
           "tohuman_future": true,
           "tohuman_key": "greenhouse:lucidmotors:5290758007"
@@ -323152,7 +323152,7 @@
             "updated_at": "2026-12-01T03:00:34-05:00",
             "url": "https://boards.greenhouse.io/robinhood/jobs/8383411?t=gh_src=&gh_jid=8383411"
           },
-          "letter_sent": false,
+          "letter_sent": true,
           "score": 88,
           "tohuman_future": true,
           "tohuman_key": "greenhouse:robinhood:8383411"
@@ -586860,9 +586860,10 @@
         "status": "rejected"
       },
       "greenhouse:lucidmotors:5290758007": {
+        "delivered": "humanized",
         "input_words": 249,
         "month": "2026-12",
-        "notified": false,
+        "notified": true,
         "output_words": 247,
         "reserved_words": 370,
         "status": "verified"
@@ -586887,9 +586888,10 @@
         "status": "rejected"
       },
       "greenhouse:robinhood:8383411": {
+        "delivered": "humanized",
         "input_words": 260,
         "month": "2026-12",
-        "notified": false,
+        "notified": true,
         "output_words": 254,
         "reserved_words": 370,
         "status": "verified"
