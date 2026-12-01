@@ -586863,8 +586863,9 @@
         "input_words": 249,
         "month": "2026-12",
         "notified": false,
+        "output_words": 247,
         "reserved_words": 370,
-        "status": "attempted"
+        "status": "verified"
       },
       "greenhouse:lucidmotors:5290780007": {
         "delivered": "humanized",
@@ -586886,8 +586887,11 @@
         "status": "rejected"
       },
       "greenhouse:robinhood:8383411": {
+        "input_words": 260,
+        "month": "2026-12",
         "notified": false,
-        "status": "queued"
+        "reserved_words": 370,
+        "status": "attempted"
       },
       "lever:zoox:f35b2447-360f-4945-8ae8-16870e8d7558": {
         "delivered": "original",
@@ -586904,7 +586908,7 @@
         "reserved_words": 1480
       },
       "2026-12": {
-        "reserved_words": 370
+        "reserved_words": 740
       }
     },
     "version": 1
