@@ -44831,6 +44831,25 @@
           "letter_sent": true,
           "score": 0
         },
+        "ec3d3b54-226c-450f-ac0a-842126d91309": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-06T22:55:50+00:00",
+          "job": {
+            "company": "harvey",
+            "id": "ec3d3b54-226c-450f-ac0a-842126d91309",
+            "intern_type": false,
+            "location": "New York",
+            "posted_at": "2026-12-06T20:53:35.045+00:00",
+            "source": "ashby",
+            "title": "GTM Product Enablement Manager",
+            "url": "https://jobs.ashbyhq.com/harvey/ec3d3b54-226c-450f-ac0a-842126d91309"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "ashby:harvey:ec3d3b54-226c-450f-ac0a-842126d91309"
+        },
         "ecfc45be-fc15-4c16-a419-509c998b6c80": {
           "alerted": true,
           "category": "Low priority",
@@ -346754,6 +346773,25 @@
           "tohuman_future": true,
           "tohuman_key": "greenhouse:roblox:8439436"
         },
+        "8440678": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-06T22:55:50+00:00",
+          "job": {
+            "company": "Roblox",
+            "id": "8440678",
+            "location": "San Mateo, CA, United States",
+            "posted_at": "2026-12-06T12:17:51-05:00",
+            "source": "greenhouse",
+            "title": "Senior Network Engineer, Backbone/ Edge Network",
+            "updated_at": "2026-12-06T12:17:51-05:00",
+            "url": "https://careers.roblox.com/jobs/8440678?gh_jid=8440678"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:roblox:8440678"
+        },
         "8443420": {
           "alerted": true,
           "category": "Low priority",
@@ -346810,6 +346848,25 @@
           "score": 0,
           "tohuman_future": true,
           "tohuman_key": "greenhouse:roblox:8447898"
+        },
+        "8448466": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-06T22:55:50+00:00",
+          "job": {
+            "company": "Roblox",
+            "id": "8448466",
+            "location": "Ashburn, Virginia, United States",
+            "posted_at": "2026-12-06T12:17:54-05:00",
+            "source": "greenhouse",
+            "title": "Senior Network Engineer, Backbone/ Edge Network",
+            "updated_at": "2026-12-06T12:17:54-05:00",
+            "url": "https://careers.roblox.com/jobs/8448466?gh_jid=8448466"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:roblox:8448466"
         }
       },
       "started_at": "2026-11-04T04:15:02+00:00"
@@ -360093,6 +360150,25 @@
           "score": 0,
           "tohuman_future": true,
           "tohuman_key": "greenhouse:rocketlab:8218948003"
+        },
+        "8219003003": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-06T22:55:50+00:00",
+          "job": {
+            "company": "Rocket Lab Corporation",
+            "id": "8219003003",
+            "location": "Auckland, NZ",
+            "posted_at": "2026-12-06T14:14:45-05:00",
+            "source": "greenhouse",
+            "title": "Senior HITL Engineer",
+            "updated_at": "2026-12-06T14:14:45-05:00",
+            "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8219003003"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:rocketlab:8219003003"
         },
         "8219680003": {
           "alerted": true,
@@ -453249,6 +453325,25 @@
           "tohuman_future": true,
           "tohuman_key": "greenhouse:spacex:8967870002"
         },
+        "8967878002": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-06T22:55:50+00:00",
+          "job": {
+            "company": "SpaceX",
+            "id": "8967878002",
+            "location": "Bastrop, TX",
+            "posted_at": "2026-12-06T17:25:06-05:00",
+            "source": "greenhouse",
+            "title": "Manager, Gateway Electronics Engineering (Starlink)",
+            "updated_at": "2026-12-06T17:25:06-05:00",
+            "url": "https://boards.greenhouse.io/spacex/jobs/8967878002?gh_jid=8967878002"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:spacex:8967878002"
+        },
         "8967880002": {
           "alerted": true,
           "category": "Low priority",
@@ -522931,6 +523026,25 @@
           "score": 0,
           "tohuman_future": true,
           "tohuman_key": "greenhouse:zscaler:5316333007"
+        },
+        "5316686007": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-06T22:55:50+00:00",
+          "job": {
+            "company": "Zscaler",
+            "id": "5316686007",
+            "location": "Remote - Arizona, USA",
+            "posted_at": "2026-12-06T12:47:01-05:00",
+            "source": "greenhouse",
+            "title": "Sales Account Executive - Majors",
+            "updated_at": "2026-12-06T12:47:01-05:00",
+            "url": "https://job-boards.greenhouse.io/zscaler/jobs/5316686007"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:zscaler:5316686007"
         }
       },
       "started_at": "2026-11-04T04:15:02+00:00"
@@ -579803,6 +579917,25 @@
           "score": 0,
           "tohuman_future": true,
           "tohuman_key": "workday:capitalone.wd12.Capital_One:/job/McLean-VA/Data-Engineer-4_R1005697-1"
+        },
+        "/job/McLean-VA/Data-Engineer-5--Global-Payment-Network_R1007036-1": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-06T22:55:50+00:00",
+          "job": {
+            "company": "Capital One",
+            "employment_type": "",
+            "id": "/job/McLean-VA/Data-Engineer-5--Global-Payment-Network_R1007036-1",
+            "location": "McLean, VA",
+            "posted_at": "",
+            "source": "workday",
+            "title": "Data Engineer 5, Global Payment Network",
+            "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Data-Engineer-5--Global-Payment-Network_R1007036-1"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "workday:capitalone.wd12.Capital_One:/job/McLean-VA/Data-Engineer-5--Global-Payment-Network_R1007036-1"
         },
         "/job/McLean-VA/Data-Engineer-5--Marketing-and-Messaging--Enterprise-Platform-Technology-_R1003880-1": {
           "alerted": true,
