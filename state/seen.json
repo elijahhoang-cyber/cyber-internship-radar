@@ -130640,6 +130640,25 @@
           "letter_sent": true,
           "score": 0
         },
+        "8143252": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-06T16:38:04+00:00",
+          "job": {
+            "company": "Cloudflare",
+            "id": "8143252",
+            "location": "Hybrid",
+            "posted_at": "2026-08-20T20:33:55-04:00",
+            "source": "greenhouse",
+            "title": "Business Development Representative (Cantonese Speaking)",
+            "updated_at": "2026-12-06T09:03:12-05:00",
+            "url": "https://boards.greenhouse.io/cloudflare/jobs/8143252?gh_jid=8143252"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:cloudflare:8143252"
+        },
         "8143511": {
           "alerted": true,
           "category": "Low priority",
@@ -137602,6 +137621,25 @@
           "score": 0,
           "tohuman_future": true,
           "tohuman_key": "greenhouse:cloudflare:8386814"
+        },
+        "8387744": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-06T16:38:04+00:00",
+          "job": {
+            "company": "Cloudflare",
+            "id": "8387744",
+            "location": "Hybrid",
+            "posted_at": "2026-12-06T09:12:00-05:00",
+            "source": "greenhouse",
+            "title": "Manager, Customer Engineering (China)",
+            "updated_at": "2026-12-06T09:12:00-05:00",
+            "url": "https://boards.greenhouse.io/cloudflare/jobs/8387744?gh_jid=8387744"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:cloudflare:8387744"
         },
         "8391880": {
           "alerted": true,
@@ -272386,6 +272424,82 @@
           "tohuman_future": true,
           "tohuman_key": "greenhouse:lucidmotors:5299617007"
         },
+        "5299651007": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-06T16:38:04+00:00",
+          "job": {
+            "company": "Lucid Motors",
+            "id": "5299651007",
+            "location": "Saudi Arabia",
+            "posted_at": "2026-12-06T07:35:51-05:00",
+            "source": "greenhouse",
+            "title": "Joining Quality Technician",
+            "updated_at": "2026-12-06T07:35:51-05:00",
+            "url": "https://lucidmotors.com/careers/search/5299651007?gh_jid=5299651007"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:lucidmotors:5299651007"
+        },
+        "5299759007": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-06T16:38:04+00:00",
+          "job": {
+            "company": "Lucid Motors",
+            "id": "5299759007",
+            "location": "Saudi Arabia",
+            "posted_at": "2026-12-06T07:47:11-05:00",
+            "source": "greenhouse",
+            "title": "Process Engineer",
+            "updated_at": "2026-12-06T07:47:11-05:00",
+            "url": "https://lucidmotors.com/careers/search/5299759007?gh_jid=5299759007"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:lucidmotors:5299759007"
+        },
+        "5299781007": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-06T16:38:04+00:00",
+          "job": {
+            "company": "Lucid Motors",
+            "id": "5299781007",
+            "location": "Saudi Arabia",
+            "posted_at": "2026-12-06T07:47:26-05:00",
+            "source": "greenhouse",
+            "title": "Sr. Maintenance Technician",
+            "updated_at": "2026-12-06T07:47:26-05:00",
+            "url": "https://lucidmotors.com/careers/search/5299781007?gh_jid=5299781007"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:lucidmotors:5299781007"
+        },
+        "5299942007": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-06T16:38:04+00:00",
+          "job": {
+            "company": "Lucid Motors",
+            "id": "5299942007",
+            "location": "King Abdullah Economic City, 02",
+            "posted_at": "2026-12-06T08:45:42-05:00",
+            "source": "greenhouse",
+            "title": "Production Supervisor",
+            "updated_at": "2026-12-06T08:45:42-05:00",
+            "url": "https://lucidmotors.com/careers/search/5299942007?gh_jid=5299942007"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:lucidmotors:5299942007"
+        },
         "5300585007": {
           "alerted": true,
           "category": "Low priority",
@@ -310750,6 +310864,25 @@
           "score": 0,
           "tohuman_future": true,
           "tohuman_key": "greenhouse:orcasecurity:6272302004"
+        },
+        "6277373004": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-06T16:38:04+00:00",
+          "job": {
+            "company": "Orca Security",
+            "id": "6277373004",
+            "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+            "posted_at": "2026-12-06T10:20:18-05:00",
+            "source": "greenhouse",
+            "title": "Senior Information Security Engineer",
+            "updated_at": "2026-12-06T10:20:18-05:00",
+            "url": "https://orca.security/about/careers/6277373004?gh_jid=6277373004"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:orcasecurity:6277373004"
         }
       },
       "started_at": "2026-11-04T04:15:02+00:00"
