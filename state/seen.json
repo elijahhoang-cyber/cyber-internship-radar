@@ -579003,6 +579003,25 @@
           "letter_sent": true,
           "score": 0
         },
+        "/job/McLean-VA/Cloud-Engineer--Multi-Cloud-Architecture-Patterns----CORE-Technologies_R1006944-1": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-06T07:48:18+00:00",
+          "job": {
+            "company": "Capital One",
+            "employment_type": "",
+            "id": "/job/McLean-VA/Cloud-Engineer--Multi-Cloud-Architecture-Patterns----CORE-Technologies_R1006944-1",
+            "location": "McLean, VA",
+            "posted_at": "",
+            "source": "workday",
+            "title": "Cloud Engineer (Multi-Cloud Architecture Patterns) - CORE Technologies",
+            "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Cloud-Engineer--Multi-Cloud-Architecture-Patterns----CORE-Technologies_R1006944-1"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "workday:capitalone.wd12.Capital_One:/job/McLean-VA/Cloud-Engineer--Multi-Cloud-Architecture-Patterns----CORE-Technologies_R1006944-1"
+        },
         "/job/McLean-VA/Cloud-Engineer-4_R1006338-1": {
           "alerted": true,
           "category": "Low priority",
@@ -608891,6 +608910,25 @@
           },
           "letter_sent": true,
           "score": 0
+        },
+        "/job/Plano-TX/Full-stack-Engineer-4---CORE-Technology--Python--DynamoDB-_R1006397-1": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-06T07:48:18+00:00",
+          "job": {
+            "company": "Capital One",
+            "employment_type": "",
+            "id": "/job/Plano-TX/Full-stack-Engineer-4---CORE-Technology--Python--DynamoDB-_R1006397-1",
+            "location": "3 Locations",
+            "posted_at": "",
+            "source": "workday",
+            "title": "Full-stack Engineer 4 - CORE Technology (Python, DynamoDB)",
+            "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Plano-TX/Full-stack-Engineer-4---CORE-Technology--Python--DynamoDB-_R1006397-1"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "workday:capitalone.wd12.Capital_One:/job/Plano-TX/Full-stack-Engineer-4---CORE-Technology--Python--DynamoDB-_R1006397-1"
         },
         "/job/Plano-TX/Full-stack-Engineer-4--Cloud-Native--Microservices---AWS----Enterprise-Platforms-Technology-_R1002118-1": {
           "alerted": true,
