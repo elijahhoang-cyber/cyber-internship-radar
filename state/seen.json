@@ -37356,6 +37356,25 @@
           "letter_sent": true,
           "score": 0
         },
+        "17c2e1da-6d41-42b8-80c6-3043685209ee": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-07T03:57:52+00:00",
+          "job": {
+            "company": "harvey",
+            "id": "17c2e1da-6d41-42b8-80c6-3043685209ee",
+            "intern_type": false,
+            "location": "New York",
+            "posted_at": "2026-12-07T01:44:04.145+00:00",
+            "source": "ashby",
+            "title": "Staff Product Security Engineer",
+            "url": "https://jobs.ashbyhq.com/harvey/17c2e1da-6d41-42b8-80c6-3043685209ee"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "ashby:harvey:17c2e1da-6d41-42b8-80c6-3043685209ee"
+        },
         "18454695-e72d-40a5-a6c1-99677ef516ad": {
           "alerted": true,
           "category": "Low priority",
@@ -44650,6 +44669,25 @@
           },
           "letter_sent": true,
           "score": 0
+        },
+        "e791e8a0-10dc-4f6e-bcbd-8945c6884ed3": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-07T03:57:52+00:00",
+          "job": {
+            "company": "harvey",
+            "id": "e791e8a0-10dc-4f6e-bcbd-8945c6884ed3",
+            "intern_type": false,
+            "location": "New York",
+            "posted_at": "2026-12-06T23:32:30.353+00:00",
+            "source": "ashby",
+            "title": "Senior Product Security Engineer",
+            "url": "https://jobs.ashbyhq.com/harvey/e791e8a0-10dc-4f6e-bcbd-8945c6884ed3"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "ashby:harvey:e791e8a0-10dc-4f6e-bcbd-8945c6884ed3"
         },
         "e8696182-927b-4a66-a058-be39ab583e7b": {
           "alerted": true,
@@ -237862,6 +237900,25 @@
           "tohuman_future": true,
           "tohuman_key": "greenhouse:huntress:8194763003"
         },
+        "8194853003": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-07T03:57:52+00:00",
+          "job": {
+            "company": "Huntress Labs",
+            "id": "8194853003",
+            "location": "Australia",
+            "posted_at": "2026-12-06T19:40:49-05:00",
+            "source": "greenhouse",
+            "title": "Community Field Strategist",
+            "updated_at": "2026-12-06T19:40:49-05:00",
+            "url": "https://job-boards.greenhouse.io/huntress/jobs/8194853003"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:huntress:8194853003"
+        },
         "8195999003": {
           "alerted": true,
           "category": "Low priority",
@@ -307446,6 +307503,25 @@
           "tohuman_future": true,
           "tohuman_key": "greenhouse:okta:8433252"
         },
+        "8437968": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-07T03:57:52+00:00",
+          "job": {
+            "company": "Okta",
+            "id": "8437968",
+            "location": "Tokyo",
+            "posted_at": "2026-12-06T21:43:09-05:00",
+            "source": "greenhouse",
+            "title": "Enterprise Account Executive",
+            "updated_at": "2026-12-06T21:43:09-05:00",
+            "url": "https://www.okta.com/company/careers/opportunity/8437968?gh_jid=8437968"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:okta:8437968"
+        },
         "8438710": {
           "alerted": true,
           "category": "Low priority",
@@ -362335,6 +362411,25 @@
           "letter_sent": true,
           "score": 0
         },
+        "8223472": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-07T03:57:52+00:00",
+          "job": {
+            "company": "Rubrik Job Board",
+            "id": "8223472",
+            "location": "Mumbai, India",
+            "posted_at": "2026-12-06T22:27:20-05:00",
+            "source": "greenhouse",
+            "title": "Regional Director/Sales Leader, West (India)",
+            "updated_at": "2026-12-06T22:32:09-05:00",
+            "url": "https://www.rubrik.com/company/careers/departments/job.8223472?gh_jid=8223472"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:rubrik:8223472"
+        },
         "8223496": {
           "alerted": true,
           "category": "Low priority",
@@ -366267,6 +366362,25 @@
           "score": 0,
           "tohuman_future": true,
           "tohuman_key": "greenhouse:rubrik:8415394"
+        },
+        "8419125": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-07T03:57:52+00:00",
+          "job": {
+            "company": "Rubrik Job Board",
+            "id": "8419125",
+            "location": "Singapore",
+            "posted_at": "2026-12-06T22:17:41-05:00",
+            "source": "greenhouse",
+            "title": " Regional Director, ASEAN",
+            "updated_at": "2026-12-06T22:17:42-05:00",
+            "url": "https://www.rubrik.com/company/careers/departments/job.8419125?gh_jid=8419125"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:rubrik:8419125"
         },
         "8420795": {
           "alerted": true,
@@ -454541,6 +454655,25 @@
           "tohuman_future": true,
           "tohuman_key": "greenhouse:spacex:8970765002"
         },
+        "8970772002": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-07T03:57:52+00:00",
+          "job": {
+            "company": "SpaceX",
+            "id": "8970772002",
+            "location": "Starbase, TX",
+            "posted_at": "2026-12-06T21:20:48-05:00",
+            "source": "greenhouse",
+            "title": "Manager, Spaceport Operations",
+            "updated_at": "2026-12-06T21:20:48-05:00",
+            "url": "https://boards.greenhouse.io/spacex/jobs/8970772002?gh_jid=8970772002"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:spacex:8970772002"
+        },
         "8970810002": {
           "alerted": true,
           "category": "Low priority",
@@ -474849,6 +474982,25 @@
           "score": 0,
           "tohuman_future": true,
           "tohuman_key": "greenhouse:stripe:8440260"
+        },
+        "8441541": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-07T03:57:52+00:00",
+          "job": {
+            "company": "Stripe",
+            "id": "8441541",
+            "location": "Singapore",
+            "posted_at": "2026-12-06T19:17:18-05:00",
+            "source": "greenhouse",
+            "title": "Account Executive, China (Grower)",
+            "updated_at": "2026-12-06T20:56:29-05:00",
+            "url": "https://stripe.com/jobs/search?gh_jid=8441541"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:stripe:8441541"
         },
         "8442867": {
           "alerted": true,
@@ -577671,6 +577823,25 @@
           },
           "letter_sent": true,
           "score": 0
+        },
+        "/job/London-Eng/Senior-Relationship-Management-and-Business-Development_R1005866-1": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-07T03:57:52+00:00",
+          "job": {
+            "company": "Capital One",
+            "employment_type": "",
+            "id": "/job/London-Eng/Senior-Relationship-Management-and-Business-Development_R1005866-1",
+            "location": "London, Eng",
+            "posted_at": "",
+            "source": "workday",
+            "title": "Senior Relationship Management and Business Development",
+            "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/London-Eng/Senior-Relationship-Management-and-Business-Development_R1005866-1"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "workday:capitalone.wd12.Capital_One:/job/London-Eng/Senior-Relationship-Management-and-Business-Development_R1005866-1"
         },
         "/job/London-Eng/Senior-Software-Development-Engineer_R1006930-1": {
           "alerted": true,
