@@ -219,6 +219,25 @@
           "letter_sent": true,
           "score": 0
         },
+        "033f4305-b6ba-4827-9463-46f736ebfb66": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-09T12:43:14+00:00",
+          "job": {
+            "company": "OpenAI",
+            "id": "033f4305-b6ba-4827-9463-46f736ebfb66",
+            "intern_type": false,
+            "location": "San Francisco",
+            "posted_at": "2026-12-09T01:48:17.988+00:00",
+            "source": "ashby",
+            "title": "Strategy & Operations, Program Manager",
+            "url": "https://jobs.ashbyhq.com/openai/033f4305-b6ba-4827-9463-46f736ebfb66"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "ashby:OpenAI:033f4305-b6ba-4827-9463-46f736ebfb66"
+        },
         "0369bd4b-bfb1-4c36-90cb-4e3a24365150": {
           "alerted": true,
           "category": "Low priority",
@@ -1136,6 +1155,25 @@
           },
           "letter_sent": true,
           "score": 0
+        },
+        "0f589a54-2a20-48ee-90ac-e89cd39606f4": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-09T12:43:14+00:00",
+          "job": {
+            "company": "OpenAI",
+            "id": "0f589a54-2a20-48ee-90ac-e89cd39606f4",
+            "intern_type": false,
+            "location": "San Francisco",
+            "posted_at": "2026-12-09T02:37:21.847+00:00",
+            "source": "ashby",
+            "title": "Partner Director, Capgemini AMER",
+            "url": "https://jobs.ashbyhq.com/openai/0f589a54-2a20-48ee-90ac-e89cd39606f4"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "ashby:OpenAI:0f589a54-2a20-48ee-90ac-e89cd39606f4"
         },
         "0f58ac8e-6dd2-400d-9c34-29c62b7804b5": {
           "alerted": true,
@@ -18322,6 +18360,25 @@
           "letter_sent": true,
           "score": 0
         },
+        "dce5cb86-31f1-4faa-8ed5-96fc52b0a324": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-09T12:43:14+00:00",
+          "job": {
+            "company": "OpenAI",
+            "id": "dce5cb86-31f1-4faa-8ed5-96fc52b0a324",
+            "intern_type": false,
+            "location": "San Francisco",
+            "posted_at": "2026-12-09T08:24:47.690+00:00",
+            "source": "ashby",
+            "title": "Research Recruiter",
+            "url": "https://jobs.ashbyhq.com/openai/dce5cb86-31f1-4faa-8ed5-96fc52b0a324"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "ashby:OpenAI:dce5cb86-31f1-4faa-8ed5-96fc52b0a324"
+        },
         "dceb6d3d-65a7-4676-8d24-f0cf45776ef0": {
           "alerted": true,
           "category": "Low priority",
@@ -19875,6 +19932,25 @@
           },
           "letter_sent": true,
           "score": 0
+        },
+        "ef488192-5cf6-4935-a7cf-9fda0c246638": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-09T12:43:14+00:00",
+          "job": {
+            "company": "OpenAI",
+            "id": "ef488192-5cf6-4935-a7cf-9fda0c246638",
+            "intern_type": false,
+            "location": "New York City",
+            "posted_at": "2026-12-09T01:14:11.030+00:00",
+            "source": "ashby",
+            "title": "Abuse Investigator (Threat to Life)",
+            "url": "https://jobs.ashbyhq.com/openai/ef488192-5cf6-4935-a7cf-9fda0c246638"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "ashby:OpenAI:ef488192-5cf6-4935-a7cf-9fda0c246638"
         },
         "ef828b89-41ed-4cde-96a9-94ffe5770d4c": {
           "alerted": true,
@@ -24796,6 +24872,25 @@
           "score": 0,
           "tohuman_future": true,
           "tohuman_key": "ashby:cohere:653e8ebb-bed4-4dae-b4bf-e936d6422a72"
+        },
+        "675d8ff0-f43d-46b1-8494-4387f7fbe193": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-09T12:43:14+00:00",
+          "job": {
+            "company": "cohere",
+            "id": "675d8ff0-f43d-46b1-8494-4387f7fbe193",
+            "intern_type": false,
+            "location": "Singapore",
+            "posted_at": "2026-12-09T05:30:00.013+00:00",
+            "source": "ashby",
+            "title": "Account Executive",
+            "url": "https://jobs.ashbyhq.com/cohere/675d8ff0-f43d-46b1-8494-4387f7fbe193"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "ashby:cohere:675d8ff0-f43d-46b1-8494-4387f7fbe193"
         },
         "691982e3-9357-42e4-b4c3-a65cae906935": {
           "alerted": true,
@@ -67575,6 +67670,25 @@
           "score": 0,
           "tohuman_future": true,
           "tohuman_key": "greenhouse:affirm:8222698003"
+        },
+        "8229177003": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-09T12:43:14+00:00",
+          "job": {
+            "company": "Affirm",
+            "id": "8229177003",
+            "location": "Remote UK",
+            "posted_at": "2026-12-09T02:29:27-05:00",
+            "source": "greenhouse",
+            "title": "Senior Software Engineer, Backend (Identity International)",
+            "updated_at": "2026-12-09T02:30:13-05:00",
+            "url": "https://job-boards.greenhouse.io/affirm/jobs/8229177003"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:affirm:8229177003"
         }
       },
       "started_at": "2026-11-04T04:15:02+00:00"
@@ -73766,6 +73880,44 @@
           "score": 0,
           "tohuman_future": true,
           "tohuman_key": "greenhouse:airbnb:8462246"
+        },
+        "8463123": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-09T12:43:14+00:00",
+          "job": {
+            "company": "Airbnb",
+            "id": "8463123",
+            "location": "Singapore",
+            "posted_at": "2026-12-09T01:47:51-05:00",
+            "source": "greenhouse",
+            "title": "Law Enforcement Engagement Regional Lead, APAC",
+            "updated_at": "2026-12-09T05:46:26-05:00",
+            "url": "https://careers.airbnb.com/positions/8463123?gh_jid=8463123"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:airbnb:8463123"
+        },
+        "8467045": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-09T12:43:14+00:00",
+          "job": {
+            "company": "Airbnb",
+            "id": "8467045",
+            "location": "Sydney, Australia",
+            "posted_at": "2026-12-09T01:47:53-05:00",
+            "source": "greenhouse",
+            "title": "Law Enforcement Engagement Regional Lead, APAC",
+            "updated_at": "2026-12-09T05:46:26-05:00",
+            "url": "https://careers.airbnb.com/positions/8467045?gh_jid=8467045"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:airbnb:8467045"
         }
       },
       "started_at": "2026-11-04T04:15:02+00:00"
@@ -81460,6 +81612,25 @@
           },
           "letter_sent": true,
           "score": 0
+        },
+        "5420994008": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-09T12:43:14+00:00",
+          "job": {
+            "company": "Anthropic",
+            "id": "5420994008",
+            "location": "San Francisco, CA | New York City, NY; Seattle, WA",
+            "posted_at": "2026-09-15T17:23:33-04:00",
+            "source": "greenhouse",
+            "title": "Integrations Engineer, GTM Systems",
+            "updated_at": "2026-12-08T20:48:58-05:00",
+            "url": "https://job-boards.greenhouse.io/anthropic/jobs/5420994008"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:anthropic:5420994008"
         },
         "5421263008": {
           "alerted": true,
@@ -90590,6 +90761,25 @@
           "tohuman_future": true,
           "tohuman_key": "greenhouse:anthropic:5505465008"
         },
+        "5505693008": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-09T12:43:14+00:00",
+          "job": {
+            "company": "Anthropic",
+            "id": "5505693008",
+            "location": "San Francisco, CA",
+            "posted_at": "2026-12-08T22:21:01-05:00",
+            "source": "greenhouse",
+            "title": "Finance & Strategy, GTM AMER Sales",
+            "updated_at": "2026-12-08T22:23:22-05:00",
+            "url": "https://job-boards.greenhouse.io/anthropic/jobs/5505693008"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:anthropic:5505693008"
+        },
         "5505736008": {
           "alerted": true,
           "category": "Low priority",
@@ -99621,6 +99811,44 @@
           "score": 0,
           "tohuman_future": true,
           "tohuman_key": "greenhouse:beyondtrust:8457161"
+        },
+        "8457202": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-09T12:43:14+00:00",
+          "job": {
+            "company": "BeyondTrust",
+            "id": "8457202",
+            "location": "Hybrid Frankfurt, Germany",
+            "posted_at": "2026-12-09T06:55:12-05:00",
+            "source": "greenhouse",
+            "title": "Business Development Representative",
+            "updated_at": "2026-12-09T06:55:12-05:00",
+            "url": "https://job-boards.greenhouse.io/beyondtrust/jobs/8457202"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:beyondtrust:8457202"
+        },
+        "8464573": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-09T12:43:14+00:00",
+          "job": {
+            "company": "BeyondTrust",
+            "id": "8464573",
+            "location": "Remote United Kingdom",
+            "posted_at": "2026-12-09T07:05:35-05:00",
+            "source": "greenhouse",
+            "title": "Technical Support Engineer",
+            "updated_at": "2026-12-09T07:08:43-05:00",
+            "url": "https://job-boards.greenhouse.io/beyondtrust/jobs/8464573"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:beyondtrust:8464573"
         }
       },
       "started_at": "2026-11-04T04:15:02+00:00"
@@ -103454,6 +103682,25 @@
           "letter_sent": true,
           "score": 0
         },
+        "5381210008": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-09T12:43:14+00:00",
+          "job": {
+            "company": "Block",
+            "id": "5381210008",
+            "location": "Bay Area, CA, United States of America",
+            "posted_at": "2026-08-05T15:40:06-04:00",
+            "source": "greenhouse",
+            "title": "Enterprise Talent Systems Engineer",
+            "updated_at": "2026-12-08T23:16:43-05:00",
+            "url": "http://block.xyz/careers/jobs/5381210008?gh_jid=5381210008"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:block:5381210008"
+        },
         "5381381008": {
           "alerted": true,
           "category": "Low priority",
@@ -106235,6 +106482,25 @@
           "score": 0,
           "tohuman_future": true,
           "tohuman_key": "greenhouse:block:5477312008"
+        },
+        "5478747008": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-09T12:43:14+00:00",
+          "job": {
+            "company": "Block",
+            "id": "5478747008",
+            "location": "Bay Area, CA, United States of America",
+            "posted_at": "2026-12-08T22:29:03-05:00",
+            "source": "greenhouse",
+            "title": "Partner Success Manager, Growth Partnerships",
+            "updated_at": "2026-12-08T22:29:03-05:00",
+            "url": "http://block.xyz/careers/jobs/5478747008?gh_jid=5478747008"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:block:5478747008"
         },
         "5478819008": {
           "alerted": true,
@@ -143607,6 +143873,63 @@
           "tohuman_future": true,
           "tohuman_key": "greenhouse:cloudflare:8448412"
         },
+        "8456718": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-09T12:43:14+00:00",
+          "job": {
+            "company": "Cloudflare",
+            "id": "8456718",
+            "location": "Hybrid",
+            "posted_at": "2026-12-09T04:11:40-05:00",
+            "source": "greenhouse",
+            "title": "Business Development Representative - Polish Speaking",
+            "updated_at": "2026-12-09T04:11:40-05:00",
+            "url": "https://boards.greenhouse.io/cloudflare/jobs/8456718?gh_jid=8456718"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:cloudflare:8456718"
+        },
+        "8456958": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-09T12:43:14+00:00",
+          "job": {
+            "company": "Cloudflare",
+            "id": "8456958",
+            "location": "Hybrid",
+            "posted_at": "2026-12-09T04:55:53-05:00",
+            "source": "greenhouse",
+            "title": "Senior Systems Engineer, Zaraz and Tagging",
+            "updated_at": "2026-12-09T04:55:53-05:00",
+            "url": "https://boards.greenhouse.io/cloudflare/jobs/8456958?gh_jid=8456958"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:cloudflare:8456958"
+        },
+        "8457695": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-09T12:43:14+00:00",
+          "job": {
+            "company": "Cloudflare",
+            "id": "8457695",
+            "location": "Hybrid",
+            "posted_at": "2026-12-09T05:02:14-05:00",
+            "source": "greenhouse",
+            "title": "Senior Engineering Manager, Tagging & Web Performance Measurement",
+            "updated_at": "2026-12-09T05:02:14-05:00",
+            "url": "https://boards.greenhouse.io/cloudflare/jobs/8457695?gh_jid=8457695"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:cloudflare:8457695"
+        },
         "8457916": {
           "alerted": true,
           "category": "Low priority",
@@ -143625,6 +143948,44 @@
           "score": 0,
           "tohuman_future": true,
           "tohuman_key": "greenhouse:cloudflare:8457916"
+        },
+        "8462205": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-09T12:43:14+00:00",
+          "job": {
+            "company": "Cloudflare",
+            "id": "8462205",
+            "location": "Hybrid",
+            "posted_at": "2026-12-09T04:10:14-05:00",
+            "source": "greenhouse",
+            "title": "Business Development Representative - Ukrainian Speaking",
+            "updated_at": "2026-12-09T04:10:14-05:00",
+            "url": "https://boards.greenhouse.io/cloudflare/jobs/8462205?gh_jid=8462205"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:cloudflare:8462205"
+        },
+        "8462429": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-09T12:43:14+00:00",
+          "job": {
+            "company": "Cloudflare",
+            "id": "8462429",
+            "location": "Hybrid",
+            "posted_at": "2026-12-09T04:11:26-05:00",
+            "source": "greenhouse",
+            "title": "Business Development Representative - Greek or Romanian Speaking",
+            "updated_at": "2026-12-09T04:11:26-05:00",
+            "url": "https://boards.greenhouse.io/cloudflare/jobs/8462429?gh_jid=8462429"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:cloudflare:8462429"
         }
       },
       "started_at": "2026-11-04T04:15:02+00:00"
@@ -160241,6 +160602,25 @@
           "tohuman_future": true,
           "tohuman_key": "greenhouse:coursera:6281602004"
         },
+        "6281709004": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-09T12:43:14+00:00",
+          "job": {
+            "company": "Coursera",
+            "id": "6281709004",
+            "location": "United Kingdom",
+            "posted_at": "2026-12-09T06:30:24-05:00",
+            "source": "greenhouse",
+            "title": "Account Director (Public Sector)",
+            "updated_at": "2026-12-09T06:35:58-05:00",
+            "url": "https://job-boards.greenhouse.io/coursera/jobs/6281709004"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:coursera:6281709004"
+        },
         "6284178004": {
           "alerted": true,
           "category": "Low priority",
@@ -163266,6 +163646,25 @@
           "letter_sent": true,
           "score": 0
         },
+        "6776569002": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-09T12:43:14+00:00",
+          "job": {
+            "company": "Databricks",
+            "id": "6776569002",
+            "location": "Tokyo, Japan",
+            "posted_at": "2023-05-23T23:03:42-04:00",
+            "source": "greenhouse",
+            "title": "Enterprise Account Executive - FSI",
+            "updated_at": "2026-12-08T21:15:56-05:00",
+            "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=6776569002"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:databricks:6776569002"
+        },
         "6779084002": {
           "alerted": true,
           "category": "Low priority",
@@ -166159,6 +166558,25 @@
           },
           "letter_sent": true,
           "score": 0
+        },
+        "8294402002": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-09T12:43:14+00:00",
+          "job": {
+            "company": "Databricks",
+            "id": "8294402002",
+            "location": "Japan",
+            "posted_at": "2025-11-26T07:25:23-05:00",
+            "source": "greenhouse",
+            "title": "Enterprise Account Executive - Hunter (New Logo)",
+            "updated_at": "2026-12-08T21:11:30-05:00",
+            "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8294402002"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:databricks:8294402002"
         },
         "8295792002": {
           "alerted": true,
@@ -169913,6 +170331,25 @@
           },
           "letter_sent": true,
           "score": 0
+        },
+        "8569570002": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-09T12:43:14+00:00",
+          "job": {
+            "company": "Databricks",
+            "id": "8569570002",
+            "location": "Sydney, Australia",
+            "posted_at": "2026-09-13T21:26:27-04:00",
+            "source": "greenhouse",
+            "title": "Lakebase Specialist Sales",
+            "updated_at": "2026-12-09T01:58:56-05:00",
+            "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8569570002"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:databricks:8569570002"
         },
         "8569574002": {
           "alerted": true,
@@ -182279,6 +182716,82 @@
           "tohuman_future": true,
           "tohuman_key": "greenhouse:databricks:8972004002"
         },
+        "8973050002": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-09T12:43:14+00:00",
+          "job": {
+            "company": "Databricks",
+            "id": "8973050002",
+            "location": "Melbourne, Australia; Sydney, Australia",
+            "posted_at": "2026-12-09T01:34:15-05:00",
+            "source": "greenhouse",
+            "title": "Head of Marketing, ANZ",
+            "updated_at": "2026-12-09T01:34:31-05:00",
+            "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8973050002"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:databricks:8973050002"
+        },
+        "8974807002": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-09T12:43:14+00:00",
+          "job": {
+            "company": "Databricks",
+            "id": "8974807002",
+            "location": "Paris, France",
+            "posted_at": "2026-12-09T07:22:41-05:00",
+            "source": "greenhouse",
+            "title": "Business Development Representative (Hebrew-speaking) ",
+            "updated_at": "2026-12-09T07:28:04-05:00",
+            "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8974807002"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:databricks:8974807002"
+        },
+        "8974809002": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-09T12:43:14+00:00",
+          "job": {
+            "company": "Databricks",
+            "id": "8974809002",
+            "location": "Paris, France",
+            "posted_at": "2026-12-09T07:32:22-05:00",
+            "source": "greenhouse",
+            "title": "Business Development Representative (Italian-speaking) ",
+            "updated_at": "2026-12-09T07:32:22-05:00",
+            "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8974809002"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:databricks:8974809002"
+        },
+        "8974811002": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-09T12:43:14+00:00",
+          "job": {
+            "company": "Databricks",
+            "id": "8974811002",
+            "location": "Paris, France",
+            "posted_at": "2026-12-09T07:08:50-05:00",
+            "source": "greenhouse",
+            "title": "Business Development Representative (Spanish-speaking) ",
+            "updated_at": "2026-12-09T07:14:20-05:00",
+            "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8974811002"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:databricks:8974811002"
+        },
         "8975994002": {
           "alerted": true,
           "category": "Low priority",
@@ -190956,6 +191469,25 @@
           "tohuman_future": true,
           "tohuman_key": "greenhouse:datadog:8429524"
         },
+        "8429590": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-09T12:43:14+00:00",
+          "job": {
+            "company": "Datadog",
+            "id": "8429590",
+            "location": "Tokyo, Japan",
+            "posted_at": "2026-12-08T21:03:02-05:00",
+            "source": "greenhouse",
+            "title": "Director, Mid-Market Sales",
+            "updated_at": "2026-12-08T21:03:02-05:00",
+            "url": "https://careers.datadoghq.com/detail/8429590/?gh_jid=8429590"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:datadog:8429590"
+        },
         "8430192": {
           "alerted": true,
           "category": "Low priority",
@@ -191107,6 +191639,25 @@
           "score": 0,
           "tohuman_future": true,
           "tohuman_key": "greenhouse:datadog:8435328"
+        },
+        "8435668": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-09T12:43:14+00:00",
+          "job": {
+            "company": "Datadog",
+            "id": "8435668",
+            "location": "Singapore, Singapore",
+            "posted_at": "2026-12-08T23:16:58-05:00",
+            "source": "greenhouse",
+            "title": "Partner Manager - Channels (Vietnam Market)",
+            "updated_at": "2026-12-08T23:16:58-05:00",
+            "url": "https://careers.datadoghq.com/detail/8435668/?gh_jid=8435668"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:datadog:8435668"
         },
         "8435670": {
           "alerted": true,
@@ -191468,6 +192019,25 @@
           "score": 0,
           "tohuman_future": true,
           "tohuman_key": "greenhouse:datadog:8448593"
+        },
+        "8455016": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-09T12:43:14+00:00",
+          "job": {
+            "company": "Datadog",
+            "id": "8455016",
+            "location": "Jakarta, Indonesia",
+            "posted_at": "2026-12-09T02:57:19-05:00",
+            "source": "greenhouse",
+            "title": "Enterprise Customer Success Manager",
+            "updated_at": "2026-12-09T02:57:19-05:00",
+            "url": "https://careers.datadoghq.com/detail/8455016/?gh_jid=8455016"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:datadog:8455016"
         },
         "8456955": {
           "alerted": true,
@@ -208659,6 +209229,25 @@
           "tohuman_future": true,
           "tohuman_key": "greenhouse:elastic:8429707"
         },
+        "8433032": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-09T12:43:14+00:00",
+          "job": {
+            "company": "Elastic",
+            "id": "8433032",
+            "location": "Singapore",
+            "posted_at": "2026-12-09T04:58:57-05:00",
+            "source": "greenhouse",
+            "title": "Senior Partner Solutions Architect",
+            "updated_at": "2026-12-09T05:16:57-05:00",
+            "url": "https://jobs.elastic.co/jobs?gh_jid=8433032&gh_jid=8433032"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:elastic:8433032"
+        },
         "8433057": {
           "alerted": true,
           "category": "Low priority",
@@ -215932,6 +216521,25 @@
           "tohuman_future": true,
           "tohuman_key": "greenhouse:fastly:8446667"
         },
+        "8461754": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-09T12:43:14+00:00",
+          "job": {
+            "company": "Fastly",
+            "id": "8461754",
+            "location": "Tokyo, Japan",
+            "posted_at": "2026-12-09T01:11:26-05:00",
+            "source": "greenhouse",
+            "title": "Senior Site Reliability Engineer",
+            "updated_at": "2026-12-09T01:11:26-05:00",
+            "url": "https://www.fastly.com/about/jobs/apply?gh_jid=8461754"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:fastly:8461754"
+        },
         "8463979": {
           "alerted": true,
           "category": "Low priority",
@@ -219394,6 +220002,25 @@
           "tohuman_future": true,
           "tohuman_key": "greenhouse:figma:6280481004"
         },
+        "6280488004": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-09T12:43:14+00:00",
+          "job": {
+            "company": "Figma",
+            "id": "6280488004",
+            "location": "Bengaluru, India",
+            "posted_at": "2026-12-09T00:32:56-05:00",
+            "source": "greenhouse",
+            "title": "Customer Support Specialist (Bengaluru, India)",
+            "updated_at": "2026-12-09T00:32:56-05:00",
+            "url": "https://boards.greenhouse.io/figma/jobs/6280488004?gh_jid=6280488004"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:figma:6280488004"
+        },
         "6281209004": {
           "alerted": true,
           "category": "Low priority",
@@ -219431,6 +220058,25 @@
           "score": 0,
           "tohuman_future": true,
           "tohuman_key": "greenhouse:figma:6282461004"
+        },
+        "6282558004": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-09T12:43:14+00:00",
+          "job": {
+            "company": "Figma",
+            "id": "6282558004",
+            "location": "San Francisco, CA • New York, NY • United States",
+            "posted_at": "2026-12-09T04:58:13-05:00",
+            "source": "greenhouse",
+            "title": "Product Manager, Wayfinding",
+            "updated_at": "2026-12-09T04:58:13-05:00",
+            "url": "https://boards.greenhouse.io/figma/jobs/6282558004?gh_jid=6282558004"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:figma:6282558004"
         }
       },
       "started_at": "2026-11-04T04:15:02+00:00"
@@ -229657,6 +230303,25 @@
           "score": 0,
           "tohuman_future": true,
           "tohuman_key": "greenhouse:flexport:8463240"
+        },
+        "8466373": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-09T12:43:14+00:00",
+          "job": {
+            "company": "Flexport",
+            "id": "8466373",
+            "location": "Chicago, Illinois, United States",
+            "posted_at": "2026-12-08T22:48:03-05:00",
+            "source": "greenhouse",
+            "title": "Customs Associate",
+            "updated_at": "2026-12-08T22:48:57-05:00",
+            "url": "https://job-boards.greenhouse.io/flexport/jobs/8466373"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:flexport:8466373"
         }
       },
       "started_at": "2026-11-04T04:15:02+00:00"
@@ -236368,6 +237033,25 @@
           "tohuman_future": true,
           "tohuman_key": "greenhouse:gitlab:8970783002"
         },
+        "8970804002": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-09T12:43:14+00:00",
+          "job": {
+            "company": "GitLab",
+            "id": "8970804002",
+            "location": "Bangalore, India",
+            "posted_at": "2026-12-09T05:42:50-05:00",
+            "source": "greenhouse",
+            "title": "Quality Assurance Engineer",
+            "updated_at": "2026-12-09T05:42:50-05:00",
+            "url": "https://job-boards.greenhouse.io/gitlab/jobs/8970804002"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:gitlab:8970804002"
+        },
         "8972492002": {
           "alerted": true,
           "category": "Low priority",
@@ -240688,6 +241372,44 @@
           "tohuman_future": true,
           "tohuman_key": "greenhouse:grafanalabs:6281744004"
         },
+        "6283238004": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-09T12:43:14+00:00",
+          "job": {
+            "company": "Grafana Labs",
+            "id": "6283238004",
+            "location": "United Kingdom (Remote)",
+            "posted_at": "2026-12-09T05:31:46-05:00",
+            "source": "greenhouse",
+            "title": "AI Staff Application Security Engineer | UK | Remote",
+            "updated_at": "2026-12-09T05:31:46-05:00",
+            "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6283238004"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:grafanalabs:6283238004"
+        },
+        "6283240004": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-09T12:43:14+00:00",
+          "job": {
+            "company": "Grafana Labs",
+            "id": "6283240004",
+            "location": "Spain (Remote)",
+            "posted_at": "2026-12-09T06:23:23-05:00",
+            "source": "greenhouse",
+            "title": "AI Staff Application Security Engineer | Spain | Remote",
+            "updated_at": "2026-12-09T06:23:23-05:00",
+            "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6283240004"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:grafanalabs:6283240004"
+        },
         "6284180004": {
           "alerted": true,
           "category": "Low priority",
@@ -240706,6 +241428,63 @@
           "score": 0,
           "tohuman_future": true,
           "tohuman_key": "greenhouse:grafanalabs:6284180004"
+        },
+        "6284998004": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-09T12:43:14+00:00",
+          "job": {
+            "company": "Grafana Labs",
+            "id": "6284998004",
+            "location": "Republic of Ireland (Remote)",
+            "posted_at": "2026-12-09T06:17:18-05:00",
+            "source": "greenhouse",
+            "title": "AI Staff Application Security Engineer | Ireland | Remote",
+            "updated_at": "2026-12-09T06:18:56-05:00",
+            "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6284998004"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:grafanalabs:6284998004"
+        },
+        "6285000004": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-09T12:43:14+00:00",
+          "job": {
+            "company": "Grafana Labs",
+            "id": "6285000004",
+            "location": "Germany (Remote)",
+            "posted_at": "2026-12-09T06:28:29-05:00",
+            "source": "greenhouse",
+            "title": "AI Staff Application Security Engineer | Germany | Remote",
+            "updated_at": "2026-12-09T06:28:29-05:00",
+            "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6285000004"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:grafanalabs:6285000004"
+        },
+        "6285007004": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-09T12:43:14+00:00",
+          "job": {
+            "company": "Grafana Labs",
+            "id": "6285007004",
+            "location": "Sweden (Remote)",
+            "posted_at": "2026-12-09T06:38:53-05:00",
+            "source": "greenhouse",
+            "title": "AI Staff Application Security Engineer | Sweden | Remote",
+            "updated_at": "2026-12-09T06:38:53-05:00",
+            "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6285007004"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:grafanalabs:6285007004"
         }
       },
       "started_at": "2026-11-04T04:15:02+00:00"
@@ -281356,6 +282135,25 @@
           "tohuman_future": true,
           "tohuman_key": "greenhouse:lucidmotors:5320639007"
         },
+        "5320727007": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-09T12:43:14+00:00",
+          "job": {
+            "company": "Lucid Motors",
+            "id": "5320727007",
+            "location": "Southfield, MI",
+            "posted_at": "2026-12-08T21:53:54-05:00",
+            "source": "greenhouse",
+            "title": "Intern, Supply Chain - Summer 2027 ",
+            "updated_at": "2026-12-08T21:53:54-05:00",
+            "url": "https://lucidmotors.com/careers/search/5320727007?gh_jid=5320727007"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:lucidmotors:5320727007"
+        },
         "5321001007": {
           "alerted": true,
           "category": "Low priority",
@@ -281374,6 +282172,44 @@
           "score": 0,
           "tohuman_future": true,
           "tohuman_key": "greenhouse:lucidmotors:5321001007"
+        },
+        "5321156007": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-09T12:43:14+00:00",
+          "job": {
+            "company": "Lucid Motors",
+            "id": "5321156007",
+            "location": "Phoenix, AZ",
+            "posted_at": "2026-12-08T21:45:08-05:00",
+            "source": "greenhouse",
+            "title": "Senior Controls Engineer, Body and Access Systems",
+            "updated_at": "2026-12-08T21:45:08-05:00",
+            "url": "https://lucidmotors.com/careers/search/5321156007?gh_jid=5321156007"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:lucidmotors:5321156007"
+        },
+        "5321219007": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-09T12:43:14+00:00",
+          "job": {
+            "company": "Lucid Motors",
+            "id": "5321219007",
+            "location": "Paris, 75",
+            "posted_at": "2026-12-09T03:46:11-05:00",
+            "source": "greenhouse",
+            "title": "Financial Services & Administration Specialist – France",
+            "updated_at": "2026-12-09T03:46:11-05:00",
+            "url": "https://lucidmotors.com/careers/search/5321219007?gh_jid=5321219007"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:lucidmotors:5321219007"
         }
       },
       "started_at": "2026-11-04T04:15:02+00:00"
@@ -286592,6 +287428,25 @@
           "tohuman_future": true,
           "tohuman_key": "greenhouse:mixpanel:8439874"
         },
+        "8461054": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-09T12:43:14+00:00",
+          "job": {
+            "company": "Mixpanel",
+            "id": "8461054",
+            "location": "San Francisco, US (Hybrid)",
+            "posted_at": "2026-12-08T21:54:27-05:00",
+            "source": "greenhouse",
+            "title": "Senior Customer Value Architect",
+            "updated_at": "2026-12-08T21:55:34-05:00",
+            "url": "https://job-boards.greenhouse.io/mixpanel/jobs/8461054"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:mixpanel:8461054"
+        },
         "8461056": {
           "alerted": true,
           "category": "Low priority",
@@ -286629,6 +287484,44 @@
           "score": 0,
           "tohuman_future": true,
           "tohuman_key": "greenhouse:mixpanel:8463949"
+        },
+        "8466262": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-09T12:43:14+00:00",
+          "job": {
+            "company": "Mixpanel",
+            "id": "8466262",
+            "location": "New York City, US (Hybrid)",
+            "posted_at": "2026-12-08T21:55:41-05:00",
+            "source": "greenhouse",
+            "title": "Senior Customer Value Architect",
+            "updated_at": "2026-12-08T21:56:31-05:00",
+            "url": "https://job-boards.greenhouse.io/mixpanel/jobs/8466262"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:mixpanel:8466262"
+        },
+        "8466263": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-09T12:43:14+00:00",
+          "job": {
+            "company": "Mixpanel",
+            "id": "8466263",
+            "location": "Remote, US (Remote)",
+            "posted_at": "2026-12-08T22:01:38-05:00",
+            "source": "greenhouse",
+            "title": "Senior Customer Value Architect",
+            "updated_at": "2026-12-08T22:01:38-05:00",
+            "url": "https://job-boards.greenhouse.io/mixpanel/jobs/8466263"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:mixpanel:8466263"
         }
       },
       "started_at": "2026-11-04T04:15:02+00:00"
@@ -296062,6 +296955,25 @@
           "tohuman_future": true,
           "tohuman_key": "greenhouse:mongodb:8414731"
         },
+        "8415234": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-09T12:43:14+00:00",
+          "job": {
+            "company": "MongoDB",
+            "id": "8415234",
+            "location": "Gurugram",
+            "posted_at": "2026-12-09T06:39:19-05:00",
+            "source": "greenhouse",
+            "title": "Engineering Manager",
+            "updated_at": "2026-12-09T06:39:19-05:00",
+            "url": "https://www.mongodb.com/careers/job/?gh_jid=8415234"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:mongodb:8415234"
+        },
         "8415246": {
           "alerted": true,
           "category": "Low priority",
@@ -296156,6 +297068,25 @@
           "score": 0,
           "tohuman_future": true,
           "tohuman_key": "greenhouse:mongodb:8418808"
+        },
+        "8418896": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-09T12:43:14+00:00",
+          "job": {
+            "company": "MongoDB",
+            "id": "8418896",
+            "location": "Singapore",
+            "posted_at": "2026-12-08T23:22:18-05:00",
+            "source": "greenhouse",
+            "title": "Deal Strategy Manager",
+            "updated_at": "2026-12-08T23:22:45-05:00",
+            "url": "https://www.mongodb.com/careers/job/?gh_jid=8418896"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:mongodb:8418896"
         },
         "8418985": {
           "alerted": true,
@@ -296460,6 +297391,25 @@
           "score": 0,
           "tohuman_future": true,
           "tohuman_key": "greenhouse:mongodb:8433616"
+        },
+        "8435729": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-09T12:43:14+00:00",
+          "job": {
+            "company": "MongoDB",
+            "id": "8435729",
+            "location": "New York City",
+            "posted_at": "2026-12-09T07:18:34-05:00",
+            "source": "greenhouse",
+            "title": "Software Engineer 3",
+            "updated_at": "2026-12-09T07:18:34-05:00",
+            "url": "https://www.mongodb.com/careers/job/?gh_jid=8435729"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:mongodb:8435729"
         },
         "8435738": {
           "alerted": true,
@@ -297277,6 +298227,25 @@
           "score": 0,
           "tohuman_future": true,
           "tohuman_key": "greenhouse:mongodb:8464509"
+        },
+        "8466524": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-09T12:43:14+00:00",
+          "job": {
+            "company": "MongoDB",
+            "id": "8466524",
+            "location": "Gurugram",
+            "posted_at": "2026-12-08T23:26:22-05:00",
+            "source": "greenhouse",
+            "title": "Director, Analytics",
+            "updated_at": "2026-12-08T23:26:22-05:00",
+            "url": "https://www.mongodb.com/careers/job/?gh_jid=8466524"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:mongodb:8466524"
         }
       },
       "started_at": "2026-11-04T04:15:02+00:00"
@@ -299135,6 +300104,44 @@
           "tohuman_future": true,
           "tohuman_key": "greenhouse:neo4j:4734253006"
         },
+        "4734655006": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-09T12:43:14+00:00",
+          "job": {
+            "company": "Neo4j",
+            "id": "4734655006",
+            "location": "Prague, Czechia",
+            "posted_at": "2026-12-09T05:47:30-05:00",
+            "source": "greenhouse",
+            "title": "Senior Solutions Engineer EMEA, GraphAware",
+            "updated_at": "2026-12-09T06:03:45-05:00",
+            "url": "https://boards.greenhouse.io/neo4j/jobs/4734655006?gh_jid=4734655006"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:neo4j:4734655006"
+        },
+        "4734657006": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-09T12:43:14+00:00",
+          "job": {
+            "company": "Neo4j",
+            "id": "4734657006",
+            "location": "Washington, D.C.",
+            "posted_at": "2026-12-09T05:35:08-05:00",
+            "source": "greenhouse",
+            "title": "Solutions Engineer US, GraphAware",
+            "updated_at": "2026-12-09T06:03:40-05:00",
+            "url": "https://boards.greenhouse.io/neo4j/jobs/4734657006?gh_jid=4734657006"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:neo4j:4734657006"
+        },
         "4734714006": {
           "alerted": true,
           "category": "Low priority",
@@ -300932,6 +301939,25 @@
           "letter_sent": true,
           "score": 0
         },
+        "8220879": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-09T12:43:14+00:00",
+          "job": {
+            "company": "Netskope",
+            "id": "8220879",
+            "location": "India",
+            "posted_at": "2026-09-21T12:58:11-04:00",
+            "source": "greenhouse",
+            "title": "Staff/Sr.Staff Engineer, Endpoint DLP",
+            "updated_at": "2026-12-09T07:39:28-05:00",
+            "url": "https://www.netskope.com/company/careers/open-positions/?gh_jid=8220879"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:netskope:8220879"
+        },
         "8222507": {
           "alerted": true,
           "category": "Low priority",
@@ -302266,6 +303292,25 @@
           "tohuman_future": true,
           "tohuman_key": "greenhouse:netskope:8435138"
         },
+        "8437118": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-09T12:43:14+00:00",
+          "job": {
+            "company": "Netskope",
+            "id": "8437118",
+            "location": "Germany",
+            "posted_at": "2026-12-09T07:27:44-05:00",
+            "source": "greenhouse",
+            "title": "Territory Sales Manager (Mid-Market)",
+            "updated_at": "2026-12-09T07:27:44-05:00",
+            "url": "https://www.netskope.com/company/careers/open-positions/?gh_jid=8437118"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:netskope:8437118"
+        },
         "8438235": {
           "alerted": true,
           "category": "Low priority",
@@ -302399,6 +303444,44 @@
           "tohuman_future": true,
           "tohuman_key": "greenhouse:netskope:8446454"
         },
+        "8446456": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-09T12:43:14+00:00",
+          "job": {
+            "company": "Netskope",
+            "id": "8446456",
+            "location": "Brazil",
+            "posted_at": "2026-12-09T05:05:52-05:00",
+            "source": "greenhouse",
+            "title": "Channel Solutions Engineer",
+            "updated_at": "2026-12-09T05:05:52-05:00",
+            "url": "https://www.netskope.com/company/careers/open-positions/?gh_jid=8446456"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:netskope:8446456"
+        },
+        "8446460": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-09T12:43:14+00:00",
+          "job": {
+            "company": "Netskope",
+            "id": "8446460",
+            "location": "Mexico",
+            "posted_at": "2026-12-09T05:30:00-05:00",
+            "source": "greenhouse",
+            "title": "Channel Solutions Engineer",
+            "updated_at": "2026-12-09T05:30:00-05:00",
+            "url": "https://www.netskope.com/company/careers/open-positions/?gh_jid=8446460"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:netskope:8446460"
+        },
         "8446531": {
           "alerted": true,
           "category": "Low priority",
@@ -302437,6 +303520,25 @@
           "tohuman_future": true,
           "tohuman_key": "greenhouse:netskope:8446551"
         },
+        "8446592": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-09T12:43:14+00:00",
+          "job": {
+            "company": "Netskope",
+            "id": "8446592",
+            "location": "Colombia",
+            "posted_at": "2026-12-09T05:19:19-05:00",
+            "source": "greenhouse",
+            "title": "Channel Solutions Engineer",
+            "updated_at": "2026-12-09T05:19:19-05:00",
+            "url": "https://www.netskope.com/company/careers/open-positions/?gh_jid=8446592"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:netskope:8446592"
+        },
         "8446606": {
           "alerted": true,
           "category": "Low priority",
@@ -302455,6 +303557,25 @@
           "score": 0,
           "tohuman_future": true,
           "tohuman_key": "greenhouse:netskope:8446606"
+        },
+        "8446615": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-09T12:43:14+00:00",
+          "job": {
+            "company": "Netskope",
+            "id": "8446615",
+            "location": "Argentina; Chile; Lima, Lima Province, Peru",
+            "posted_at": "2026-12-09T05:34:25-05:00",
+            "source": "greenhouse",
+            "title": "Solutions Engineer Manager ",
+            "updated_at": "2026-12-09T05:34:25-05:00",
+            "url": "https://www.netskope.com/company/careers/open-positions/?gh_jid=8446615"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:netskope:8446615"
         },
         "8446653": {
           "alerted": true,
@@ -303847,6 +304968,25 @@
           "score": 0,
           "tohuman_future": true,
           "tohuman_key": "greenhouse:newrelic:5481206008"
+        },
+        "5484599008": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-09T12:43:14+00:00",
+          "job": {
+            "company": "New Relic",
+            "id": "5484599008",
+            "location": "Bangalore, India",
+            "posted_at": "2026-12-09T00:53:07-05:00",
+            "source": "greenhouse",
+            "title": "Senior Salesforce Developer, Service Cloud",
+            "updated_at": "2026-12-09T00:53:07-05:00",
+            "url": "https://job-boards.greenhouse.io/newrelic/jobs/5484599008"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:newrelic:5484599008"
         },
         "5485210008": {
           "alerted": true,
@@ -309539,6 +310679,25 @@
           "score": 0,
           "tohuman_future": true,
           "tohuman_key": "greenhouse:okta:8184826"
+        },
+        "8185311": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-09T12:43:14+00:00",
+          "job": {
+            "company": "Okta",
+            "id": "8185311",
+            "location": "Bengaluru, India",
+            "posted_at": "2026-09-10T06:04:47-04:00",
+            "source": "greenhouse",
+            "title": "Senior Fullstack Engineer (Java + React.js)",
+            "updated_at": "2026-12-09T05:57:02-05:00",
+            "url": "https://www.okta.com/company/careers/opportunity/8185311?gh_jid=8185311"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:okta:8185311"
         },
         "8186035": {
           "alerted": true,
@@ -316378,6 +317537,44 @@
           "tohuman_future": true,
           "tohuman_key": "greenhouse:okta:8441027"
         },
+        "8443645": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-09T12:43:14+00:00",
+          "job": {
+            "company": "Okta",
+            "id": "8443645",
+            "location": "Bengaluru",
+            "posted_at": "2026-12-09T06:51:54-05:00",
+            "source": "greenhouse",
+            "title": "Staff Software Engineer - Authentication",
+            "updated_at": "2026-12-09T06:51:54-05:00",
+            "url": "https://www.okta.com/company/careers/opportunity/8443645?gh_jid=8443645"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:okta:8443645"
+        },
+        "8443723": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-09T12:43:14+00:00",
+          "job": {
+            "company": "Okta",
+            "id": "8443723",
+            "location": "Bengaluru",
+            "posted_at": "2026-12-09T06:57:38-05:00",
+            "source": "greenhouse",
+            "title": "Senior Software Engineer - Authentication",
+            "updated_at": "2026-12-09T06:57:38-05:00",
+            "url": "https://www.okta.com/company/careers/opportunity/8443723?gh_jid=8443723"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:okta:8443723"
+        },
         "8446246": {
           "alerted": true,
           "category": "Low priority",
@@ -316492,6 +317689,44 @@
           "tohuman_future": true,
           "tohuman_key": "greenhouse:okta:8450547"
         },
+        "8450555": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-09T12:43:14+00:00",
+          "job": {
+            "company": "Okta",
+            "id": "8450555",
+            "location": "Bengaluru",
+            "posted_at": "2026-12-09T02:55:26-05:00",
+            "source": "greenhouse",
+            "title": "Sr Manager, Engineering",
+            "updated_at": "2026-12-09T02:55:26-05:00",
+            "url": "https://www.okta.com/company/careers/opportunity/8450555?gh_jid=8450555"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:okta:8450555"
+        },
+        "8456152": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-09T12:43:14+00:00",
+          "job": {
+            "company": "Okta",
+            "id": "8456152",
+            "location": "London, United Kingdom",
+            "posted_at": "2026-12-09T06:11:52-05:00",
+            "source": "greenhouse",
+            "title": "Sales Strategy & Operations Manager, WEMEA & CEE",
+            "updated_at": "2026-12-09T06:11:52-05:00",
+            "url": "https://www.okta.com/company/careers/opportunity/8456152?gh_jid=8456152"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:okta:8456152"
+        },
         "8458019": {
           "alerted": true,
           "category": "Low priority",
@@ -316548,6 +317783,25 @@
           "score": 0,
           "tohuman_future": true,
           "tohuman_key": "greenhouse:okta:8458365"
+        },
+        "8462090": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-09T12:43:14+00:00",
+          "job": {
+            "company": "Okta",
+            "id": "8462090",
+            "location": "Bengaluru",
+            "posted_at": "2026-12-09T07:11:26-05:00",
+            "source": "greenhouse",
+            "title": "Senior Software Engineer- (System design & Java programming)",
+            "updated_at": "2026-12-09T07:11:26-05:00",
+            "url": "https://www.okta.com/company/careers/opportunity/8462090?gh_jid=8462090"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:okta:8462090"
         },
         "8463935": {
           "alerted": true,
@@ -319335,6 +320589,25 @@
           "score": 0,
           "tohuman_future": true,
           "tohuman_key": "greenhouse:onetrust:8414933"
+        },
+        "8414937": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-09T12:43:14+00:00",
+          "job": {
+            "company": "OneTrust",
+            "id": "8414937",
+            "location": "Bengaluru, India",
+            "posted_at": "2026-12-09T00:29:37-05:00",
+            "source": "greenhouse",
+            "title": "Manager - Delivery",
+            "updated_at": "2026-12-09T00:29:37-05:00",
+            "url": "https://job-boards.greenhouse.io/onetrust/jobs/8414937"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:onetrust:8414937"
         },
         "8433595": {
           "alerted": true,
@@ -331987,6 +333260,25 @@
           "score": 0,
           "tohuman_future": true,
           "tohuman_key": "greenhouse:recordedfuture:8966303002"
+        },
+        "8969785002": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-09T12:43:14+00:00",
+          "job": {
+            "company": "Recorded Future",
+            "id": "8969785002",
+            "location": "USA (Remote)",
+            "posted_at": "2026-12-08T20:41:22-05:00",
+            "source": "greenhouse",
+            "title": "Staff Platform Engineer",
+            "updated_at": "2026-12-08T20:41:22-05:00",
+            "url": "https://job-boards.greenhouse.io/recordedfuture/jobs/8969785002"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:recordedfuture:8969785002"
         },
         "8972261002": {
           "alerted": true,
@@ -350349,6 +351641,25 @@
           "tohuman_future": true,
           "tohuman_key": "greenhouse:robinhood:8435532"
         },
+        "8438502": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-09T12:43:14+00:00",
+          "job": {
+            "company": "Robinhood",
+            "id": "8438502",
+            "location": "Menlo Park, CA; New York, NY",
+            "posted_at": "2026-12-09T00:27:02-05:00",
+            "source": "greenhouse",
+            "title": "Senior Full Stack Engineer, Credit Cards",
+            "updated_at": "2026-12-09T00:27:02-05:00",
+            "url": "https://boards.greenhouse.io/robinhood/jobs/8438502?t=gh_src=&gh_jid=8438502"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:robinhood:8438502"
+        },
         "8447266": {
           "alerted": true,
           "category": "Low priority",
@@ -363222,6 +364533,25 @@
           "letter_sent": true,
           "score": 0
         },
+        "8011155003": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-09T12:43:14+00:00",
+          "job": {
+            "company": "Rocket Lab Corporation",
+            "id": "8011155003",
+            "location": "Auckland, NZ",
+            "posted_at": "2026-10-05T20:58:10-04:00",
+            "source": "greenhouse",
+            "title": "Buyer ",
+            "updated_at": "2026-12-08T22:30:10-05:00",
+            "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8011155003"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:rocketlab:8011155003"
+        },
         "8011160003": {
           "alerted": true,
           "category": "Low priority",
@@ -371115,6 +372445,25 @@
           "score": 0,
           "tohuman_future": true,
           "tohuman_key": "greenhouse:rocketlab:8229041003"
+        },
+        "8229087003": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-09T12:43:14+00:00",
+          "job": {
+            "company": "Rocket Lab Corporation",
+            "id": "8229087003",
+            "location": "Long Beach, CA",
+            "posted_at": "2026-12-08T21:47:40-05:00",
+            "source": "greenhouse",
+            "title": "Spacecraft GNC Engineer II",
+            "updated_at": "2026-12-08T21:47:40-05:00",
+            "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8229087003"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:rocketlab:8229087003"
         }
       },
       "started_at": "2026-11-04T04:15:02+00:00"
@@ -376663,6 +378012,25 @@
           "tohuman_future": true,
           "tohuman_key": "greenhouse:rubrik:8410806"
         },
+        "8411459": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-09T12:43:14+00:00",
+          "job": {
+            "company": "Rubrik Job Board",
+            "id": "8411459",
+            "location": "London, United Kingdom",
+            "posted_at": "2026-12-09T05:45:39-05:00",
+            "source": "greenhouse",
+            "title": "Director of International Communications",
+            "updated_at": "2026-12-09T05:45:39-05:00",
+            "url": "https://www.rubrik.com/company/careers/departments/job.8411459?gh_jid=8411459"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:rubrik:8411459"
+        },
         "8412766": {
           "alerted": true,
           "category": "Low priority",
@@ -376834,6 +378202,44 @@
           "tohuman_future": true,
           "tohuman_key": "greenhouse:rubrik:8429777"
         },
+        "8438350": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-09T12:43:14+00:00",
+          "job": {
+            "company": "Rubrik Job Board",
+            "id": "8438350",
+            "location": "London, United Kingdom",
+            "posted_at": "2026-12-09T04:22:19-05:00",
+            "source": "greenhouse",
+            "title": "Enterprise Sales Engineer",
+            "updated_at": "2026-12-09T06:50:16-05:00",
+            "url": "https://www.rubrik.com/company/careers/departments/job.8438350?gh_jid=8438350"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:rubrik:8438350"
+        },
+        "8445876": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-09T12:43:14+00:00",
+          "job": {
+            "company": "Rubrik Job Board",
+            "id": "8445876",
+            "location": "Tokyo, Japan",
+            "posted_at": "2026-12-09T00:53:46-05:00",
+            "source": "greenhouse",
+            "title": "Senior Technical Account Manager, Japan",
+            "updated_at": "2026-12-09T00:53:46-05:00",
+            "url": "https://www.rubrik.com/company/careers/departments/job.8445876?gh_jid=8445876"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:rubrik:8445876"
+        },
         "8463864": {
           "alerted": true,
           "category": "Low priority",
@@ -376852,6 +378258,25 @@
           "score": 0,
           "tohuman_future": true,
           "tohuman_key": "greenhouse:rubrik:8463864"
+        },
+        "8467698": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-09T12:43:14+00:00",
+          "job": {
+            "company": "Rubrik Job Board",
+            "id": "8467698",
+            "location": "London, United Kingdom ",
+            "posted_at": "2026-12-09T05:49:15-05:00",
+            "source": "greenhouse",
+            "title": "Event Marketing Manager - EMEA",
+            "updated_at": "2026-12-09T05:49:15-05:00",
+            "url": "https://www.rubrik.com/company/careers/departments/job.8467698?gh_jid=8467698"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:rubrik:8467698"
         }
       },
       "started_at": "2026-11-04T04:15:02+00:00"
@@ -465658,6 +467083,25 @@
           "tohuman_future": true,
           "tohuman_key": "greenhouse:spacex:8970046002"
         },
+        "8970063002": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-09T12:43:14+00:00",
+          "job": {
+            "company": "SpaceX",
+            "id": "8970063002",
+            "location": "New York City, NY",
+            "posted_at": "2026-12-08T23:33:24-05:00",
+            "source": "greenhouse",
+            "title": "Regional Director, Forward Deployed Engineering - Financial Services",
+            "updated_at": "2026-12-08T23:33:24-05:00",
+            "url": "https://boards.greenhouse.io/spacex/jobs/8970063002?gh_jid=8970063002"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:spacex:8970063002"
+        },
         "8970111002": {
           "alerted": true,
           "category": "Low priority",
@@ -468375,6 +469819,25 @@
           "tohuman_future": true,
           "tohuman_key": "greenhouse:spacex:8971834002"
         },
+        "8971838002": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-09T12:43:14+00:00",
+          "job": {
+            "company": "SpaceX",
+            "id": "8971838002",
+            "location": "Palo Alto, CA",
+            "posted_at": "2026-12-09T01:22:14-05:00",
+            "source": "greenhouse",
+            "title": "Technical Recruiter, X Engineering",
+            "updated_at": "2026-12-09T01:22:14-05:00",
+            "url": "https://boards.greenhouse.io/spacex/jobs/8971838002?gh_jid=8971838002"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:spacex:8971838002"
+        },
         "8971841002": {
           "alerted": true,
           "category": "Low priority",
@@ -469591,6 +471054,25 @@
           "tohuman_future": true,
           "tohuman_key": "greenhouse:spacex:8974916002"
         },
+        "8974927002": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-09T12:43:14+00:00",
+          "job": {
+            "company": "SpaceX",
+            "id": "8974927002",
+            "location": "Austin, TX",
+            "posted_at": "2026-12-08T21:33:21-05:00",
+            "source": "greenhouse",
+            "title": "Business Operations Analyst (SpaceXSI)",
+            "updated_at": "2026-12-08T21:34:04-05:00",
+            "url": "https://boards.greenhouse.io/spacex/jobs/8974927002?gh_jid=8974927002"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:spacex:8974927002"
+        },
         "8974933002": {
           "alerted": true,
           "category": "Low priority",
@@ -470066,6 +471548,25 @@
           "tohuman_future": true,
           "tohuman_key": "greenhouse:spacex:8976344002"
         },
+        "8976386002": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-09T12:43:14+00:00",
+          "job": {
+            "company": "SpaceX",
+            "id": "8976386002",
+            "location": "Austin, TX",
+            "posted_at": "2026-12-08T21:25:50-05:00",
+            "source": "greenhouse",
+            "title": "Business Operations Manager (SpaceXSI)",
+            "updated_at": "2026-12-08T21:26:05-05:00",
+            "url": "https://boards.greenhouse.io/spacex/jobs/8976386002?gh_jid=8976386002"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:spacex:8976386002"
+        },
         "8976476002": {
           "alerted": true,
           "category": "Low priority",
@@ -470332,6 +471833,25 @@
           "tohuman_future": true,
           "tohuman_key": "greenhouse:spacex:8977283002"
         },
+        "8977348002": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-09T12:43:14+00:00",
+          "job": {
+            "company": "SpaceX",
+            "id": "8977348002",
+            "location": "Cape Canaveral, FL",
+            "posted_at": "2026-12-08T20:16:40-05:00",
+            "source": "greenhouse",
+            "title": "Pipefitter",
+            "updated_at": "2026-12-08T20:17:34-05:00",
+            "url": "https://boards.greenhouse.io/spacex/jobs/8977348002?gh_jid=8977348002"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:spacex:8977348002"
+        },
         "8977475002": {
           "alerted": true,
           "category": "Low priority",
@@ -470388,6 +471908,82 @@
           "score": 0,
           "tohuman_future": true,
           "tohuman_key": "greenhouse:spacex:8977491002"
+        },
+        "8977560002": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-09T12:43:14+00:00",
+          "job": {
+            "company": "SpaceX",
+            "id": "8977560002",
+            "location": "Atlanta, GA",
+            "posted_at": "2026-12-08T21:41:21-05:00",
+            "source": "greenhouse",
+            "title": "Data Center Operations Technician (Night Shift)",
+            "updated_at": "2026-12-08T21:41:21-05:00",
+            "url": "https://boards.greenhouse.io/spacex/jobs/8977560002?gh_jid=8977560002"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:spacex:8977560002"
+        },
+        "8977562002": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-09T12:43:14+00:00",
+          "job": {
+            "company": "SpaceX",
+            "id": "8977562002",
+            "location": "Austin, TX",
+            "posted_at": "2026-12-08T21:46:25-05:00",
+            "source": "greenhouse",
+            "title": "Sr. SOC/ASIC Physical Design Engineer (Silicon)",
+            "updated_at": "2026-12-08T21:47:05-05:00",
+            "url": "https://boards.greenhouse.io/spacex/jobs/8977562002?gh_jid=8977562002"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:spacex:8977562002"
+        },
+        "8977564002": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-09T12:43:14+00:00",
+          "job": {
+            "company": "SpaceX",
+            "id": "8977564002",
+            "location": "Irvine, CA",
+            "posted_at": "2026-12-08T21:46:27-05:00",
+            "source": "greenhouse",
+            "title": "Sr. SOC/ASIC Physical Design Engineer (Silicon)",
+            "updated_at": "2026-12-08T22:04:52-05:00",
+            "url": "https://boards.greenhouse.io/spacex/jobs/8977564002?gh_jid=8977564002"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:spacex:8977564002"
+        },
+        "8977565002": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-09T12:43:14+00:00",
+          "job": {
+            "company": "SpaceX",
+            "id": "8977565002",
+            "location": "Palo Alto, CA",
+            "posted_at": "2026-12-08T21:46:29-05:00",
+            "source": "greenhouse",
+            "title": "Sr. SOC/ASIC Physical Design Engineer (Silicon)",
+            "updated_at": "2026-12-08T22:04:52-05:00",
+            "url": "https://boards.greenhouse.io/spacex/jobs/8977565002?gh_jid=8977565002"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:spacex:8977565002"
         }
       },
       "started_at": "2026-11-04T04:15:02+00:00"
@@ -487886,6 +489482,25 @@
           "tohuman_future": true,
           "tohuman_key": "greenhouse:stripe:8405746"
         },
+        "8405750": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-09T12:43:14+00:00",
+          "job": {
+            "company": "Stripe",
+            "id": "8405750",
+            "location": "Dublin ",
+            "posted_at": "2026-12-09T05:47:40-05:00",
+            "source": "greenhouse",
+            "title": "Engineering Manager - Risk Engineering",
+            "updated_at": "2026-12-09T05:47:40-05:00",
+            "url": "https://stripe.com/jobs/search?gh_jid=8405750"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:stripe:8405750"
+        },
         "8405752": {
           "alerted": true,
           "category": "Low priority",
@@ -489934,6 +491549,25 @@
           "score": 0,
           "tohuman_future": true,
           "tohuman_key": "greenhouse:sumologic:8442733"
+        },
+        "8467692": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-09T12:43:14+00:00",
+          "job": {
+            "company": "Sumo Logic",
+            "id": "8467692",
+            "location": "Sydney, New South Wales, Australia",
+            "posted_at": "2026-12-09T05:45:27-05:00",
+            "source": "greenhouse",
+            "title": "Commercial Account Executive III",
+            "updated_at": "2026-12-09T05:45:27-05:00",
+            "url": "https://job-boards.greenhouse.io/sumologic/jobs/8467692"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:sumologic:8467692"
         }
       },
       "started_at": "2026-11-04T04:15:02+00:00"
@@ -507340,6 +508974,25 @@
           "score": 0,
           "tohuman_future": true,
           "tohuman_key": "greenhouse:torq:6281540004"
+        },
+        "6283185004": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-09T12:43:14+00:00",
+          "job": {
+            "company": "Torq",
+            "id": "6283185004",
+            "location": "Spain",
+            "posted_at": "2026-12-09T01:42:56-05:00",
+            "source": "greenhouse",
+            "title": "Customer Success Engineering Manager (EMEA) ",
+            "updated_at": "2026-12-09T04:09:24-05:00",
+            "url": "https://job-boards.greenhouse.io/torq/jobs/6283185004"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:torq:6283185004"
         }
       },
       "started_at": "2026-11-04T04:15:02+00:00"
@@ -508832,6 +510485,25 @@
           "score": 0,
           "tohuman_future": true,
           "tohuman_key": "greenhouse:twilio:8246725"
+        },
+        "8247112": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-09T12:43:14+00:00",
+          "job": {
+            "company": "Twilio",
+            "id": "8247112",
+            "location": "Remote - India",
+            "posted_at": "2026-10-06T01:17:08-04:00",
+            "source": "greenhouse",
+            "title": "Software Engineer (L2)",
+            "updated_at": "2026-12-09T00:49:27-05:00",
+            "url": "https://job-boards.greenhouse.io/twilio/jobs/8247112"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:twilio:8247112"
         },
         "8247182": {
           "alerted": true,
@@ -533862,6 +535534,25 @@
           "letter_sent": true,
           "score": 0
         },
+        "5266827007": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-09T12:43:14+00:00",
+          "job": {
+            "company": "Zscaler",
+            "id": "5266827007",
+            "location": "Bangalore, IND",
+            "posted_at": "2026-12-09T02:05:53-05:00",
+            "source": "greenhouse",
+            "title": "Threat Researcher",
+            "updated_at": "2026-12-09T02:10:37-05:00",
+            "url": "https://job-boards.greenhouse.io/zscaler/jobs/5266827007"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:zscaler:5266827007"
+        },
         "5266829007": {
           "alerted": true,
           "category": "Low priority",
@@ -535529,6 +537220,25 @@
           "score": 0,
           "tohuman_future": true,
           "tohuman_key": "greenhouse:zscaler:5278563007"
+        },
+        "5278911007": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-09T12:43:14+00:00",
+          "job": {
+            "company": "Zscaler",
+            "id": "5278911007",
+            "location": "Australia - Update Location",
+            "posted_at": "2026-12-09T00:23:46-05:00",
+            "source": "greenhouse",
+            "title": "Senior Threat Researcher",
+            "updated_at": "2026-12-09T00:23:46-05:00",
+            "url": "https://job-boards.greenhouse.io/zscaler/jobs/5278911007"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:zscaler:5278911007"
         },
         "5279058007": {
           "alerted": true,
@@ -538191,6 +539901,25 @@
           "tohuman_future": true,
           "tohuman_key": "greenhouse:zscaler:5315118007"
         },
+        "5315918007": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-09T12:43:14+00:00",
+          "job": {
+            "company": "Zscaler",
+            "id": "5315918007",
+            "location": "Singapore - Update Location",
+            "posted_at": "2026-12-08T21:13:31-05:00",
+            "source": "greenhouse",
+            "title": "Senior Executive Assistant (Administration Manager)",
+            "updated_at": "2026-12-09T00:14:40-05:00",
+            "url": "https://job-boards.greenhouse.io/zscaler/jobs/5315918007"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:zscaler:5315918007"
+        },
         "5316333007": {
           "alerted": true,
           "category": "Low priority",
@@ -538285,6 +540014,25 @@
           "score": 0,
           "tohuman_future": true,
           "tohuman_key": "greenhouse:zscaler:5319126007"
+        },
+        "5320740007": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-09T12:43:14+00:00",
+          "job": {
+            "company": "Zscaler",
+            "id": "5320740007",
+            "location": "Remote - USA",
+            "posted_at": "2026-12-08T21:51:45-05:00",
+            "source": "greenhouse",
+            "title": "Commercial Sales Engineer - SMB",
+            "updated_at": "2026-12-08T21:51:45-05:00",
+            "url": "https://job-boards.greenhouse.io/zscaler/jobs/5320740007"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:zscaler:5320740007"
         }
       },
       "started_at": "2026-11-04T04:15:02+00:00"
@@ -587990,6 +589738,30 @@
           "tohuman_future": true,
           "tohuman_key": "usajobs:federal:895624900"
         },
+        "895702600": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-09T12:43:14+00:00",
+          "job": {
+            "closes_at": "2027-03-08T23:59:59.9970",
+            "company": "Naval Sea Systems Command",
+            "employment_type": "",
+            "hiring_paths": [
+              "public"
+            ],
+            "id": "895702600",
+            "intern_type": false,
+            "location": "Dam Neck Naval Facility, Virginia Beach, Virginia",
+            "posted_at": "2026-12-09T00:00:00.0000",
+            "source": "usajobs",
+            "title": "ENGINEER/SCIENTIST",
+            "url": "https://www.usajobs.gov:443/job/895702600"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "usajobs:federal:895702600"
+        },
         "895751000": {
           "alerted": true,
           "category": "Low priority",
@@ -588017,6 +589789,132 @@
           "score": 0,
           "tohuman_future": true,
           "tohuman_key": "usajobs:federal:895751000"
+        },
+        "895754700": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-09T12:43:14+00:00",
+          "job": {
+            "closes_at": "2026-12-15T23:59:59.9970",
+            "company": "Defense Information Systems Agency",
+            "employment_type": "",
+            "hiring_paths": [
+              "public"
+            ],
+            "id": "895754700",
+            "intern_type": false,
+            "location": "Fort Huachuca, Arizona",
+            "posted_at": "2026-12-09T00:00:00.0000",
+            "source": "usajobs",
+            "title": "SUPV INTERDISCIPLINARY",
+            "url": "https://www.usajobs.gov:443/job/895754700"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "usajobs:federal:895754700"
+        },
+        "895843700": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-09T12:43:14+00:00",
+          "job": {
+            "closes_at": "2027-06-07T23:59:59.9970",
+            "company": "Naval Air Systems Command",
+            "employment_type": "",
+            "hiring_paths": [
+              "public"
+            ],
+            "id": "895843700",
+            "intern_type": false,
+            "location": "Patuxent River, Maryland",
+            "posted_at": "2026-12-09T00:00:00.0000",
+            "source": "usajobs",
+            "title": "INTERDISCIPLINARY ENGINEER",
+            "url": "https://www.usajobs.gov:443/job/895843700"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "usajobs:federal:895843700"
+        },
+        "895844700": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-09T12:43:14+00:00",
+          "job": {
+            "closes_at": "2026-12-23T23:59:59.9970",
+            "company": "Naval Sea Systems Command",
+            "employment_type": "",
+            "hiring_paths": [
+              "fed-transition",
+              "disability",
+              "fed-internal-search",
+              "land",
+              "mspouse",
+              "special-authorities",
+              "vet"
+            ],
+            "id": "895844700",
+            "intern_type": false,
+            "location": "Naval Base Newport, Rhode Island",
+            "posted_at": "2026-12-09T00:00:00.0000",
+            "source": "usajobs",
+            "title": "SUPERVISORY ENGINEER/SCIENTIST or MANAGER",
+            "url": "https://www.usajobs.gov:443/job/895844700"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "usajobs:federal:895844700"
+        },
+        "895846300": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-09T12:43:14+00:00",
+          "job": {
+            "closes_at": "2026-12-18T23:59:59.9970",
+            "company": "Federal Aviation Administration",
+            "employment_type": "",
+            "hiring_paths": [
+              "fed-internal-search"
+            ],
+            "id": "895846300",
+            "intern_type": false,
+            "location": "Oklahoma City, Oklahoma",
+            "posted_at": "2026-12-09T00:00:00.0000",
+            "source": "usajobs",
+            "title": "Electronics Engineer",
+            "url": "https://www.usajobs.gov:443/job/895846300"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "usajobs:federal:895846300"
+        },
+        "895846600": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-09T12:43:14+00:00",
+          "job": {
+            "closes_at": "2026-12-18T23:59:59.9970",
+            "company": "Federal Aviation Administration",
+            "employment_type": "",
+            "hiring_paths": [
+              "fed-internal-search"
+            ],
+            "id": "895846600",
+            "intern_type": false,
+            "location": "Oklahoma City, Oklahoma",
+            "posted_at": "2026-12-09T00:00:00.0000",
+            "source": "usajobs",
+            "title": "Electronics Engineer",
+            "url": "https://www.usajobs.gov:443/job/895846600"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "usajobs:federal:895846600"
         }
       },
       "started_at": "2026-11-04T04:38:10+00:00"
@@ -589153,6 +591051,25 @@
           "letter_sent": true,
           "score": 0
         },
+        "/job/Bangalore-In/Senior-Director---AI-Engineering_R1004318": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-09T12:43:14+00:00",
+          "job": {
+            "company": "Capital One",
+            "employment_type": "",
+            "id": "/job/Bangalore-In/Senior-Director---AI-Engineering_R1004318",
+            "location": "Bangalore, In",
+            "posted_at": "",
+            "source": "workday",
+            "title": "Senior Director - AI Engineering",
+            "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Bangalore-In/Senior-Director---AI-Engineering_R1004318"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "workday:capitalone.wd12.Capital_One:/job/Bangalore-In/Senior-Director---AI-Engineering_R1004318"
+        },
         "/job/Bangalore-In/Senior-Director---Machine-Learning-Engineering_R1004320": {
           "alerted": true,
           "category": "Low priority",
@@ -589190,6 +591107,25 @@
           "score": 0,
           "tohuman_future": true,
           "tohuman_key": "workday:capitalone.wd12.Capital_One:/job/Bangalore-In/Senior-Director---Software-Engineering_R1004319-1"
+        },
+        "/job/Bangalore-In/Senior-Director--Project-Management_R1006161": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-09T12:43:14+00:00",
+          "job": {
+            "company": "Capital One",
+            "employment_type": "",
+            "id": "/job/Bangalore-In/Senior-Director--Project-Management_R1006161",
+            "location": "Bangalore, In",
+            "posted_at": "",
+            "source": "workday",
+            "title": "Senior Director, Project Management",
+            "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Bangalore-In/Senior-Director--Project-Management_R1006161"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "workday:capitalone.wd12.Capital_One:/job/Bangalore-In/Senior-Director--Project-Management_R1006161"
         },
         "/job/Bangalore-In/Senior-Lead-Software-Engineer_R248677-1": {
           "alerted": true,
@@ -589243,6 +591179,25 @@
           "score": 0,
           "tohuman_future": true,
           "tohuman_key": "workday:capitalone.wd12.Capital_One:/job/Bangalore-In/Senior-Manager--Associate-Relations_R1006893"
+        },
+        "/job/Bangalore-In/Senior-Manager--Product-Management_R1007054-2": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-09T12:43:14+00:00",
+          "job": {
+            "company": "Capital One",
+            "employment_type": "",
+            "id": "/job/Bangalore-In/Senior-Manager--Product-Management_R1007054-2",
+            "location": "Bangalore, In",
+            "posted_at": "",
+            "source": "workday",
+            "title": "Senior Manager, Product Management",
+            "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Bangalore-In/Senior-Manager--Product-Management_R1007054-2"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "workday:capitalone.wd12.Capital_One:/job/Bangalore-In/Senior-Manager--Product-Management_R1007054-2"
         },
         "/job/Bangalore-In/Sr-Director-Product-Management_R1000787-2": {
           "alerted": true,
@@ -616987,6 +618942,25 @@
           "letter_sent": true,
           "score": 0
         },
+        "/job/McLean-VA/Sr-Manager--Product-Management---Enterprise-Data-Storage-and-Consumption_R1007278-1": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-09T12:43:14+00:00",
+          "job": {
+            "company": "Capital One",
+            "employment_type": "",
+            "id": "/job/McLean-VA/Sr-Manager--Product-Management---Enterprise-Data-Storage-and-Consumption_R1007278-1",
+            "location": "3 Locations",
+            "posted_at": "",
+            "source": "workday",
+            "title": "Sr. Manager, Product Management - Enterprise Data Storage and Consumption",
+            "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Sr-Manager--Product-Management---Enterprise-Data-Storage-and-Consumption_R1007278-1"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "workday:capitalone.wd12.Capital_One:/job/McLean-VA/Sr-Manager--Product-Management---Enterprise-Data-Storage-and-Consumption_R1007278-1"
+        },
         "/job/McLean-VA/Sr-Manager--Product-Management---HR-Products---Data_R1003479-1": {
           "alerted": true,
           "category": "Low priority",
@@ -624605,6 +626579,25 @@
           "letter_sent": true,
           "score": 0
         },
+        "/job/Nottingham--Eng/Legal-Operations-Support---Principal-Coordinator_R1007168": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-09T12:43:14+00:00",
+          "job": {
+            "company": "Capital One",
+            "employment_type": "",
+            "id": "/job/Nottingham--Eng/Legal-Operations-Support---Principal-Coordinator_R1007168",
+            "location": "Nottingham,  Eng",
+            "posted_at": "",
+            "source": "workday",
+            "title": "Legal Operations Support - Principal Coordinator",
+            "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Nottingham--Eng/Legal-Operations-Support---Principal-Coordinator_R1007168"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "workday:capitalone.wd12.Capital_One:/job/Nottingham--Eng/Legal-Operations-Support---Principal-Coordinator_R1007168"
+        },
         "/job/Nottingham--Eng/Operations-Delivery-Lead---Complaints_R1004321": {
           "alerted": true,
           "category": "Low priority",
@@ -624746,6 +626739,25 @@
           },
           "letter_sent": true,
           "score": 0
+        },
+        "/job/Nottingham--Eng/Regulatory-Affairs-Paralegal_R1007167": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-09T12:43:14+00:00",
+          "job": {
+            "company": "Capital One",
+            "employment_type": "",
+            "id": "/job/Nottingham--Eng/Regulatory-Affairs-Paralegal_R1007167",
+            "location": "Nottingham,  Eng",
+            "posted_at": "",
+            "source": "workday",
+            "title": "Regulatory Affairs Paralegal",
+            "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Nottingham--Eng/Regulatory-Affairs-Paralegal_R1007167"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "workday:capitalone.wd12.Capital_One:/job/Nottingham--Eng/Regulatory-Affairs-Paralegal_R1007167"
         },
         "/job/Nottingham--Eng/Salesforce-Platform-Manager_R999589": {
           "alerted": true,
@@ -629801,6 +631813,25 @@
           "letter_sent": true,
           "score": 0
         },
+        "/job/Richmond-VA/Delivery-Consultant-Process-Manager--Associate---Bank-Contact-Center--Work-from-Home-_R1007106-1": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-09T12:43:14+00:00",
+          "job": {
+            "company": "Capital One",
+            "employment_type": "",
+            "id": "/job/Richmond-VA/Delivery-Consultant-Process-Manager--Associate---Bank-Contact-Center--Work-from-Home-_R1007106-1",
+            "location": "2 Locations",
+            "posted_at": "",
+            "source": "workday",
+            "title": "Delivery Consultant Process Manager, Associate - Bank Contact Center (Work from Home)",
+            "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Richmond-VA/Delivery-Consultant-Process-Manager--Associate---Bank-Contact-Center--Work-from-Home-_R1007106-1"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "workday:capitalone.wd12.Capital_One:/job/Richmond-VA/Delivery-Consultant-Process-Manager--Associate---Bank-Contact-Center--Work-from-Home-_R1007106-1"
+        },
         "/job/Richmond-VA/Dining-Specialist--Associate---Velocity-Black--Remote-_R246715-1": {
           "alerted": true,
           "category": "Low priority",
@@ -632732,6 +634763,25 @@
           "score": 0,
           "tohuman_future": true,
           "tohuman_key": "workday:capitalone.wd12.Capital_One:/job/Richmond-VA/Process-Coordinator--Subpoena-Fulfillment--Hybrid-_R1006079-1"
+        },
+        "/job/Richmond-VA/Process-Manager--Principal-Associate----Enterprise-Payments-Strategy---Analytics--Hybrid-_R1007122": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-09T12:43:14+00:00",
+          "job": {
+            "company": "Capital One",
+            "employment_type": "",
+            "id": "/job/Richmond-VA/Process-Manager--Principal-Associate----Enterprise-Payments-Strategy---Analytics--Hybrid-_R1007122",
+            "location": "2 Locations",
+            "posted_at": "",
+            "source": "workday",
+            "title": "Process Manager, Principal Associate -  Enterprise Payments Strategy & Analytics (Hybrid)",
+            "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Richmond-VA/Process-Manager--Principal-Associate----Enterprise-Payments-Strategy---Analytics--Hybrid-_R1007122"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "workday:capitalone.wd12.Capital_One:/job/Richmond-VA/Process-Manager--Principal-Associate----Enterprise-Payments-Strategy---Analytics--Hybrid-_R1007122"
         },
         "/job/Richmond-VA/Product-Manager--Customer-Identity---Credential-Management---Digital-Enrollments_R1005443-1": {
           "alerted": true,
@@ -636140,6 +638190,25 @@
           },
           "letter_sent": true,
           "score": 0
+        },
+        "/job/Rockville-MD/Full-Time-Branch-Ambassador---Falls-Grove_R1007284-1": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-09T12:43:14+00:00",
+          "job": {
+            "company": "Capital One",
+            "employment_type": "",
+            "id": "/job/Rockville-MD/Full-Time-Branch-Ambassador---Falls-Grove_R1007284-1",
+            "location": "Rockville, MD",
+            "posted_at": "",
+            "source": "workday",
+            "title": "Full Time Branch Ambassador - Falls Grove",
+            "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Rockville-MD/Full-Time-Branch-Ambassador---Falls-Grove_R1007284-1"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "workday:capitalone.wd12.Capital_One:/job/Rockville-MD/Full-Time-Branch-Ambassador---Falls-Grove_R1007284-1"
         },
         "/job/Ronkonkoma-NY/Part-Time-Branch-Ambassador---Central-Suffolk-Area_R1005879-1": {
           "alerted": true,
