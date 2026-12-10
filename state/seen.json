@@ -650806,8 +650806,9 @@
         "input_words": 286,
         "month": "2026-12",
         "notified": false,
+        "reason": "Rewrite did not pass conservative factual verification",
         "reserved_words": 370,
-        "status": "attempted"
+        "status": "rejected"
       },
       "greenhouse:lucidmotors:5290776007": {
         "delivered": "original",
