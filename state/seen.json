@@ -25172,6 +25172,25 @@
           "tohuman_future": true,
           "tohuman_key": "ashby:cohere:03cd844a-ab8d-42f0-b1f6-4b933ee7859e"
         },
+        "04bc8710-3c77-4190-b757-d5e04d4f601a": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-12T17:25:24+00:00",
+          "job": {
+            "company": "cohere",
+            "id": "04bc8710-3c77-4190-b757-d5e04d4f601a",
+            "intern_type": false,
+            "location": "Ottawa",
+            "posted_at": "2026-12-12T11:21:52.914+00:00",
+            "source": "ashby",
+            "title": "Senior Account Executive - Public Sector (Defence & Intelligence)",
+            "url": "https://jobs.ashbyhq.com/cohere/04bc8710-3c77-4190-b757-d5e04d4f601a"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "ashby:cohere:04bc8710-3c77-4190-b757-d5e04d4f601a"
+        },
         "068e9b49-e22b-493c-824f-0cc52840c80c": {
           "alerted": true,
           "category": "Low priority",
@@ -26441,6 +26460,25 @@
           "score": 0,
           "tohuman_future": true,
           "tohuman_key": "ashby:cohere:6d2d5e2e-46bd-4da5-9e03-573578424976"
+        },
+        "6e49d40c-c789-40cf-9032-9a9db986feeb": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-12T17:25:24+00:00",
+          "job": {
+            "company": "cohere",
+            "id": "6e49d40c-c789-40cf-9032-9a9db986feeb",
+            "intern_type": false,
+            "location": "Ottawa",
+            "posted_at": "2026-12-12T15:03:18.753+00:00",
+            "source": "ashby",
+            "title": "Senior Account Executive - Public Sector (Federal Civilian)",
+            "url": "https://jobs.ashbyhq.com/cohere/6e49d40c-c789-40cf-9032-9a9db986feeb"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "ashby:cohere:6e49d40c-c789-40cf-9032-9a9db986feeb"
         },
         "6feace09-9785-4f66-92e7-a310dd513cb0": {
           "alerted": true,
@@ -93743,6 +93781,44 @@
           "score": 0,
           "tohuman_future": true,
           "tohuman_key": "greenhouse:anthropic:5506813008"
+        },
+        "5506847008": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-12T17:25:24+00:00",
+          "job": {
+            "company": "Anthropic",
+            "id": "5506847008",
+            "location": "New York City, NY; San Francisco, CA; Washington, DC",
+            "posted_at": "2026-12-11T22:33:03-05:00",
+            "source": "greenhouse",
+            "title": "Policy Design Lead, Health",
+            "updated_at": "2026-12-11T22:33:03-05:00",
+            "url": "https://job-boards.greenhouse.io/anthropic/jobs/5506847008"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:anthropic:5506847008"
+        },
+        "5506867008": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-12T17:25:24+00:00",
+          "job": {
+            "company": "Anthropic",
+            "id": "5506867008",
+            "location": "Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC",
+            "posted_at": "2026-12-11T22:25:20-05:00",
+            "source": "greenhouse",
+            "title": "Safeguards Enforcement Analyst, Geo Operations",
+            "updated_at": "2026-12-11T22:25:20-05:00",
+            "url": "https://job-boards.greenhouse.io/anthropic/jobs/5506867008"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:anthropic:5506867008"
         },
         "5506885008": {
           "alerted": true,
@@ -202152,6 +202228,25 @@
           "score": 0,
           "tohuman_future": true,
           "tohuman_key": "greenhouse:dragos:5480882008"
+        },
+        "5481083008": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-12T17:25:24+00:00",
+          "job": {
+            "company": "Dragos",
+            "id": "5481083008",
+            "location": "India",
+            "posted_at": "2026-12-12T11:55:45-05:00",
+            "source": "greenhouse",
+            "title": "Country Manager - Sales",
+            "updated_at": "2026-12-12T11:55:45-05:00",
+            "url": "https://job-boards.greenhouse.io/dragos/jobs/5481083008"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:dragos:5481083008"
         },
         "5481214008": {
           "alerted": true,
@@ -322167,6 +322262,25 @@
           },
           "letter_sent": true,
           "score": 0
+        },
+        "8088417": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-12T17:25:24+00:00",
+          "job": {
+            "company": "Okta",
+            "id": "8088417",
+            "location": "Washington D.C.",
+            "posted_at": "2026-07-28T13:14:55-04:00",
+            "source": "greenhouse",
+            "title": "Corporate Counsel, U.S. Federal,  Defense and National Security Compliance",
+            "updated_at": "2026-12-11T22:56:49-05:00",
+            "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8088417"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:okta:8088417"
         },
         "8088491": {
           "alerted": true,
@@ -483101,6 +483215,25 @@
           "tohuman_future": true,
           "tohuman_key": "greenhouse:spacex:8970119002"
         },
+        "8970537002": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-12T17:25:24+00:00",
+          "job": {
+            "company": "SpaceX",
+            "id": "8970537002",
+            "location": "Memphis, TN",
+            "posted_at": "2026-12-12T09:00:32-05:00",
+            "source": "greenhouse",
+            "title": "Sr. Government Affairs Manager (Permitting/ Compliance)",
+            "updated_at": "2026-12-12T09:00:32-05:00",
+            "url": "https://boards.greenhouse.io/spacex/jobs/8970537002?gh_jid=8970537002"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:spacex:8970537002"
+        },
         "8970652002": {
           "alerted": true,
           "category": "Low priority",
@@ -489237,6 +489370,25 @@
           "score": 0,
           "tohuman_future": true,
           "tohuman_key": "greenhouse:spacex:8980073002"
+        },
+        "8980084002": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-12T17:25:24+00:00",
+          "job": {
+            "company": "SpaceX",
+            "id": "8980084002",
+            "location": "Hawthorne, CA",
+            "posted_at": "2026-12-11T22:30:24-05:00",
+            "source": "greenhouse",
+            "title": "Supervisor, Production (COPV) – 2nd Shift",
+            "updated_at": "2026-12-11T22:30:24-05:00",
+            "url": "https://boards.greenhouse.io/spacex/jobs/8980084002?gh_jid=8980084002"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:spacex:8980084002"
         },
         "8980089002": {
           "alerted": true,
@@ -501266,6 +501418,25 @@
           },
           "letter_sent": true,
           "score": 0
+        },
+        "8240576": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-12T17:25:24+00:00",
+          "job": {
+            "company": "Stripe",
+            "id": "8240576",
+            "location": "SF",
+            "posted_at": "2026-12-11T23:55:26-05:00",
+            "source": "greenhouse",
+            "title": "Social Media Lead",
+            "updated_at": "2026-12-11T23:55:26-05:00",
+            "url": "https://stripe.com/jobs/search?gh_jid=8240576"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:stripe:8240576"
         },
         "8241260": {
           "alerted": true,
@@ -533605,6 +533776,63 @@
           "score": 0,
           "tohuman_future": true,
           "tohuman_key": "greenhouse:twilio:8470849"
+        },
+        "8476922": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-12T17:25:24+00:00",
+          "job": {
+            "company": "Twilio",
+            "id": "8476922",
+            "location": "Remote - US",
+            "posted_at": "2026-12-12T10:27:33-05:00",
+            "source": "greenhouse",
+            "title": "Machine Learning Engineer L2",
+            "updated_at": "2026-12-12T10:27:33-05:00",
+            "url": "https://job-boards.greenhouse.io/twilio/jobs/8476922"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:twilio:8476922"
+        },
+        "8476924": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-12T17:25:24+00:00",
+          "job": {
+            "company": "Twilio",
+            "id": "8476924",
+            "location": "Remote - US",
+            "posted_at": "2026-12-12T10:43:56-05:00",
+            "source": "greenhouse",
+            "title": "Software Engineer (L2)",
+            "updated_at": "2026-12-12T10:43:56-05:00",
+            "url": "https://job-boards.greenhouse.io/twilio/jobs/8476924"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:twilio:8476924"
+        },
+        "8476926": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-12T17:25:24+00:00",
+          "job": {
+            "company": "Twilio",
+            "id": "8476926",
+            "location": "Remote - US",
+            "posted_at": "2026-12-12T10:38:35-05:00",
+            "source": "greenhouse",
+            "title": "Machine Learning Engineer L3",
+            "updated_at": "2026-12-12T10:38:35-05:00",
+            "url": "https://job-boards.greenhouse.io/twilio/jobs/8476926"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:twilio:8476926"
         }
       },
       "started_at": "2026-11-04T04:15:02+00:00"
