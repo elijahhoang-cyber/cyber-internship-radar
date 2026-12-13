@@ -26480,6 +26480,25 @@
           "tohuman_future": true,
           "tohuman_key": "ashby:cohere:6e49d40c-c789-40cf-9032-9a9db986feeb"
         },
+        "6f4d4ffc-e72e-4bb6-beb9-ce8f20d1e3b2": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-13T06:59:14+00:00",
+          "job": {
+            "company": "cohere",
+            "id": "6f4d4ffc-e72e-4bb6-beb9-ce8f20d1e3b2",
+            "intern_type": false,
+            "location": "Montreal",
+            "posted_at": "2026-12-12T18:40:50.901+00:00",
+            "source": "ashby",
+            "title": "Senior Account Executive - Public Sector (Federal Civilian)",
+            "url": "https://jobs.ashbyhq.com/cohere/6f4d4ffc-e72e-4bb6-beb9-ce8f20d1e3b2"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "ashby:cohere:6f4d4ffc-e72e-4bb6-beb9-ce8f20d1e3b2"
+        },
         "6feace09-9785-4f66-92e7-a310dd513cb0": {
           "alerted": true,
           "category": "Low priority",
@@ -27512,6 +27531,25 @@
           "score": 0,
           "tohuman_future": true,
           "tohuman_key": "ashby:cohere:c4192057-43fa-45c9-a40e-6f29131bf11d"
+        },
+        "c6629143-1348-434e-9fb1-0c20b45f88e5": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-13T06:59:14+00:00",
+          "job": {
+            "company": "cohere",
+            "id": "c6629143-1348-434e-9fb1-0c20b45f88e5",
+            "intern_type": false,
+            "location": "Montreal",
+            "posted_at": "2026-12-12T18:40:46.666+00:00",
+            "source": "ashby",
+            "title": "Directeur(trice) de comptes principal(e) – Secteur public (Montréal et Est du Canada) / Senior Account Executive - Public Sector (Montreal & Eastern Canada)",
+            "url": "https://jobs.ashbyhq.com/cohere/c6629143-1348-434e-9fb1-0c20b45f88e5"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "ashby:cohere:c6629143-1348-434e-9fb1-0c20b45f88e5"
         },
         "c80f0fe9-3fc4-49fe-9f26-a7115350b1fc": {
           "alerted": true,
@@ -129479,6 +129517,63 @@
           "score": 0,
           "tohuman_future": true,
           "tohuman_key": "greenhouse:brex:8983663002"
+        },
+        "8984568002": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-13T06:59:14+00:00",
+          "job": {
+            "company": "Brex",
+            "id": "8984568002",
+            "location": "San Francisco, California, United States",
+            "posted_at": "2026-12-13T01:29:28-05:00",
+            "source": "greenhouse",
+            "title": "Head of Small Business & Startup Sales",
+            "updated_at": "2026-12-13T01:31:37-05:00",
+            "url": "https://www.brex.com/careers/8984568002?gh_jid=8984568002"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:brex:8984568002"
+        },
+        "8984569002": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-13T06:59:14+00:00",
+          "job": {
+            "company": "Brex",
+            "id": "8984569002",
+            "location": "Seattle, Washington, United States",
+            "posted_at": "2026-12-13T01:29:30-05:00",
+            "source": "greenhouse",
+            "title": "Head of Small Business & Startup Sales",
+            "updated_at": "2026-12-13T01:31:49-05:00",
+            "url": "https://www.brex.com/careers/8984569002?gh_jid=8984569002"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:brex:8984569002"
+        },
+        "8984570002": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-13T06:59:14+00:00",
+          "job": {
+            "company": "Brex",
+            "id": "8984570002",
+            "location": "New York, New York, United States",
+            "posted_at": "2026-12-13T01:29:59-05:00",
+            "source": "greenhouse",
+            "title": "Head of Small Business & Startup Sales",
+            "updated_at": "2026-12-13T01:32:03-05:00",
+            "url": "https://www.brex.com/careers/8984570002?gh_jid=8984570002"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:brex:8984570002"
         }
       },
       "started_at": "2026-11-04T04:15:02+00:00"
@@ -146438,6 +146533,25 @@
           "tohuman_future": true,
           "tohuman_key": "greenhouse:cloudflare:8384276"
         },
+        "8384330": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-13T06:59:14+00:00",
+          "job": {
+            "company": "Cloudflare",
+            "id": "8384330",
+            "location": "Hybrid",
+            "posted_at": "2026-12-12T15:22:02-05:00",
+            "source": "greenhouse",
+            "title": "Technical Program Manager, Data Center Spares and RMA",
+            "updated_at": "2026-12-12T15:24:08-05:00",
+            "url": "https://boards.greenhouse.io/cloudflare/jobs/8384330?gh_jid=8384330"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:cloudflare:8384330"
+        },
         "8384364": {
           "alerted": true,
           "category": "Low priority",
@@ -157198,6 +157312,25 @@
           "tohuman_future": true,
           "tohuman_key": "greenhouse:coinbase:8474238"
         },
+        "8477646": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-13T06:59:14+00:00",
+          "job": {
+            "company": "Coinbase",
+            "id": "8477646",
+            "location": "Remote - USA",
+            "posted_at": "2026-12-12T13:22:10-05:00",
+            "source": "greenhouse",
+            "title": "Senior Technical Program Manager, Onboarding, Growth & Yield",
+            "updated_at": "2026-12-12T13:22:10-05:00",
+            "url": "https://www.coinbase.com/careers/positions/8477646?gh_jid=8477646"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:coinbase:8477646"
+        },
         "8477722": {
           "alerted": true,
           "category": "Low priority",
@@ -157216,6 +157349,25 @@
           "score": 0,
           "tohuman_future": true,
           "tohuman_key": "greenhouse:coinbase:8477722"
+        },
+        "8480111": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-13T06:59:14+00:00",
+          "job": {
+            "company": "Coinbase",
+            "id": "8480111",
+            "location": "Remote - USA",
+            "posted_at": "2026-12-12T13:22:08-05:00",
+            "source": "greenhouse",
+            "title": "Senior Technical Program Manager, CDP & Coinbase for Agents",
+            "updated_at": "2026-12-12T13:22:08-05:00",
+            "url": "https://www.coinbase.com/careers/positions/8480111?gh_jid=8480111"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:coinbase:8480111"
         }
       },
       "started_at": "2026-11-04T04:15:02+00:00"
@@ -291142,6 +291294,44 @@
           "tohuman_future": true,
           "tohuman_key": "greenhouse:lucidmotors:5299250007"
         },
+        "5299285007": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-13T06:59:14+00:00",
+          "job": {
+            "company": "Lucid Motors",
+            "id": "5299285007",
+            "location": "Saudi Arabia",
+            "posted_at": "2026-12-13T01:42:45-05:00",
+            "source": "greenhouse",
+            "title": "Facilities Supervisor",
+            "updated_at": "2026-12-13T01:42:45-05:00",
+            "url": "https://lucidmotors.com/careers/search/5299285007?gh_jid=5299285007"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:lucidmotors:5299285007"
+        },
+        "5299397007": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-13T06:59:14+00:00",
+          "job": {
+            "company": "Lucid Motors",
+            "id": "5299397007",
+            "location": "Saudi Arabia",
+            "posted_at": "2026-12-13T01:59:27-05:00",
+            "source": "greenhouse",
+            "title": "Jr. Paint Technician",
+            "updated_at": "2026-12-13T01:59:27-05:00",
+            "url": "https://lucidmotors.com/careers/search/5299397007?gh_jid=5299397007"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:lucidmotors:5299397007"
+        },
         "5299605007": {
           "alerted": true,
           "category": "Low priority",
@@ -291293,6 +291483,44 @@
           "score": 0,
           "tohuman_future": true,
           "tohuman_key": "greenhouse:lucidmotors:5299769007"
+        },
+        "5299777007": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-13T06:59:14+00:00",
+          "job": {
+            "company": "Lucid Motors",
+            "id": "5299777007",
+            "location": "Saudi Arabia",
+            "posted_at": "2026-12-13T01:43:28-05:00",
+            "source": "greenhouse",
+            "title": "Sr. Maintenance Engineer - Mechanical ",
+            "updated_at": "2026-12-13T01:43:28-05:00",
+            "url": "https://lucidmotors.com/careers/search/5299777007?gh_jid=5299777007"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:lucidmotors:5299777007"
+        },
+        "5299779007": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-13T06:59:14+00:00",
+          "job": {
+            "company": "Lucid Motors",
+            "id": "5299779007",
+            "location": "Saudi Arabia",
+            "posted_at": "2026-12-13T01:47:05-05:00",
+            "source": "greenhouse",
+            "title": "Sr. Maintenance Engineer - Robotics ",
+            "updated_at": "2026-12-13T01:57:04-05:00",
+            "url": "https://lucidmotors.com/careers/search/5299779007?gh_jid=5299779007"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:lucidmotors:5299779007"
         },
         "5299781007": {
           "alerted": true,
@@ -291502,6 +291730,25 @@
           "score": 0,
           "tohuman_future": true,
           "tohuman_key": "greenhouse:lucidmotors:5299942007"
+        },
+        "5300005007": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-13T06:59:14+00:00",
+          "job": {
+            "company": "Lucid Motors",
+            "id": "5300005007",
+            "location": "Saudi Arabia",
+            "posted_at": "2026-12-13T01:59:51-05:00",
+            "source": "greenhouse",
+            "title": "Production Operator",
+            "updated_at": "2026-12-13T01:59:51-05:00",
+            "url": "https://lucidmotors.com/careers/search/5300005007?gh_jid=5300005007"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:lucidmotors:5300005007"
         },
         "5300052007": {
           "alerted": true,
@@ -361109,6 +361356,25 @@
           "tohuman_future": true,
           "tohuman_key": "greenhouse:relativity:8982348002"
         },
+        "8982353002": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-13T06:59:14+00:00",
+          "job": {
+            "company": "Relativity Space",
+            "id": "8982353002",
+            "location": "Long Beach, California, United States",
+            "posted_at": "2026-12-12T18:30:47-05:00",
+            "source": "greenhouse",
+            "title": "Senior Avionics Test Systems Engineer",
+            "updated_at": "2026-12-12T18:30:47-05:00",
+            "url": "https://boards.greenhouse.io/relativity/jobs/8982353002?gh_jid=8982353002"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:relativity:8982353002"
+        },
         "8982705002": {
           "alerted": true,
           "category": "Low priority",
@@ -387133,6 +387399,25 @@
           "score": 0,
           "tohuman_future": true,
           "tohuman_key": "greenhouse:rocketlab:8229068003"
+        },
+        "8229070003": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-13T06:59:14+00:00",
+          "job": {
+            "company": "Rocket Lab Corporation",
+            "id": "8229070003",
+            "location": "Pasadena, CA",
+            "posted_at": "2026-12-12T14:02:34-05:00",
+            "source": "greenhouse",
+            "title": "Senior Manufacturing Engineer I – Optomechanical",
+            "updated_at": "2026-12-12T14:02:34-05:00",
+            "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8229070003"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:rocketlab:8229070003"
         },
         "8229087003": {
           "alerted": true,
@@ -490796,6 +491081,25 @@
           "tohuman_future": true,
           "tohuman_key": "greenhouse:spacex:8982312002"
         },
+        "8982383002": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-13T06:59:14+00:00",
+          "job": {
+            "company": "SpaceX",
+            "id": "8982383002",
+            "location": "Memphis, TN",
+            "posted_at": "2026-12-12T15:21:26-05:00",
+            "source": "greenhouse",
+            "title": "Supervisor, Environmental Health & Safety",
+            "updated_at": "2026-12-12T18:48:43-05:00",
+            "url": "https://boards.greenhouse.io/spacex/jobs/8982383002?gh_jid=8982383002"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:spacex:8982383002"
+        },
         "8982836002": {
           "alerted": true,
           "category": "Low priority",
@@ -491080,6 +491384,25 @@
           "score": 0,
           "tohuman_future": true,
           "tohuman_key": "greenhouse:spacex:8984309002"
+        },
+        "8984555002": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-13T06:59:14+00:00",
+          "job": {
+            "company": "SpaceX",
+            "id": "8984555002",
+            "location": "Starbase, TX",
+            "posted_at": "2026-12-12T13:16:04-05:00",
+            "source": "greenhouse",
+            "title": "Manager, Supply Chain - New Supercomputer Deployment",
+            "updated_at": "2026-12-12T18:48:43-05:00",
+            "url": "https://boards.greenhouse.io/spacex/jobs/8984555002?gh_jid=8984555002"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:spacex:8984555002"
         }
       },
       "started_at": "2026-11-04T04:15:02+00:00"
@@ -561143,6 +561466,25 @@
           "score": 0,
           "tohuman_future": true,
           "tohuman_key": "greenhouse:zscaler:5312759007"
+        },
+        "5313493007": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-13T06:59:14+00:00",
+          "job": {
+            "company": "Zscaler",
+            "id": "5313493007",
+            "location": "Tokyo, JPN",
+            "posted_at": "2026-12-12T18:57:39-05:00",
+            "source": "greenhouse",
+            "title": "Principal People Business Partner",
+            "updated_at": "2026-12-12T20:00:00-05:00",
+            "url": "https://job-boards.greenhouse.io/zscaler/jobs/5313493007"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:zscaler:5313493007"
         },
         "5313889007": {
           "alerted": true,
