@@ -54996,6 +54996,25 @@
           "letter_sent": true,
           "score": 0
         },
+        "63abf041-c7ba-4bd6-840c-1a4ac7925dee": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-13T22:41:50+00:00",
+          "job": {
+            "company": "perplexity",
+            "id": "63abf041-c7ba-4bd6-840c-1a4ac7925dee",
+            "intern_type": false,
+            "location": "San Francisco",
+            "posted_at": "2026-12-13T19:43:19.572+00:00",
+            "source": "ashby",
+            "title": "Member of Technical Staff (Application Security Engineer)",
+            "url": "https://jobs.ashbyhq.com/Perplexity/63abf041-c7ba-4bd6-840c-1a4ac7925dee"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "ashby:perplexity:63abf041-c7ba-4bd6-840c-1a4ac7925dee"
+        },
         "6754c9cc-89c2-4d7f-b966-66de6e8cac4b": {
           "alerted": true,
           "category": "Low priority",
@@ -138115,6 +138134,25 @@
           "letter_sent": true,
           "score": 0
         },
+        "8012884": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-13T22:41:50+00:00",
+          "job": {
+            "company": "Cloudflare",
+            "id": "8012884",
+            "location": "Hybrid",
+            "posted_at": "2026-06-18T12:16:24-04:00",
+            "source": "greenhouse",
+            "title": "Senior Territory Account Executive - Beijing",
+            "updated_at": "2026-12-13T07:47:19-05:00",
+            "url": "https://boards.greenhouse.io/cloudflare/jobs/8012884?gh_jid=8012884"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:cloudflare:8012884"
+        },
         "8015719": {
           "alerted": true,
           "category": "Low priority",
@@ -148243,6 +148281,25 @@
           "tohuman_future": true,
           "tohuman_key": "greenhouse:cloudflare:8413992"
         },
+        "8414004": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-13T22:41:50+00:00",
+          "job": {
+            "company": "Cloudflare",
+            "id": "8414004",
+            "location": "Hybrid",
+            "posted_at": "2026-12-13T08:46:15-05:00",
+            "source": "greenhouse",
+            "title": "Senior Customer Engineer, iGaming ",
+            "updated_at": "2026-12-13T08:47:07-05:00",
+            "url": "https://boards.greenhouse.io/cloudflare/jobs/8414004?gh_jid=8414004"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:cloudflare:8414004"
+        },
         "8414193": {
           "alerted": true,
           "category": "Low priority",
@@ -149610,6 +149667,25 @@
           "score": 0,
           "tohuman_future": true,
           "tohuman_key": "greenhouse:cloudflare:8462535"
+        },
+        "8463701": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-13T22:41:50+00:00",
+          "job": {
+            "company": "Cloudflare",
+            "id": "8463701",
+            "location": "Hybrid",
+            "posted_at": "2026-12-13T09:06:41-05:00",
+            "source": "greenhouse",
+            "title": "Senior Account Executive, Strategic Digital Natives ",
+            "updated_at": "2026-12-13T09:06:41-05:00",
+            "url": "https://boards.greenhouse.io/cloudflare/jobs/8463701?gh_jid=8463701"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:cloudflare:8463701"
         },
         "8465758": {
           "alerted": true,
@@ -167327,6 +167403,25 @@
           "score": 0,
           "tohuman_future": true,
           "tohuman_key": "greenhouse:coursera:6290798004"
+        },
+        "6290977004": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-13T22:41:50+00:00",
+          "job": {
+            "company": "Coursera",
+            "id": "6290977004",
+            "location": "San Francisco, California",
+            "posted_at": "2026-12-13T16:35:36-05:00",
+            "source": "greenhouse",
+            "title": "Senior FP&A Manager, R&D",
+            "updated_at": "2026-12-13T16:38:39-05:00",
+            "url": "https://job-boards.greenhouse.io/coursera/jobs/6290977004"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:coursera:6290977004"
         }
       },
       "started_at": "2026-11-04T04:15:02+00:00"
@@ -202703,6 +202798,44 @@
           "score": 0,
           "tohuman_future": true,
           "tohuman_key": "greenhouse:dragos:5502403008"
+        },
+        "5502421008": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-13T22:41:50+00:00",
+          "job": {
+            "company": "Dragos",
+            "id": "5502421008",
+            "location": "United States",
+            "posted_at": "2026-12-13T16:46:08-05:00",
+            "source": "greenhouse",
+            "title": "Manager, Threat Intelligence Enablement",
+            "updated_at": "2026-12-13T16:46:08-05:00",
+            "url": "https://job-boards.greenhouse.io/dragos/jobs/5502421008"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:dragos:5502421008"
+        },
+        "5502482008": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-13T22:41:50+00:00",
+          "job": {
+            "company": "Dragos",
+            "id": "5502482008",
+            "location": "Australia ",
+            "posted_at": "2026-12-13T17:01:46-05:00",
+            "source": "greenhouse",
+            "title": "Associate OT Security Analyst (AUS)",
+            "updated_at": "2026-12-13T17:01:46-05:00",
+            "url": "https://job-boards.greenhouse.io/dragos/jobs/5502482008"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:dragos:5502482008"
         },
         "5507339008": {
           "alerted": true,
@@ -291445,6 +291578,25 @@
           "score": 0,
           "tohuman_future": true,
           "tohuman_key": "greenhouse:lucidmotors:5299711007"
+        },
+        "5299719007": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-13T22:41:50+00:00",
+          "job": {
+            "company": "Lucid Motors",
+            "id": "5299719007",
+            "location": "King Abdullah Economic City, 02",
+            "posted_at": "2026-12-13T06:52:14-05:00",
+            "source": "greenhouse",
+            "title": "Maintenance Technician",
+            "updated_at": "2026-12-13T06:52:14-05:00",
+            "url": "https://lucidmotors.com/careers/search/5299719007?gh_jid=5299719007"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:lucidmotors:5299719007"
         },
         "5299759007": {
           "alerted": true,
@@ -529647,6 +529799,25 @@
           "score": 0,
           "tohuman_future": true,
           "tohuman_key": "greenhouse:torq:6286151004"
+        },
+        "6291070004": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-13T22:41:50+00:00",
+          "job": {
+            "company": "Torq",
+            "id": "6291070004",
+            "location": "Tel Aviv",
+            "posted_at": "2026-12-13T09:18:07-05:00",
+            "source": "greenhouse",
+            "title": "Lead Security Research Engineer",
+            "updated_at": "2026-12-13T09:18:07-05:00",
+            "url": "https://job-boards.greenhouse.io/torq/jobs/6291070004"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:torq:6291070004"
         }
       },
       "started_at": "2026-11-04T04:15:02+00:00"
