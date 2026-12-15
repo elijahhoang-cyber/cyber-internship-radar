@@ -678183,16 +678183,19 @@
         "input_words": 279,
         "month": "2026-12",
         "notified": false,
+        "reason": "Rewrite did not pass conservative factual verification",
         "reserved_words": 370,
-        "status": "attempted"
+        "status": "rejected"
       },
       "workday:capitalone.wd12.Capital_One:R1007269": {
         "notified": false,
-        "status": "queued"
+        "reason": "Monthly budget or safety reserve reached",
+        "status": "skipped"
       },
       "workday:capitalone.wd12.Capital_One:R1007273": {
         "notified": false,
-        "status": "queued"
+        "reason": "Monthly budget or safety reserve reached",
+        "status": "skipped"
       }
     },
     "months": {
