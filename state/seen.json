@@ -677767,7 +677767,7 @@
             "title": "Intern, Full Stack Software Engineer - Team Sprout - Summer 2027",
             "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Full-Stack-Software-Engineer---Team-Sprout---Summer-2027_R1007268"
           },
-          "letter_sent": false,
+          "letter_sent": true,
           "score": 84,
           "tohuman_future": true,
           "tohuman_key": "workday:capitalone.wd12.Capital_One:R1007268"
@@ -677787,7 +677787,7 @@
             "title": "Intern, Full Stack Software Engineer - Team Pickle - Summer 2027",
             "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Full-Stack-Software-Engineer---Team-Pickle---Summer-2027_R1007269"
           },
-          "letter_sent": false,
+          "letter_sent": true,
           "score": 80,
           "tohuman_future": true,
           "tohuman_key": "workday:capitalone.wd12.Capital_One:R1007269"
@@ -677826,7 +677826,7 @@
             "title": "Intern, Full Stack Software Engineer - Team Tachyon One - Summer 2027",
             "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Full-Stack-Software-Engineer---Team-Tachyon-One---Summer-2027_R1007273"
           },
-          "letter_sent": false,
+          "letter_sent": true,
           "score": 86,
           "tohuman_future": true,
           "tohuman_key": "workday:capitalone.wd12.Capital_One:R1007273"
@@ -678180,20 +678180,23 @@
         "status": "uncertain"
       },
       "workday:capitalone.wd12.Capital_One:R1007268": {
+        "delivered": "original",
         "input_words": 279,
         "month": "2026-12",
-        "notified": false,
+        "notified": true,
         "reason": "Rewrite did not pass conservative factual verification",
         "reserved_words": 370,
         "status": "rejected"
       },
       "workday:capitalone.wd12.Capital_One:R1007269": {
-        "notified": false,
+        "delivered": "original",
+        "notified": true,
         "reason": "Monthly budget or safety reserve reached",
         "status": "skipped"
       },
       "workday:capitalone.wd12.Capital_One:R1007273": {
-        "notified": false,
+        "delivered": "original",
+        "notified": true,
         "reason": "Monthly budget or safety reserve reached",
         "status": "skipped"
       }
