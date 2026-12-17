@@ -300917,7 +300917,7 @@
             "updated_at": "2026-12-16T21:52:46-05:00",
             "url": "https://lucidmotors.com/careers/search/5290756007?gh_jid=5290756007"
           },
-          "letter_sent": false,
+          "letter_sent": true,
           "score": 80,
           "tohuman_future": true,
           "tohuman_key": "greenhouse:lucidmotors:5290756007"
@@ -698569,7 +698569,8 @@
         "status": "rejected"
       },
       "greenhouse:lucidmotors:5290756007": {
-        "notified": false,
+        "delivered": "original",
+        "notified": true,
         "reason": "Monthly budget or safety reserve reached",
         "status": "skipped"
       },
