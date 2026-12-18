@@ -128927,7 +128927,7 @@
             "updated_at": "2026-12-18T10:20:43-05:00",
             "url": "https://job-boards.greenhouse.io/braze/jobs/8494675"
           },
-          "letter_sent": false,
+          "letter_sent": true,
           "score": 90,
           "tohuman_future": true,
           "tohuman_key": "greenhouse:braze:8494675"
@@ -710931,7 +710931,8 @@
   "tohuman": {
     "jobs": {
       "greenhouse:braze:8494675": {
-        "notified": false,
+        "delivered": "original",
+        "notified": true,
         "reason": "Monthly budget or safety reserve reached",
         "status": "skipped"
       },
