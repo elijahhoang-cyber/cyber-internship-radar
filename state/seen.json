@@ -29440,6 +29440,25 @@
           "letter_sent": true,
           "score": 0
         },
+        "72a20be2-ca94-4b48-9c5a-23d4046dd6fb": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-19T07:38:25+00:00",
+          "job": {
+            "company": "cohere",
+            "id": "72a20be2-ca94-4b48-9c5a-23d4046dd6fb",
+            "intern_type": false,
+            "location": "Washington, DC",
+            "posted_at": "2026-12-19T04:13:29.560+00:00",
+            "source": "ashby",
+            "title": "Senior Account Executive, US Federal Defense and Intelligence ",
+            "url": "https://jobs.ashbyhq.com/cohere/72a20be2-ca94-4b48-9c5a-23d4046dd6fb"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "ashby:cohere:72a20be2-ca94-4b48-9c5a-23d4046dd6fb"
+        },
         "735f26a3-9456-49e2-8f84-23804534cfe4": {
           "alerted": true,
           "category": "Low priority",
@@ -45302,6 +45321,25 @@
           },
           "letter_sent": true,
           "score": 0
+        },
+        "5136dcd2-40d8-4ebb-81b0-833c2e1785e3": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-19T07:38:25+00:00",
+          "job": {
+            "company": "harvey",
+            "id": "5136dcd2-40d8-4ebb-81b0-833c2e1785e3",
+            "intern_type": false,
+            "location": "Tokyo",
+            "posted_at": "2026-12-19T05:25:22.875+00:00",
+            "source": "ashby",
+            "title": "Technical CX, Japan",
+            "url": "https://jobs.ashbyhq.com/harvey/5136dcd2-40d8-4ebb-81b0-833c2e1785e3"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "ashby:harvey:5136dcd2-40d8-4ebb-81b0-833c2e1785e3"
         },
         "514b90b4-5b4c-4e64-bc9a-2ab2ca6cf456": {
           "alerted": true,
@@ -101172,6 +101210,25 @@
           "score": 0,
           "tohuman_future": true,
           "tohuman_key": "greenhouse:anthropic:5514376008"
+        },
+        "5514560008": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-19T07:38:25+00:00",
+          "job": {
+            "company": "Anthropic",
+            "id": "5514560008",
+            "location": "San Francisco, CA",
+            "posted_at": "2026-12-18T22:48:28-05:00",
+            "source": "greenhouse",
+            "title": "Research Operations, Security Labs",
+            "updated_at": "2026-12-18T22:48:28-05:00",
+            "url": "https://job-boards.greenhouse.io/anthropic/jobs/5514560008"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:anthropic:5514560008"
         },
         "5514565008": {
           "alerted": true,
@@ -525836,6 +525893,63 @@
           "score": 0,
           "tohuman_future": true,
           "tohuman_key": "greenhouse:spacex:8994254002"
+        },
+        "8994257002": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-19T07:38:25+00:00",
+          "job": {
+            "company": "SpaceX",
+            "id": "8994257002",
+            "location": "Bastrop, TX",
+            "posted_at": "2026-12-18T21:02:35-05:00",
+            "source": "greenhouse",
+            "title": "Sr. Supply Chain Planner (SpaceXSI)",
+            "updated_at": "2026-12-18T21:03:04-05:00",
+            "url": "https://boards.greenhouse.io/spacex/jobs/8994257002?gh_jid=8994257002"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:spacex:8994257002"
+        },
+        "8994267002": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-19T07:38:25+00:00",
+          "job": {
+            "company": "SpaceX",
+            "id": "8994267002",
+            "location": "Memphis, TN",
+            "posted_at": "2026-12-18T21:02:37-05:00",
+            "source": "greenhouse",
+            "title": "Sr. Supply Chain Planner (SpaceXSI)",
+            "updated_at": "2026-12-18T21:03:04-05:00",
+            "url": "https://boards.greenhouse.io/spacex/jobs/8994267002?gh_jid=8994267002"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:spacex:8994267002"
+        },
+        "8994268002": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-19T07:38:25+00:00",
+          "job": {
+            "company": "SpaceX",
+            "id": "8994268002",
+            "location": "Starbase, TX",
+            "posted_at": "2026-12-18T21:02:39-05:00",
+            "source": "greenhouse",
+            "title": "Sr. Supply Chain Planner (SpaceXSI)",
+            "updated_at": "2026-12-18T21:03:05-05:00",
+            "url": "https://boards.greenhouse.io/spacex/jobs/8994268002?gh_jid=8994268002"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:spacex:8994268002"
         },
         "8994295002": {
           "alerted": true,
