@@ -101305,6 +101305,25 @@
           "score": 0,
           "tohuman_future": true,
           "tohuman_key": "greenhouse:anthropic:5515668008"
+        },
+        "5515771008": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-19T23:28:31+00:00",
+          "job": {
+            "company": "Anthropic",
+            "id": "5515771008",
+            "location": "San Francisco, CA",
+            "posted_at": "2026-12-19T16:47:23-05:00",
+            "source": "greenhouse",
+            "title": "Finance Systems Integration Engineer",
+            "updated_at": "2026-12-19T16:47:23-05:00",
+            "url": "https://job-boards.greenhouse.io/anthropic/jobs/5515771008"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:anthropic:5515771008"
         }
       },
       "started_at": "2026-11-04T04:15:02+00:00"
