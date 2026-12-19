@@ -347087,6 +347087,25 @@
           "tohuman_future": true,
           "tohuman_key": "greenhouse:okta:8242443"
         },
+        "8242449": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-19T13:34:15+00:00",
+          "job": {
+            "company": "Okta",
+            "id": "8242449",
+            "location": "Bengaluru, India",
+            "posted_at": "2026-11-20T05:44:25-05:00",
+            "source": "greenhouse",
+            "title": "Senior software engineer",
+            "updated_at": "2026-12-19T04:19:09-05:00",
+            "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8242449"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:okta:8242449"
+        },
         "8242557": {
           "alerted": true,
           "category": "Low priority",
