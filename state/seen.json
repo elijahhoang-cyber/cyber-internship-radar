@@ -546506,6 +546506,25 @@
           "score": 0,
           "tohuman_future": true,
           "tohuman_key": "greenhouse:stripe:8501550"
+        },
+        "8502393": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-20T21:46:56+00:00",
+          "job": {
+            "company": "Stripe",
+            "id": "8502393",
+            "location": "US-SF",
+            "posted_at": "2026-12-20T14:01:43-05:00",
+            "source": "greenhouse",
+            "title": "Global Product, Licensing & Expansion Manager",
+            "updated_at": "2026-12-20T14:01:43-05:00",
+            "url": "https://stripe.com/jobs/search?gh_jid=8502393"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:stripe:8502393"
         }
       },
       "started_at": "2026-11-04T04:15:02+00:00"
