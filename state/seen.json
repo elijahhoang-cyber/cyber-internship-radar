@@ -22960,6 +22960,25 @@
           "letter_sent": true,
           "score": 0
         },
+        "f50a8575-731e-4ce2-94c8-e28fb82adfb0": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-21T06:26:48+00:00",
+          "job": {
+            "company": "OpenAI",
+            "id": "f50a8575-731e-4ce2-94c8-e28fb82adfb0",
+            "intern_type": false,
+            "location": "New York City",
+            "posted_at": "2026-12-21T02:42:02.153+00:00",
+            "source": "ashby",
+            "title": "Technical Threat Investigator (Violent Activities)",
+            "url": "https://jobs.ashbyhq.com/openai/f50a8575-731e-4ce2-94c8-e28fb82adfb0"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "ashby:OpenAI:f50a8575-731e-4ce2-94c8-e28fb82adfb0"
+        },
         "f51f750f-a737-4441-8f96-30133a2a8049": {
           "alerted": true,
           "category": "Low priority",
@@ -42430,6 +42449,25 @@
           "letter_sent": true,
           "score": 0
         },
+        "0218421f-4d30-452b-becc-3323663bebd1": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-21T06:26:48+00:00",
+          "job": {
+            "company": "harvey",
+            "id": "0218421f-4d30-452b-becc-3323663bebd1",
+            "intern_type": false,
+            "location": "San Francisco",
+            "posted_at": "2026-12-21T05:36:20.052+00:00",
+            "source": "ashby",
+            "title": "CX Specialist",
+            "url": "https://jobs.ashbyhq.com/harvey/0218421f-4d30-452b-becc-3323663bebd1"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "ashby:harvey:0218421f-4d30-452b-becc-3323663bebd1"
+        },
         "023ab8da-243b-44bd-860d-f4ca5d0b1678": {
           "alerted": true,
           "category": "Low priority",
@@ -46094,6 +46132,25 @@
           "letter_sent": true,
           "score": 0
         },
+        "63e795a4-a2c5-44a9-b903-13938d23b048": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-21T06:26:48+00:00",
+          "job": {
+            "company": "harvey",
+            "id": "63e795a4-a2c5-44a9-b903-13938d23b048",
+            "intern_type": false,
+            "location": "New York",
+            "posted_at": "2026-12-21T05:35:50.490+00:00",
+            "source": "ashby",
+            "title": "CX Specialist",
+            "url": "https://jobs.ashbyhq.com/harvey/63e795a4-a2c5-44a9-b903-13938d23b048"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "ashby:harvey:63e795a4-a2c5-44a9-b903-13938d23b048"
+        },
         "65f46384-53c0-46ab-b87a-ab228c562f55": {
           "alerted": true,
           "category": "Low priority",
@@ -49445,6 +49502,25 @@
           "score": 0,
           "tohuman_future": true,
           "tohuman_key": "ashby:harvey:ba8a6b0a-f791-4d06-8f1a-b960825cd7f8"
+        },
+        "baca08b9-a1e0-4123-b4c8-0009120b7bb4": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-21T06:26:48+00:00",
+          "job": {
+            "company": "harvey",
+            "id": "baca08b9-a1e0-4123-b4c8-0009120b7bb4",
+            "intern_type": false,
+            "location": "Remote",
+            "posted_at": "2026-12-21T05:36:35.934+00:00",
+            "source": "ashby",
+            "title": "CX Specialist",
+            "url": "https://jobs.ashbyhq.com/harvey/baca08b9-a1e0-4123-b4c8-0009120b7bb4"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "ashby:harvey:baca08b9-a1e0-4123-b4c8-0009120b7bb4"
         },
         "baf63625-28db-45e7-a8d0-98bd60fe3688": {
           "alerted": true,
@@ -159910,6 +159986,44 @@
           "tohuman_future": true,
           "tohuman_key": "greenhouse:cloudflare:8496796"
         },
+        "8497397": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-21T06:26:48+00:00",
+          "job": {
+            "company": "Cloudflare",
+            "id": "8497397",
+            "location": "Hybrid",
+            "posted_at": "2026-12-20T20:26:54-05:00",
+            "source": "greenhouse",
+            "title": "Named Account Executive, Malaysia",
+            "updated_at": "2026-12-20T20:26:54-05:00",
+            "url": "https://boards.greenhouse.io/cloudflare/jobs/8497397?gh_jid=8497397"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:cloudflare:8497397"
+        },
+        "8497404": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-21T06:26:48+00:00",
+          "job": {
+            "company": "Cloudflare",
+            "id": "8497404",
+            "location": "Hybrid",
+            "posted_at": "2026-12-20T20:26:52-05:00",
+            "source": "greenhouse",
+            "title": "Enterprise Account Executive, Malaysia",
+            "updated_at": "2026-12-20T20:26:52-05:00",
+            "url": "https://boards.greenhouse.io/cloudflare/jobs/8497404?gh_jid=8497404"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:cloudflare:8497404"
+        },
         "8497989": {
           "alerted": true,
           "category": "Low priority",
@@ -201906,6 +202020,25 @@
           "score": 0,
           "tohuman_future": true,
           "tohuman_key": "greenhouse:databricks:8992199002"
+        },
+        "8994844002": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-21T06:26:48+00:00",
+          "job": {
+            "company": "Databricks",
+            "id": "8994844002",
+            "location": "Brisbane, Australia; Melbourne, Australia; Sydney, Australia",
+            "posted_at": "2026-12-20T22:43:38-05:00",
+            "source": "greenhouse",
+            "title": "Technical Program Manager",
+            "updated_at": "2026-12-20T22:43:38-05:00",
+            "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8994844002"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:databricks:8994844002"
         }
       },
       "started_at": "2026-11-04T04:15:02+00:00"
@@ -211249,6 +211382,25 @@
           "tohuman_future": true,
           "tohuman_key": "greenhouse:datadog:8440132"
         },
+        "8440177": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-21T06:26:48+00:00",
+          "job": {
+            "company": "Datadog",
+            "id": "8440177",
+            "location": "Tokyo, Japan",
+            "posted_at": "2026-12-18T00:17:52-05:00",
+            "source": "greenhouse",
+            "title": "Senior Partner Manager - Channels",
+            "updated_at": "2026-12-21T01:23:33-05:00",
+            "url": "https://careers.datadoghq.com/detail/8440177/?gh_jid=8440177"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:datadog:8440177"
+        },
         "8440361": {
           "alerted": true,
           "category": "Low priority",
@@ -211324,6 +211476,25 @@
           "score": 0,
           "tohuman_future": true,
           "tohuman_key": "greenhouse:datadog:8442250"
+        },
+        "8442251": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-21T06:26:48+00:00",
+          "job": {
+            "company": "Datadog",
+            "id": "8442251",
+            "location": "Tokyo, Japan",
+            "posted_at": "2026-12-18T00:16:55-05:00",
+            "source": "greenhouse",
+            "title": "Senior Partner Manager - Channels (Security)",
+            "updated_at": "2026-12-21T01:24:09-05:00",
+            "url": "https://careers.datadoghq.com/detail/8442251/?gh_jid=8442251"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:datadog:8442251"
         },
         "8442831": {
           "alerted": true,
@@ -212179,6 +212350,44 @@
           "score": 0,
           "tohuman_future": true,
           "tohuman_key": "greenhouse:datadog:8501791"
+        },
+        "8505699": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-21T06:26:48+00:00",
+          "job": {
+            "company": "Datadog",
+            "id": "8505699",
+            "location": "Tokyo, Japan",
+            "posted_at": "2026-12-21T01:23:35-05:00",
+            "source": "greenhouse",
+            "title": "Senior Partner Manager - Channels",
+            "updated_at": "2026-12-21T01:23:35-05:00",
+            "url": "https://careers.datadoghq.com/detail/8505699/?gh_jid=8505699"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:datadog:8505699"
+        },
+        "8505709": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-21T06:26:48+00:00",
+          "job": {
+            "company": "Datadog",
+            "id": "8505709",
+            "location": "Tokyo, Japan",
+            "posted_at": "2026-12-21T01:24:11-05:00",
+            "source": "greenhouse",
+            "title": "Senior Partner Manager - Channels (Security)",
+            "updated_at": "2026-12-21T01:24:11-05:00",
+            "url": "https://careers.datadoghq.com/detail/8505709/?gh_jid=8505709"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:datadog:8505709"
         }
       },
       "started_at": "2026-11-04T04:15:02+00:00"
@@ -275704,6 +275913,25 @@
           "score": 0,
           "tohuman_future": true,
           "tohuman_key": "greenhouse:imc:5059801101"
+        },
+        "5071816101": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-21T06:26:48+00:00",
+          "job": {
+            "company": "IMC",
+            "id": "5071816101",
+            "location": "Sydney,  Australia",
+            "posted_at": "2026-12-21T01:04:12-05:00",
+            "source": "greenhouse",
+            "title": "Senior FP&A Analyst",
+            "updated_at": "2026-12-21T01:04:12-05:00",
+            "url": "https://job-boards.eu.greenhouse.io/imc/jobs/5071816101"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:imc:5071816101"
         },
         "5072884101": {
           "alerted": true,
@@ -353831,6 +354059,25 @@
           "score": 0,
           "tohuman_future": true,
           "tohuman_key": "greenhouse:okta:8500028"
+        },
+        "8501105": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-21T06:26:48+00:00",
+          "job": {
+            "company": "Okta",
+            "id": "8501105",
+            "location": "Bengaluru",
+            "posted_at": "2026-12-21T00:18:22-05:00",
+            "source": "greenhouse",
+            "title": "Manager, Engineering",
+            "updated_at": "2026-12-21T00:18:22-05:00",
+            "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8501105"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:okta:8501105"
         },
         "8501352": {
           "alerted": true,
@@ -544892,6 +545139,25 @@
           "tohuman_future": true,
           "tohuman_key": "greenhouse:stripe:8422270"
         },
+        "8429423": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-21T06:26:48+00:00",
+          "job": {
+            "company": "Stripe",
+            "id": "8429423",
+            "location": "Sydney Or Melbourne",
+            "posted_at": "2026-12-20T21:07:32-05:00",
+            "source": "greenhouse",
+            "title": "Account Executive, Strategic Accounts, Platforms",
+            "updated_at": "2026-12-20T21:07:32-05:00",
+            "url": "https://stripe.com/jobs/search?gh_jid=8429423"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:stripe:8429423"
+        },
         "8429801": {
           "alerted": true,
           "category": "Low priority",
@@ -547491,6 +547757,25 @@
           "score": 0,
           "tohuman_future": true,
           "tohuman_key": "greenhouse:sumologic:8487390"
+        },
+        "8505833": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-21T06:26:48+00:00",
+          "job": {
+            "company": "Sumo Logic",
+            "id": "8505833",
+            "location": "Sydney, New South Wales, Australia",
+            "posted_at": "2026-12-21T00:11:48-05:00",
+            "source": "greenhouse",
+            "title": "Enterprise Account Executive III",
+            "updated_at": "2026-12-21T00:11:48-05:00",
+            "url": "https://job-boards.greenhouse.io/sumologic/jobs/8505833"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:sumologic:8505833"
         }
       },
       "started_at": "2026-11-04T04:15:02+00:00"
@@ -602797,6 +603082,25 @@
           "tohuman_future": true,
           "tohuman_key": "greenhouse:zscaler:5327780007"
         },
+        "5327782007": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-21T06:26:48+00:00",
+          "job": {
+            "company": "Zscaler",
+            "id": "5327782007",
+            "location": "Mohali, IND",
+            "posted_at": "2026-12-21T00:26:05-05:00",
+            "source": "greenhouse",
+            "title": "Technical Success Manager-AMS",
+            "updated_at": "2026-12-21T00:26:05-05:00",
+            "url": "https://job-boards.greenhouse.io/zscaler/jobs/5327782007"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:zscaler:5327782007"
+        },
         "5327792007": {
           "alerted": true,
           "category": "Low priority",
@@ -655467,6 +655771,35 @@
           "tohuman_future": true,
           "tohuman_key": "usajobs:federal:896950000"
         },
+        "896965500": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-21T06:26:48+00:00",
+          "job": {
+            "closes_at": "2026-12-23T23:59:59.9970",
+            "company": "Military Sealift Command",
+            "employment_type": "",
+            "hiring_paths": [
+              "fed-transition",
+              "disability",
+              "land",
+              "mspouse",
+              "special-authorities",
+              "vet"
+            ],
+            "id": "896965500",
+            "intern_type": false,
+            "location": "Naval Base, Norfolk, Virginia",
+            "posted_at": "2026-12-21T00:00:00.0000",
+            "source": "usajobs",
+            "title": "GENERAL ENGINEER/MECHANICAL ENGINEER/ELECTRICAL ENGINEER/ELECTRONICS ENGINEER/NAVAL ARCHITECT",
+            "url": "https://www.usajobs.gov:443/job/896965500"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "usajobs:federal:896965500"
+        },
         "896966900": {
           "alerted": true,
           "category": "Low priority",
@@ -655737,6 +656070,36 @@
           "score": 0,
           "tohuman_future": true,
           "tohuman_key": "usajobs:federal:897105100"
+        },
+        "897161000": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-21T06:26:48+00:00",
+          "job": {
+            "closes_at": "2026-12-28T23:59:59.9970",
+            "company": "United States Fleet Forces Command",
+            "employment_type": "",
+            "hiring_paths": [
+              "fed-transition",
+              "disability",
+              "fed-internal-search",
+              "land",
+              "mspouse",
+              "special-authorities",
+              "vet"
+            ],
+            "id": "897161000",
+            "intern_type": false,
+            "location": "Stennis Space Center, Mississippi",
+            "posted_at": "2026-12-21T00:00:00.0000",
+            "source": "usajobs",
+            "title": "ELECTRONICS ENGINEER",
+            "url": "https://www.usajobs.gov:443/job/897161000"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "usajobs:federal:897161000"
         },
         "897224300": {
           "alerted": true,
@@ -669136,6 +669499,25 @@
           "score": 0,
           "tohuman_future": true,
           "tohuman_key": "workday:capitalone.wd12.Capital_One:/job/McLean-VA/Full-stack-Engineer-4--Manager--IC-_R1007382-1"
+        },
+        "/job/McLean-VA/Full-stack-Engineer-4--Manager--IC-_R1007838-1": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-21T06:26:48+00:00",
+          "job": {
+            "company": "Capital One",
+            "employment_type": "",
+            "id": "/job/McLean-VA/Full-stack-Engineer-4--Manager--IC-_R1007838-1",
+            "location": "McLean, VA",
+            "posted_at": "",
+            "source": "workday",
+            "title": "Full-stack Engineer 4 (Manager, IC)",
+            "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Full-stack-Engineer-4--Manager--IC-_R1007838-1"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "workday:capitalone.wd12.Capital_One:/job/McLean-VA/Full-stack-Engineer-4--Manager--IC-_R1007838-1"
         },
         "/job/McLean-VA/Full-stack-Engineer-4--Manager-IC---Enterprise-Platforms-Technology-_R1006420-1": {
           "alerted": true,
@@ -712191,6 +712573,25 @@
           "score": 0,
           "tohuman_future": true,
           "tohuman_key": "workday:capitalone.wd12.Capital_One:/job/Toronto-ON/Distinguished-AI-Engineer---GenAI-Platform-Services_R1007071-1"
+        },
+        "/job/Toronto-ON/Distinguished-Engineer---E360_R1007706-2": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-21T06:26:48+00:00",
+          "job": {
+            "company": "Capital One",
+            "employment_type": "",
+            "id": "/job/Toronto-ON/Distinguished-Engineer---E360_R1007706-2",
+            "location": "Toronto, ON",
+            "posted_at": "",
+            "source": "workday",
+            "title": "Distinguished Engineer | E360",
+            "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Distinguished-Engineer---E360_R1007706-2"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "workday:capitalone.wd12.Capital_One:/job/Toronto-ON/Distinguished-Engineer---E360_R1007706-2"
         },
         "/job/Toronto-ON/Distinguished-Engineer---Ingnieur-e--mrite---Voyages-d-affaires-et-dpenses_R1004622": {
           "alerted": true,
