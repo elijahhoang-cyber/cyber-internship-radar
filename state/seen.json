@@ -26568,6 +26568,25 @@
           "letter_sent": true,
           "score": 0
         },
+        "a0e46f48-eb7a-45f6-8d9d-92a26354ec7f": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-21T00:45:53+00:00",
+          "job": {
+            "company": "cognition",
+            "id": "a0e46f48-eb7a-45f6-8d9d-92a26354ec7f",
+            "intern_type": false,
+            "location": "London",
+            "posted_at": "2026-12-16T07:32:41.054+00:00",
+            "source": "ashby",
+            "title": "Partner Lead (EMEA)",
+            "url": "https://jobs.ashbyhq.com/cognition/a0e46f48-eb7a-45f6-8d9d-92a26354ec7f"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "ashby:cognition:a0e46f48-eb7a-45f6-8d9d-92a26354ec7f"
+        },
         "a12f5aac-c232-4bf2-953a-2b7217412aed": {
           "alerted": true,
           "category": "Low priority",
@@ -176523,6 +176542,25 @@
           "score": 0,
           "tohuman_future": true,
           "tohuman_key": "greenhouse:coreweave:4737356006"
+        },
+        "4737359006": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-21T00:45:53+00:00",
+          "job": {
+            "company": "CoreWeave",
+            "id": "4737359006",
+            "location": "Kenilworth, NJ",
+            "posted_at": "2026-12-20T19:11:53-05:00",
+            "source": "greenhouse",
+            "title": "Senior Systems Engineer II, Facilities Command Center",
+            "updated_at": "2026-12-20T19:11:53-05:00",
+            "url": "https://coreweave.com/careers/job?4737359006&board=coreweave&gh_jid=4737359006"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:coreweave:4737359006"
         },
         "4737391006": {
           "alerted": true,
@@ -565132,6 +565170,44 @@
           "score": 0,
           "tohuman_future": true,
           "tohuman_key": "greenhouse:toast:8502622"
+        },
+        "8505662": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-21T00:45:53+00:00",
+          "job": {
+            "company": "Toast",
+            "id": "8505662",
+            "location": "Rehoboth, DE",
+            "posted_at": "2026-12-20T19:15:13-05:00",
+            "source": "greenhouse",
+            "title": "Territory Account Executive , SMB - Wilmington / Rehoboth, DE",
+            "updated_at": "2026-12-20T19:15:35-05:00",
+            "url": "https://careers.toasttab.com/jobs?gh_jid=8505662"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:toast:8505662"
+        },
+        "8505663": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-21T00:45:53+00:00",
+          "job": {
+            "company": "Toast",
+            "id": "8505663",
+            "location": "Wilmington, DE",
+            "posted_at": "2026-12-20T19:16:18-05:00",
+            "source": "greenhouse",
+            "title": "Territory Account Executive , SMB - Wilmington / Rehoboth, DE",
+            "updated_at": "2026-12-20T19:16:18-05:00",
+            "url": "https://careers.toasttab.com/jobs?gh_jid=8505663"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:toast:8505663"
         }
       },
       "started_at": "2026-11-04T04:15:02+00:00"
