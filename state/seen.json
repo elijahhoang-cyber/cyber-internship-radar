@@ -193939,6 +193939,25 @@
           "letter_sent": true,
           "score": 0
         },
+        "8578146002": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-24T15:11:22+00:00",
+          "job": {
+            "company": "Databricks",
+            "id": "8578146002",
+            "location": "Tokyo, Japan",
+            "posted_at": "2026-08-26T06:22:53-04:00",
+            "source": "greenhouse",
+            "title": "デリバリーソリューションアーキテクト",
+            "updated_at": "2026-12-24T09:03:14-05:00",
+            "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8578146002"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:databricks:8578146002"
+        },
         "8578177002": {
           "alerted": true,
           "category": "Low priority",
@@ -204286,6 +204305,25 @@
           "tohuman_future": true,
           "tohuman_key": "greenhouse:databricks:8928995002"
         },
+        "8928999002": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-24T15:11:22+00:00",
+          "job": {
+            "company": "Databricks",
+            "id": "8928999002",
+            "location": "North Rhine-Westphalia, Germany",
+            "posted_at": "2026-12-24T04:22:47-05:00",
+            "source": "greenhouse",
+            "title": "Strategic Core Account Executive - Retail",
+            "updated_at": "2026-12-24T04:22:47-05:00",
+            "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8928999002"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:databricks:8928999002"
+        },
         "8929038002": {
           "alerted": true,
           "category": "Low priority",
@@ -206657,6 +206695,25 @@
           "tohuman_future": true,
           "tohuman_key": "greenhouse:databricks:8973446002"
         },
+        "8974241002": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-24T15:11:22+00:00",
+          "job": {
+            "company": "Databricks",
+            "id": "8974241002",
+            "location": "Tokyo, Japan",
+            "posted_at": "2026-12-24T09:15:21-05:00",
+            "source": "greenhouse",
+            "title": "Solutions Architect (Pre-sales) – Manufacturing & Automotive",
+            "updated_at": "2026-12-24T09:15:58-05:00",
+            "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8974241002"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:databricks:8974241002"
+        },
         "8974807002": {
           "alerted": true,
           "category": "Low priority",
@@ -207644,6 +207701,44 @@
           "score": 0,
           "tohuman_future": true,
           "tohuman_key": "greenhouse:databricks:8998190002"
+        },
+        "8998855002": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-24T15:11:22+00:00",
+          "job": {
+            "company": "Databricks",
+            "id": "8998855002",
+            "location": "Bengaluru, India",
+            "posted_at": "2026-12-24T05:39:35-05:00",
+            "source": "greenhouse",
+            "title": "Workday Integration Developer",
+            "updated_at": "2026-12-24T05:39:35-05:00",
+            "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8998855002"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:databricks:8998855002"
+        },
+        "8999628002": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-24T15:11:22+00:00",
+          "job": {
+            "company": "Databricks",
+            "id": "8999628002",
+            "location": "Tokyo, Japan",
+            "posted_at": "2026-12-24T09:05:16-05:00",
+            "source": "greenhouse",
+            "title": "Specialist Solutions Architect (Data Warehousing) ",
+            "updated_at": "2026-12-24T09:05:16-05:00",
+            "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8999628002"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:databricks:8999628002"
         }
       },
       "started_at": "2026-11-04T04:15:02+00:00"
@@ -238452,6 +238547,25 @@
           "tohuman_future": true,
           "tohuman_key": "greenhouse:elastic:8498927"
         },
+        "8500531": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-24T15:11:22+00:00",
+          "job": {
+            "company": "Elastic",
+            "id": "8500531",
+            "location": "Italy",
+            "posted_at": "2026-12-24T05:02:02-05:00",
+            "source": "greenhouse",
+            "title": "Public Sector Account Executive",
+            "updated_at": "2026-12-24T05:02:02-05:00",
+            "url": "https://jobs.elastic.co/jobs?gh_jid=8500531&gh_jid=8500531"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:elastic:8500531"
+        },
         "8500541": {
           "alerted": true,
           "category": "Low priority",
@@ -238603,6 +238717,25 @@
           "score": 0,
           "tohuman_future": true,
           "tohuman_key": "greenhouse:elastic:8501891"
+        },
+        "8502498": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-24T15:11:22+00:00",
+          "job": {
+            "company": "Elastic",
+            "id": "8502498",
+            "location": "Barcelona, Spain",
+            "posted_at": "2026-12-24T06:07:19-05:00",
+            "source": "greenhouse",
+            "title": "Portfolio Analyst",
+            "updated_at": "2026-12-24T06:07:19-05:00",
+            "url": "https://jobs.elastic.co/jobs?gh_jid=8502498&gh_jid=8502498"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:elastic:8502498"
         },
         "8507421": {
           "alerted": true,
@@ -262015,6 +262148,25 @@
           "score": 0,
           "tohuman_future": true,
           "tohuman_key": "greenhouse:flexport:8512086"
+        },
+        "8512746": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-24T15:11:22+00:00",
+          "job": {
+            "company": "Flexport",
+            "id": "8512746",
+            "location": "Amsterdam, Netherlands",
+            "posted_at": "2026-12-24T04:33:28-05:00",
+            "source": "greenhouse",
+            "title": "Group Product Manager",
+            "updated_at": "2026-12-24T04:33:28-05:00",
+            "url": "https://job-boards.greenhouse.io/flexport/jobs/8512746"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:flexport:8512746"
         }
       },
       "started_at": "2026-11-04T04:15:02+00:00"
@@ -270227,6 +270379,25 @@
           "tohuman_future": true,
           "tohuman_key": "greenhouse:gitlab:8993229002"
         },
+        "8993714002": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-24T15:11:22+00:00",
+          "job": {
+            "company": "GitLab",
+            "id": "8993714002",
+            "location": "Remote, Germany",
+            "posted_at": "2026-12-24T04:27:47-05:00",
+            "source": "greenhouse",
+            "title": "Strategic Pursuits Account Executive, DACH",
+            "updated_at": "2026-12-24T04:27:47-05:00",
+            "url": "https://job-boards.greenhouse.io/gitlab/jobs/8993714002"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:gitlab:8993714002"
+        },
         "8994161002": {
           "alerted": true,
           "category": "Low priority",
@@ -270379,6 +270550,25 @@
           "tohuman_future": true,
           "tohuman_key": "greenhouse:gitlab:8995871002"
         },
+        "8998729002": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-24T15:11:22+00:00",
+          "job": {
+            "company": "GitLab",
+            "id": "8998729002",
+            "location": "Remote, Germany",
+            "posted_at": "2026-12-24T06:03:43-05:00",
+            "source": "greenhouse",
+            "title": "New Business Account Executive - DACH",
+            "updated_at": "2026-12-24T06:03:43-05:00",
+            "url": "https://job-boards.greenhouse.io/gitlab/jobs/8998729002"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:gitlab:8998729002"
+        },
         "8998998002": {
           "alerted": true,
           "category": "Low priority",
@@ -270397,6 +270587,25 @@
           "score": 0,
           "tohuman_future": true,
           "tohuman_key": "greenhouse:gitlab:8998998002"
+        },
+        "8999384002": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-24T15:11:22+00:00",
+          "job": {
+            "company": "GitLab",
+            "id": "8999384002",
+            "location": "Remote, United States",
+            "posted_at": "2026-12-24T09:48:59-05:00",
+            "source": "greenhouse",
+            "title": "Senior Revenue Analytics Analyst ",
+            "updated_at": "2026-12-24T09:48:59-05:00",
+            "url": "https://job-boards.greenhouse.io/gitlab/jobs/8999384002"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:gitlab:8999384002"
         }
       },
       "started_at": "2026-11-04T04:15:02+00:00"
@@ -283046,6 +283255,25 @@
           "letter_sent": true,
           "score": 0
         },
+        "4988235101": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-24T15:11:22+00:00",
+          "job": {
+            "company": "IMC",
+            "id": "4988235101",
+            "location": "Amsterdam, Netherlands",
+            "posted_at": "2026-12-24T08:32:21-05:00",
+            "source": "greenhouse",
+            "title": "Business Operations Transformation Project Lead",
+            "updated_at": "2026-12-24T08:32:21-05:00",
+            "url": "https://job-boards.eu.greenhouse.io/imc/jobs/4988235101"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:imc:4988235101"
+        },
         "4988565101": {
           "alerted": true,
           "category": "Low priority",
@@ -291248,6 +291476,63 @@
           "score": 0,
           "tohuman_future": true,
           "tohuman_key": "greenhouse:intercom:8506949"
+        },
+        "8508873": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-24T15:11:22+00:00",
+          "job": {
+            "company": "Fin",
+            "id": "8508873",
+            "location": "Sydney, Australia",
+            "posted_at": "2026-12-24T09:45:32-05:00",
+            "source": "greenhouse",
+            "title": "Staff Forward Deployed Product Manager",
+            "updated_at": "2026-12-24T09:45:32-05:00",
+            "url": "https://job-boards.greenhouse.io/intercom/jobs/8508873"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:intercom:8508873"
+        },
+        "8508884": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-24T15:11:22+00:00",
+          "job": {
+            "company": "Fin",
+            "id": "8508884",
+            "location": "São Paulo, Brazil",
+            "posted_at": "2026-12-24T09:44:27-05:00",
+            "source": "greenhouse",
+            "title": "Staff Forward Deployed Product Manager ",
+            "updated_at": "2026-12-24T09:44:27-05:00",
+            "url": "https://job-boards.greenhouse.io/intercom/jobs/8508884"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:intercom:8508884"
+        },
+        "8509526": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-24T15:11:22+00:00",
+          "job": {
+            "company": "Fin",
+            "id": "8509526",
+            "location": "Berlin, Germany; Dublin, Ireland; London, England",
+            "posted_at": "2026-12-24T09:49:14-05:00",
+            "source": "greenhouse",
+            "title": "Staff Product Designer, Web Foundations",
+            "updated_at": "2026-12-24T09:49:14-05:00",
+            "url": "https://job-boards.greenhouse.io/intercom/jobs/8509526"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:intercom:8509526"
         },
         "8509699": {
           "alerted": true,
@@ -368513,6 +368798,25 @@
           "tohuman_future": true,
           "tohuman_key": "greenhouse:onetrust:8497856"
         },
+        "8498795": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-24T15:11:22+00:00",
+          "job": {
+            "company": "OneTrust",
+            "id": "8498795",
+            "location": "London, United Kingdom",
+            "posted_at": "2026-12-24T04:02:32-05:00",
+            "source": "greenhouse",
+            "title": "Senior Principal Risk Strategist",
+            "updated_at": "2026-12-24T04:03:07-05:00",
+            "url": "https://job-boards.greenhouse.io/onetrust/jobs/8498795"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:onetrust:8498795"
+        },
         "8498797": {
           "alerted": true,
           "category": "Low priority",
@@ -368740,6 +369044,44 @@
           "score": 0,
           "tohuman_future": true,
           "tohuman_key": "greenhouse:onetrust:8506918"
+        },
+        "8506987": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-24T15:11:22+00:00",
+          "job": {
+            "company": "OneTrust",
+            "id": "8506987",
+            "location": "Bengaluru, India",
+            "posted_at": "2026-12-24T06:31:29-05:00",
+            "source": "greenhouse",
+            "title": "Account Executive, Strategic",
+            "updated_at": "2026-12-24T06:31:29-05:00",
+            "url": "https://job-boards.greenhouse.io/onetrust/jobs/8506987"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:onetrust:8506987"
+        },
+        "8506993": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-24T15:11:22+00:00",
+          "job": {
+            "company": "OneTrust",
+            "id": "8506993",
+            "location": "Bengaluru, India",
+            "posted_at": "2026-12-24T06:31:33-05:00",
+            "source": "greenhouse",
+            "title": "Account Executive",
+            "updated_at": "2026-12-24T06:32:50-05:00",
+            "url": "https://job-boards.greenhouse.io/onetrust/jobs/8506993"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:onetrust:8506993"
         }
       },
       "started_at": "2026-11-04T04:15:02+00:00"
@@ -445700,6 +446042,25 @@
           "tohuman_future": true,
           "tohuman_key": "greenhouse:samsara:8433469"
         },
+        "8433718": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-24T15:11:22+00:00",
+          "job": {
+            "company": "Samsara",
+            "id": "8433718",
+            "location": "Remote - UK",
+            "posted_at": "2026-12-24T05:59:13-05:00",
+            "source": "greenhouse",
+            "title": "Program Manager, Finance – Order-to-Cash Escalations",
+            "updated_at": "2026-12-24T06:30:59-05:00",
+            "url": "https://www.samsara.com/company/careers/roles/8433718?gh_jid=8433718"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:samsara:8433718"
+        },
         "8435201": {
           "alerted": true,
           "category": "Low priority",
@@ -446041,6 +446402,25 @@
           "score": 0,
           "tohuman_future": true,
           "tohuman_key": "greenhouse:samsara:8486458"
+        },
+        "8487570": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-24T15:11:22+00:00",
+          "job": {
+            "company": "Samsara",
+            "id": "8487570",
+            "location": "London - UK2",
+            "posted_at": "2026-12-24T05:16:15-05:00",
+            "source": "greenhouse",
+            "title": "Counsel",
+            "updated_at": "2026-12-24T05:16:15-05:00",
+            "url": "https://www.samsara.com/company/careers/roles/8487570?gh_jid=8487570"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:samsara:8487570"
         },
         "8489312": {
           "alerted": true,
@@ -582937,6 +583317,25 @@
           "tohuman_future": true,
           "tohuman_key": "greenhouse:toast:8506668"
         },
+        "8508589": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-24T15:11:22+00:00",
+          "job": {
+            "company": "Toast",
+            "id": "8508589",
+            "location": "Bangalore, Karnataka, India",
+            "posted_at": "2026-12-24T09:58:37-05:00",
+            "source": "greenhouse",
+            "title": "Principal Technical Risk Analyst",
+            "updated_at": "2026-12-24T09:58:37-05:00",
+            "url": "https://careers.toasttab.com/jobs?gh_jid=8508589"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:toast:8508589"
+        },
         "8509524": {
           "alerted": true,
           "category": "Low priority",
@@ -591124,6 +591523,25 @@
           "score": 0,
           "tohuman_future": true,
           "tohuman_key": "greenhouse:twilio:8508409"
+        },
+        "8511690": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-24T15:11:22+00:00",
+          "job": {
+            "company": "Twilio",
+            "id": "8511690",
+            "location": "Remote - United Kingdom",
+            "posted_at": "2026-12-24T06:56:35-05:00",
+            "source": "greenhouse",
+            "title": "Strategic Account Executive",
+            "updated_at": "2026-12-24T06:56:35-05:00",
+            "url": "https://job-boards.greenhouse.io/twilio/jobs/8511690"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:twilio:8511690"
         }
       },
       "started_at": "2026-11-04T04:15:02+00:00"
