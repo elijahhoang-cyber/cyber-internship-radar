@@ -104250,6 +104250,44 @@
           "score": 0,
           "tohuman_future": true,
           "tohuman_key": "greenhouse:anthropic:5519125008"
+        },
+        "5519906008": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-26T20:25:03+00:00",
+          "job": {
+            "company": "Anthropic",
+            "id": "5519906008",
+            "location": "Tokyo, Japan",
+            "posted_at": "2026-12-26T12:04:03-05:00",
+            "source": "greenhouse",
+            "title": "Commercial Counsel, Japan",
+            "updated_at": "2026-12-26T12:04:03-05:00",
+            "url": "https://job-boards.greenhouse.io/anthropic/jobs/5519906008"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:anthropic:5519906008"
+        },
+        "5519911008": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-26T20:25:03+00:00",
+          "job": {
+            "company": "Anthropic",
+            "id": "5519911008",
+            "location": "Dublin, IE",
+            "posted_at": "2026-12-26T13:06:03-05:00",
+            "source": "greenhouse",
+            "title": "Commercial Counsel, EMEA",
+            "updated_at": "2026-12-26T13:06:03-05:00",
+            "url": "https://job-boards.greenhouse.io/anthropic/jobs/5519911008"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:anthropic:5519911008"
         }
       },
       "started_at": "2026-11-04T04:15:02+00:00"
