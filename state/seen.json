@@ -261731,6 +261731,25 @@
           "tohuman_future": true,
           "tohuman_key": "greenhouse:flexport:8466373"
         },
+        "8466481": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-26T03:36:20+00:00",
+          "job": {
+            "company": "Flexport",
+            "id": "8466481",
+            "location": "Atlanta, Georgia, United States",
+            "posted_at": "2026-12-25T22:07:17-05:00",
+            "source": "greenhouse",
+            "title": "Senior Manager, Trucking Procurement",
+            "updated_at": "2026-12-25T22:07:17-05:00",
+            "url": "https://job-boards.greenhouse.io/flexport/jobs/8466481"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:flexport:8466481"
+        },
         "8469319": {
           "alerted": true,
           "category": "Low priority",
