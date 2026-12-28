@@ -677440,7 +677440,7 @@
             "title": "Student Trainee (Information Technology)",
             "url": "https://www.usajobs.gov:443/job/897953400"
           },
-          "letter_sent": false,
+          "letter_sent": true,
           "score": 80,
           "tohuman_future": true,
           "tohuman_key": "usajobs:federal:897953400"
@@ -677465,7 +677465,7 @@
             "title": "Student Trainee (Information Technology)",
             "url": "https://www.usajobs.gov:443/job/897954000"
           },
-          "letter_sent": false,
+          "letter_sent": true,
           "score": 80,
           "tohuman_future": true,
           "tohuman_key": "usajobs:federal:897954000"
@@ -737617,12 +737617,14 @@
         "status": "uncertain"
       },
       "usajobs:federal:897953400": {
-        "notified": false,
+        "delivered": "original",
+        "notified": true,
         "reason": "Monthly budget or safety reserve reached",
         "status": "skipped"
       },
       "usajobs:federal:897954000": {
-        "notified": false,
+        "delivered": "original",
+        "notified": true,
         "reason": "Monthly budget or safety reserve reached",
         "status": "skipped"
       },
