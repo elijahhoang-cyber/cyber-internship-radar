@@ -165267,6 +165267,25 @@
           "score": 0,
           "tohuman_future": true,
           "tohuman_key": "greenhouse:cloudflare:8510984"
+        },
+        "8511152": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-28T07:28:23+00:00",
+          "job": {
+            "company": "Cloudflare",
+            "id": "8511152",
+            "location": "Hybrid",
+            "posted_at": "2026-12-27T20:42:21-05:00",
+            "source": "greenhouse",
+            "title": "Senior People Team Business Partner",
+            "updated_at": "2026-12-27T20:42:21-05:00",
+            "url": "https://boards.greenhouse.io/cloudflare/jobs/8511152?gh_jid=8511152"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:cloudflare:8511152"
         }
       },
       "started_at": "2026-11-04T04:15:02+00:00"
@@ -349992,6 +350011,25 @@
           "letter_sent": true,
           "score": 0
         },
+        "5414835008": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-28T07:28:23+00:00",
+          "job": {
+            "company": "New Relic",
+            "id": "5414835008",
+            "location": "Bangalore, India",
+            "posted_at": "2026-12-28T00:20:20-05:00",
+            "source": "greenhouse",
+            "title": "Senior Software Engineer - Networking",
+            "updated_at": "2026-12-28T00:20:20-05:00",
+            "url": "https://job-boards.greenhouse.io/newrelic/jobs/5414835008"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:newrelic:5414835008"
+        },
         "5417516008": {
           "alerted": true,
           "category": "Low priority",
@@ -451035,6 +451073,25 @@
           "score": 0,
           "tohuman_future": true,
           "tohuman_key": "greenhouse:scaleai:4766564005"
+        },
+        "4766925005": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-28T07:28:23+00:00",
+          "job": {
+            "company": "Scale AI",
+            "id": "4766925005",
+            "location": "San Francisco, CA",
+            "posted_at": "2026-12-26T13:53:38-05:00",
+            "source": "greenhouse",
+            "title": "Head of Commercial Operations",
+            "updated_at": "2026-12-27T23:18:35-05:00",
+            "url": "https://job-boards.greenhouse.io/scaleai/jobs/4766925005"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:scaleai:4766925005"
         },
         "4767068005": {
           "alerted": true,
@@ -677934,6 +677991,25 @@
           "score": 0,
           "tohuman_future": true,
           "tohuman_key": "workday:capitalone.wd12.Capital_One:/job/Bangalore-In/Senior-Manager--Product-Management_R1007054-2"
+        },
+        "/job/Bangalore-In/Senior-Manager--Total-Rewards_R1007055-1": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-28T07:28:23+00:00",
+          "job": {
+            "company": "Capital One",
+            "employment_type": "",
+            "id": "/job/Bangalore-In/Senior-Manager--Total-Rewards_R1007055-1",
+            "location": "Bangalore, In",
+            "posted_at": "",
+            "source": "workday",
+            "title": "Senior Manager, Total Rewards",
+            "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Bangalore-In/Senior-Manager--Total-Rewards_R1007055-1"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "workday:capitalone.wd12.Capital_One:/job/Bangalore-In/Senior-Manager--Total-Rewards_R1007055-1"
         },
         "/job/Bangalore-In/Sr-Director-Product-Management_R1000787-2": {
           "alerted": true,
