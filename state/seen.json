@@ -60412,6 +60412,25 @@
           "letter_sent": true,
           "score": 0
         },
+        "33da1084-9d78-4dd0-bb64-6c9aae3d1836": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-29T08:51:09+00:00",
+          "job": {
+            "company": "perplexity",
+            "id": "33da1084-9d78-4dd0-bb64-6c9aae3d1836",
+            "intern_type": false,
+            "location": "San Francisco",
+            "posted_at": "2026-12-29T07:31:42.187+00:00",
+            "source": "ashby",
+            "title": "Engineering Manager (Agent Engine)",
+            "url": "https://jobs.ashbyhq.com/Perplexity/33da1084-9d78-4dd0-bb64-6c9aae3d1836"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "ashby:perplexity:33da1084-9d78-4dd0-bb64-6c9aae3d1836"
+        },
         "35eb74aa-63e6-485a-a1da-061d4004ab50": {
           "alerted": true,
           "category": "Low priority",
@@ -61699,6 +61718,25 @@
           },
           "letter_sent": true,
           "score": 0
+        },
+        "941866a9-b1aa-4b2d-ba21-91b8e07c68d4": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-29T08:51:09+00:00",
+          "job": {
+            "company": "perplexity",
+            "id": "941866a9-b1aa-4b2d-ba21-91b8e07c68d4",
+            "intern_type": false,
+            "location": "San Francisco",
+            "posted_at": "2026-12-29T07:32:09.830+00:00",
+            "source": "ashby",
+            "title": "Member of Technical Staff (AI Software Engineer, Agent Engine)",
+            "url": "https://jobs.ashbyhq.com/Perplexity/941866a9-b1aa-4b2d-ba21-91b8e07c68d4"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "ashby:perplexity:941866a9-b1aa-4b2d-ba21-91b8e07c68d4"
         },
         "94ccf41e-d3e1-41aa-9569-c3bcbffc4184": {
           "alerted": true,
@@ -218924,6 +218962,25 @@
           "score": 0,
           "tohuman_future": true,
           "tohuman_key": "greenhouse:datadog:8508709"
+        },
+        "8512461": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-29T08:51:09+00:00",
+          "job": {
+            "company": "Datadog",
+            "id": "8512461",
+            "location": "Singapore, Singapore",
+            "posted_at": "2026-12-28T23:33:35-05:00",
+            "source": "greenhouse",
+            "title": "Manager, Commercial Sales",
+            "updated_at": "2026-12-28T23:33:35-05:00",
+            "url": "https://careers.datadoghq.com/detail/8512461/?gh_jid=8512461"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:datadog:8512461"
         }
       },
       "started_at": "2026-11-04T04:15:02+00:00"
@@ -222122,6 +222179,63 @@
           "score": 0,
           "tohuman_future": true,
           "tohuman_key": "greenhouse:dragos:5513603008"
+        },
+        "5514778008": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-29T08:51:09+00:00",
+          "job": {
+            "company": "Dragos",
+            "id": "5514778008",
+            "location": "Japan ",
+            "posted_at": "2026-12-29T00:18:15-05:00",
+            "source": "greenhouse",
+            "title": "Associate Principal Incident Responder - Japan ",
+            "updated_at": "2026-12-29T00:18:15-05:00",
+            "url": "https://job-boards.greenhouse.io/dragos/jobs/5514778008"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:dragos:5514778008"
+        },
+        "5514826008": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-29T08:51:09+00:00",
+          "job": {
+            "company": "Dragos",
+            "id": "5514826008",
+            "location": "Singapore",
+            "posted_at": "2026-12-29T00:43:01-05:00",
+            "source": "greenhouse",
+            "title": "Associate Principal Incident Responder - Singapore ",
+            "updated_at": "2026-12-29T00:43:01-05:00",
+            "url": "https://job-boards.greenhouse.io/dragos/jobs/5514826008"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:dragos:5514826008"
+        },
+        "5514850008": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-29T08:51:09+00:00",
+          "job": {
+            "company": "Dragos",
+            "id": "5514850008",
+            "location": "Australia ",
+            "posted_at": "2026-12-29T01:32:00-05:00",
+            "source": "greenhouse",
+            "title": "Associate Principal Incident Responder - Australia ",
+            "updated_at": "2026-12-29T01:32:00-05:00",
+            "url": "https://job-boards.greenhouse.io/dragos/jobs/5514850008"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:dragos:5514850008"
         },
         "5515120008": {
           "alerted": true,
@@ -285014,6 +285128,25 @@
           "score": 0,
           "tohuman_future": true,
           "tohuman_key": "greenhouse:imc:5087619101"
+        },
+        "5089655101": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-29T08:51:09+00:00",
+          "job": {
+            "company": "IMC",
+            "id": "5089655101",
+            "location": "Sydney,  Australia",
+            "posted_at": "2026-12-29T01:01:52-05:00",
+            "source": "greenhouse",
+            "title": "Office Manager (6 Month Fixed Term Contract)",
+            "updated_at": "2026-12-29T03:01:19-05:00",
+            "url": "https://job-boards.eu.greenhouse.io/imc/jobs/5089655101"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:imc:5089655101"
         }
       },
       "started_at": "2026-11-04T04:15:02+00:00"
@@ -382962,6 +383095,25 @@
           "score": 0,
           "tohuman_future": true,
           "tohuman_key": "greenhouse:proton:5073594101"
+        },
+        "5089857101": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-29T08:51:09+00:00",
+          "job": {
+            "company": "Proton",
+            "id": "5089857101",
+            "location": "Geneva; Zurich",
+            "posted_at": "2026-12-29T03:40:43-05:00",
+            "source": "greenhouse",
+            "title": "Forward Deployed Engineer, Lumo for Business",
+            "updated_at": "2026-12-29T03:40:43-05:00",
+            "url": "https://job-boards.eu.greenhouse.io/proton/jobs/5089857101"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:proton:5089857101"
         }
       },
       "started_at": "2026-11-04T04:15:02+00:00"
@@ -624191,6 +624343,25 @@
           "score": 0,
           "tohuman_future": true,
           "tohuman_key": "greenhouse:zscaler:5324078007"
+        },
+        "5324348007": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-29T08:51:09+00:00",
+          "job": {
+            "company": "Zscaler",
+            "id": "5324348007",
+            "location": "Bangalore, IND",
+            "posted_at": "2026-12-29T03:05:21-05:00",
+            "source": "greenhouse",
+            "title": "Sr. Site Reliability Engineer (Linux/Network Troubleshooting/Automation)",
+            "updated_at": "2026-12-29T03:05:21-05:00",
+            "url": "https://job-boards.greenhouse.io/zscaler/jobs/5324348007"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:zscaler:5324348007"
         },
         "5324364007": {
           "alerted": true,
