@@ -45585,6 +45585,25 @@
           "letter_sent": true,
           "score": 0
         },
+        "3f9fabee-a035-4a97-87d8-11eca1bce2f7": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-30T17:38:25+00:00",
+          "job": {
+            "company": "harvey",
+            "id": "3f9fabee-a035-4a97-87d8-11eca1bce2f7",
+            "intern_type": false,
+            "location": "Chicago",
+            "posted_at": "2026-12-30T17:31:26.460+00:00",
+            "source": "ashby",
+            "title": "Sales Manager, Mid Market",
+            "url": "https://jobs.ashbyhq.com/harvey/3f9fabee-a035-4a97-87d8-11eca1bce2f7"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "ashby:harvey:3f9fabee-a035-4a97-87d8-11eca1bce2f7"
+        },
         "400a2ac7-4e79-492b-b742-a0c3315b0c16": {
           "alerted": true,
           "category": "Low priority",
@@ -45673,6 +45692,25 @@
           "score": 0,
           "tohuman_future": true,
           "tohuman_key": "ashby:harvey:429323d1-6fb0-4b98-a954-2b5443441c03"
+        },
+        "42937ad1-06d5-46ec-999a-cb7b1fe7752a": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-30T17:38:25+00:00",
+          "job": {
+            "company": "harvey",
+            "id": "42937ad1-06d5-46ec-999a-cb7b1fe7752a",
+            "intern_type": false,
+            "location": "Remote",
+            "posted_at": "2026-12-30T16:50:12.446+00:00",
+            "source": "ashby",
+            "title": "Legal Engineer, Product Specialist - Remote (Bentonville, AR)",
+            "url": "https://jobs.ashbyhq.com/harvey/42937ad1-06d5-46ec-999a-cb7b1fe7752a"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "ashby:harvey:42937ad1-06d5-46ec-999a-cb7b1fe7752a"
         },
         "42c60b1a-5be4-4b8b-9c36-288c0d214551": {
           "alerted": true,
@@ -46057,6 +46095,25 @@
           },
           "letter_sent": true,
           "score": 0
+        },
+        "4af26a6e-28cc-4b58-9f01-5524f0c0cdb3": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-30T17:38:25+00:00",
+          "job": {
+            "company": "harvey",
+            "id": "4af26a6e-28cc-4b58-9f01-5524f0c0cdb3",
+            "intern_type": false,
+            "location": "New York",
+            "posted_at": "2026-12-30T17:31:23.544+00:00",
+            "source": "ashby",
+            "title": "Sales Manager, Mid Market",
+            "url": "https://jobs.ashbyhq.com/harvey/4af26a6e-28cc-4b58-9f01-5524f0c0cdb3"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "ashby:harvey:4af26a6e-28cc-4b58-9f01-5524f0c0cdb3"
         },
         "4b990a09-e6f7-49db-af7d-213f647f1a86": {
           "alerted": true,
@@ -47882,6 +47939,25 @@
           },
           "letter_sent": true,
           "score": 0
+        },
+        "72f9e711-f9e8-4fe4-8467-687a944386ac": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-30T17:38:25+00:00",
+          "job": {
+            "company": "harvey",
+            "id": "72f9e711-f9e8-4fe4-8467-687a944386ac",
+            "intern_type": false,
+            "location": "Boston",
+            "posted_at": "2026-12-30T17:28:58.623+00:00",
+            "source": "ashby",
+            "title": "SMB Account Executive",
+            "url": "https://jobs.ashbyhq.com/harvey/72f9e711-f9e8-4fe4-8467-687a944386ac"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "ashby:harvey:72f9e711-f9e8-4fe4-8467-687a944386ac"
         },
         "7325a214-908d-48a4-bbc2-f5c3a6c9ed00": {
           "alerted": true,
@@ -50849,6 +50925,25 @@
           },
           "letter_sent": true,
           "score": 0
+        },
+        "bbad6b8c-496f-4693-aaa2-2a1e032a8bea": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-30T17:38:25+00:00",
+          "job": {
+            "company": "harvey",
+            "id": "bbad6b8c-496f-4693-aaa2-2a1e032a8bea",
+            "intern_type": false,
+            "location": "San Francisco",
+            "posted_at": "2026-12-30T17:31:28.883+00:00",
+            "source": "ashby",
+            "title": "Sales Manager, Mid Market",
+            "url": "https://jobs.ashbyhq.com/harvey/bbad6b8c-496f-4693-aaa2-2a1e032a8bea"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "ashby:harvey:bbad6b8c-496f-4693-aaa2-2a1e032a8bea"
         },
         "bbf25f2b-0652-4a14-aab2-5205aba53d30": {
           "alerted": true,
@@ -114708,6 +114803,25 @@
           "tohuman_future": true,
           "tohuman_key": "greenhouse:beyondtrust:8488442"
         },
+        "8496351": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-30T17:38:25+00:00",
+          "job": {
+            "company": "BeyondTrust",
+            "id": "8496351",
+            "location": "Remote Washington DC",
+            "posted_at": "2026-12-30T09:19:41-05:00",
+            "source": "greenhouse",
+            "title": "Partner Manager - Federal ",
+            "updated_at": "2026-12-30T09:19:41-05:00",
+            "url": "https://job-boards.greenhouse.io/beyondtrust/jobs/8496351"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:beyondtrust:8496351"
+        },
         "8506162": {
           "alerted": true,
           "category": "Low priority",
@@ -123222,6 +123336,25 @@
           "tohuman_future": true,
           "tohuman_key": "greenhouse:block:5513265008"
         },
+        "5514110008": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-30T17:38:25+00:00",
+          "job": {
+            "company": "Block",
+            "id": "5514110008",
+            "location": "Bay Area, CA, United States of America",
+            "posted_at": "2026-12-30T09:59:28-05:00",
+            "source": "greenhouse",
+            "title": "Enterprise Account Executive, Remote US",
+            "updated_at": "2026-12-30T09:59:28-05:00",
+            "url": "http://block.xyz/careers/jobs/5514110008?gh_jid=5514110008"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:block:5514110008"
+        },
         "5514415008": {
           "alerted": true,
           "category": "Low priority",
@@ -123430,6 +123563,44 @@
           "score": 0,
           "tohuman_future": true,
           "tohuman_key": "greenhouse:block:5519291008"
+        },
+        "5521714008": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-30T17:38:25+00:00",
+          "job": {
+            "company": "Block",
+            "id": "5521714008",
+            "location": "Fort Lauderdale, FL, United States of America",
+            "posted_at": "2026-12-30T09:39:34-05:00",
+            "source": "greenhouse",
+            "title": "Territory Account Executive, Fort Lauderdale",
+            "updated_at": "2026-12-30T09:39:34-05:00",
+            "url": "http://block.xyz/careers/jobs/5521714008?gh_jid=5521714008"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:block:5521714008"
+        },
+        "5521727008": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-30T17:38:25+00:00",
+          "job": {
+            "company": "Block",
+            "id": "5521727008",
+            "location": "Charleston, SC, United States of America",
+            "posted_at": "2026-12-30T09:46:16-05:00",
+            "source": "greenhouse",
+            "title": "Territory Account Executive, Charleston, SC",
+            "updated_at": "2026-12-30T09:46:16-05:00",
+            "url": "http://block.xyz/careers/jobs/5521727008?gh_jid=5521727008"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:block:5521727008"
         }
       },
       "started_at": "2026-11-04T04:15:02+00:00"
@@ -165591,6 +165762,25 @@
           "tohuman_future": true,
           "tohuman_key": "greenhouse:cloudflare:8497989"
         },
+        "8498766": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-30T17:38:25+00:00",
+          "job": {
+            "company": "Cloudflare",
+            "id": "8498766",
+            "location": "Hybrid",
+            "posted_at": "2026-12-30T08:52:22-05:00",
+            "source": "greenhouse",
+            "title": "Senior Startups Account Executive",
+            "updated_at": "2026-12-30T08:52:22-05:00",
+            "url": "https://boards.greenhouse.io/cloudflare/jobs/8498766?gh_jid=8498766"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:cloudflare:8498766"
+        },
         "8498826": {
           "alerted": true,
           "category": "Low priority",
@@ -166133,6 +166323,25 @@
           "score": 0,
           "tohuman_future": true,
           "tohuman_key": "greenhouse:cobaltio:8975167002"
+        },
+        "8999709002": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-30T17:38:25+00:00",
+          "job": {
+            "company": "Cobalt",
+            "id": "8999709002",
+            "location": "Remote - US",
+            "posted_at": "2026-12-30T11:35:56-05:00",
+            "source": "greenhouse",
+            "title": "Enterprise Account Director, West",
+            "updated_at": "2026-12-30T11:35:56-05:00",
+            "url": "https://job-boards.greenhouse.io/cobaltio/jobs/8999709002"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:cobaltio:8999709002"
         }
       },
       "started_at": "2026-11-04T04:15:02+00:00"
@@ -239288,6 +239497,25 @@
           "tohuman_future": true,
           "tohuman_key": "greenhouse:elastic:8472881"
         },
+        "8473390": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-30T17:38:25+00:00",
+          "job": {
+            "company": "Elastic",
+            "id": "8473390",
+            "location": "Bangalore, India",
+            "posted_at": "2026-12-30T05:42:40-05:00",
+            "source": "greenhouse",
+            "title": "Enterprise Account Executive - Digital Native",
+            "updated_at": "2026-12-30T05:42:40-05:00",
+            "url": "https://jobs.elastic.co/jobs?gh_jid=8473390&gh_jid=8473390"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:elastic:8473390"
+        },
         "8473392": {
           "alerted": true,
           "category": "Low priority",
@@ -282132,6 +282360,25 @@
           "score": 0,
           "tohuman_future": true,
           "tohuman_key": "greenhouse:huntress:8236550003"
+        },
+        "8237365003": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-30T17:38:25+00:00",
+          "job": {
+            "company": "Huntress Labs",
+            "id": "8237365003",
+            "location": "United States of America",
+            "posted_at": "2026-12-30T10:13:09-05:00",
+            "source": "greenhouse",
+            "title": "Principal Product Marketing Manager, Platform",
+            "updated_at": "2026-12-30T10:13:09-05:00",
+            "url": "https://job-boards.greenhouse.io/huntress/jobs/8237365003"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:huntress:8237365003"
         }
       },
       "started_at": "2026-11-04T04:15:02+00:00"
@@ -331951,6 +332198,25 @@
           "tohuman_future": true,
           "tohuman_key": "greenhouse:lyft:9001162002"
         },
+        "9001805002": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-30T17:38:25+00:00",
+          "job": {
+            "company": "Lyft",
+            "id": "9001805002",
+            "location": "Nashville, TN",
+            "posted_at": "2026-12-30T11:03:12-05:00",
+            "source": "greenhouse",
+            "title": "Healthcare & Business Support Associate, Support Operations",
+            "updated_at": "2026-12-30T11:03:12-05:00",
+            "url": "https://app.careerpuck.com/job-board/lyft/job/9001805002?gh_jid=9001805002"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:lyft:9001805002"
+        },
         "9003091002": {
           "alerted": true,
           "category": "Low priority",
@@ -345960,6 +346226,25 @@
           "score": 0,
           "tohuman_future": true,
           "tohuman_key": "greenhouse:mongodb:8511249"
+        },
+        "8511886": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-30T17:38:25+00:00",
+          "job": {
+            "company": "MongoDB",
+            "id": "8511886",
+            "location": "San Francisco",
+            "posted_at": "2026-12-30T11:37:43-05:00",
+            "source": "greenhouse",
+            "title": "Senior Enterprise Account Executive, Ventures",
+            "updated_at": "2026-12-30T11:37:43-05:00",
+            "url": "https://www.mongodb.com/careers/job/?gh_jid=8511886"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:mongodb:8511886"
         }
       },
       "started_at": "2026-11-04T04:15:02+00:00"
@@ -372431,6 +372716,25 @@
           "score": 0,
           "tohuman_future": true,
           "tohuman_key": "greenhouse:orcasecurity:6297253004"
+        },
+        "6309346004": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-30T17:38:25+00:00",
+          "job": {
+            "company": "Orca Security",
+            "id": "6309346004",
+            "location": "India",
+            "posted_at": "2026-12-30T07:22:21-05:00",
+            "source": "greenhouse",
+            "title": "Account Executive",
+            "updated_at": "2026-12-30T07:22:21-05:00",
+            "url": "https://orca.security/about/careers/6309346004?gh_jid=6309346004"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:orcasecurity:6309346004"
         }
       },
       "started_at": "2026-11-04T04:15:02+00:00"
@@ -401944,6 +402248,25 @@
           "tohuman_future": true,
           "tohuman_key": "greenhouse:relativity:8999086002"
         },
+        "9000850002": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-30T17:38:25+00:00",
+          "job": {
+            "company": "Relativity Space",
+            "id": "9000850002",
+            "location": "Long Beach, California, United States",
+            "posted_at": "2026-12-30T11:46:47-05:00",
+            "source": "greenhouse",
+            "title": "Lead, Factory Test Technician - 1st Shift",
+            "updated_at": "2026-12-30T11:46:47-05:00",
+            "url": "https://boards.greenhouse.io/relativity/jobs/9000850002?gh_jid=9000850002"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:relativity:9000850002"
+        },
         "9001252002": {
           "alerted": true,
           "category": "Low priority",
@@ -415485,6 +415808,25 @@
           "tohuman_future": true,
           "tohuman_key": "greenhouse:roblox:8487851"
         },
+        "8493017": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-30T17:38:25+00:00",
+          "job": {
+            "company": "Roblox",
+            "id": "8493017",
+            "location": "Remote",
+            "posted_at": "2026-12-30T10:09:29-05:00",
+            "source": "greenhouse",
+            "title": "Technical Developer Support Specialist, Jumpstart (Part-Time Contract)",
+            "updated_at": "2026-12-30T10:09:29-05:00",
+            "url": "https://careers.roblox.com/jobs/8493017?gh_jid=8493017"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:roblox:8493017"
+        },
         "8496858": {
           "alerted": true,
           "category": "Low priority",
@@ -428027,6 +428369,25 @@
           "tohuman_future": true,
           "tohuman_key": "greenhouse:rocketlab:8204528003"
         },
+        "8204597003": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-30T17:38:25+00:00",
+          "job": {
+            "company": "Rocket Lab Corporation",
+            "id": "8204597003",
+            "location": "Pasadena, CA",
+            "posted_at": "2026-12-30T11:58:05-05:00",
+            "source": "greenhouse",
+            "title": "Senior Production Planning Manager I",
+            "updated_at": "2026-12-30T11:58:05-05:00",
+            "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8204597003"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:rocketlab:8204597003"
+        },
         "8204599003": {
           "alerted": true,
           "category": "Low priority",
@@ -433517,6 +433878,63 @@
           "score": 0,
           "tohuman_future": true,
           "tohuman_key": "greenhouse:rocketlab:8245099003"
+        },
+        "8246818003": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-30T17:38:25+00:00",
+          "job": {
+            "company": "Rocket Lab Corporation",
+            "id": "8246818003",
+            "location": "Long Beach, CA",
+            "posted_at": "2026-12-30T12:12:03-05:00",
+            "source": "greenhouse",
+            "title": "Senior Global Supply Manager I",
+            "updated_at": "2026-12-30T12:12:03-05:00",
+            "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8246818003"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:rocketlab:8246818003"
+        },
+        "8246828003": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-30T17:38:25+00:00",
+          "job": {
+            "company": "Rocket Lab Corporation",
+            "id": "8246828003",
+            "location": "Long Beach, CA",
+            "posted_at": "2026-12-30T12:18:53-05:00",
+            "source": "greenhouse",
+            "title": "Senior Global Supply Manager I",
+            "updated_at": "2026-12-30T12:18:53-05:00",
+            "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8246828003"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:rocketlab:8246828003"
+        },
+        "8246841003": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-30T17:38:25+00:00",
+          "job": {
+            "company": "Rocket Lab Corporation",
+            "id": "8246841003",
+            "location": "Long Beach, CA",
+            "posted_at": "2026-12-30T12:27:26-05:00",
+            "source": "greenhouse",
+            "title": "Senior Global Supply Manager II",
+            "updated_at": "2026-12-30T12:28:06-05:00",
+            "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8246841003"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:rocketlab:8246841003"
         }
       },
       "started_at": "2026-11-04T04:15:02+00:00"
@@ -439027,6 +439445,25 @@
           "score": 0,
           "tohuman_future": true,
           "tohuman_key": "greenhouse:rubrik:8399460"
+        },
+        "8399924": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-30T17:38:25+00:00",
+          "job": {
+            "company": "Rubrik Job Board",
+            "id": "8399924",
+            "location": "Sao Paulo, Brazil",
+            "posted_at": "2026-12-30T08:50:42-05:00",
+            "source": "greenhouse",
+            "title": "Channel Development Manager - LatAm",
+            "updated_at": "2026-12-30T08:50:42-05:00",
+            "url": "https://www.rubrik.com/company/careers/departments/job.8399924?gh_jid=8399924"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:rubrik:8399924"
         },
         "8401372": {
           "alerted": true,
@@ -457013,6 +457450,25 @@
           "score": 0,
           "tohuman_future": true,
           "tohuman_key": "greenhouse:sofi:8244906003"
+        },
+        "8244919003": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-30T17:38:25+00:00",
+          "job": {
+            "company": "SoFi",
+            "id": "8244919003",
+            "location": "WA - Seattle; UT - Cottonwood Heights; CA - San Francisco; NY - New York City; TX - Frisco ",
+            "posted_at": "2026-12-30T09:39:27-05:00",
+            "source": "greenhouse",
+            "title": "Staff Cryptography Engineer",
+            "updated_at": "2026-12-30T09:39:27-05:00",
+            "url": "https://sofi.com/careers/job/8244919003?gh_jid=8244919003"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:sofi:8244919003"
         }
       },
       "started_at": "2026-11-04T04:15:02+00:00"
@@ -549454,6 +549910,25 @@
           "score": 0,
           "tohuman_future": true,
           "tohuman_key": "greenhouse:spacex:9003106002"
+        },
+        "9003608002": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-30T17:38:25+00:00",
+          "job": {
+            "company": "SpaceX",
+            "id": "9003608002",
+            "location": "Bastrop, TX",
+            "posted_at": "2026-12-30T09:45:28-05:00",
+            "source": "greenhouse",
+            "title": "Sr. Software Engineer (Starlink Regulatory) ",
+            "updated_at": "2026-12-30T09:45:28-05:00",
+            "url": "https://boards.greenhouse.io/spacex/jobs/9003608002?gh_jid=9003608002"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:spacex:9003608002"
         }
       },
       "started_at": "2026-11-04T04:15:02+00:00"
@@ -602194,6 +602669,25 @@
           "score": 0,
           "tohuman_future": true,
           "tohuman_key": "greenhouse:veracode:8987612002"
+        },
+        "8993781002": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-30T17:38:25+00:00",
+          "job": {
+            "company": "Veracode",
+            "id": "8993781002",
+            "location": "Burlington, MA OR US Remote",
+            "posted_at": "2026-12-30T09:57:30-05:00",
+            "source": "greenhouse",
+            "title": "Senior Principal Channel Account Manager",
+            "updated_at": "2026-12-30T09:58:00-05:00",
+            "url": "https://www.veracode.com/career/job?gh_jid=8993781002"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:veracode:8993781002"
         }
       },
       "started_at": "2026-11-04T04:15:02+00:00"
@@ -688344,6 +688838,25 @@
           "letter_sent": true,
           "score": 0
         },
+        "/job/Laurel-MD/Part-Time-Branch-Ambassador---Laurel-Shopping-Center_R1008202-1": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-30T17:38:25+00:00",
+          "job": {
+            "company": "Capital One",
+            "employment_type": "",
+            "id": "/job/Laurel-MD/Part-Time-Branch-Ambassador---Laurel-Shopping-Center_R1008202-1",
+            "location": "Laurel, MD",
+            "posted_at": "",
+            "source": "workday",
+            "title": "Part Time Branch Ambassador - Laurel Shopping Center",
+            "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Laurel-MD/Part-Time-Branch-Ambassador---Laurel-Shopping-Center_R1008202-1"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "workday:capitalone.wd12.Capital_One:/job/Laurel-MD/Part-Time-Branch-Ambassador---Laurel-Shopping-Center_R1008202-1"
+        },
         "/job/Leesburg-VA/Full-Time-Branch-Ambassador---Leesburg_R1006284": {
           "alerted": true,
           "category": "Low priority",
@@ -709164,6 +709677,25 @@
           "letter_sent": true,
           "score": 0
         },
+        "/job/McLean-VA/Senior-Data-Analyst--Commercial-Bank_R1007553-1": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-30T17:38:25+00:00",
+          "job": {
+            "company": "Capital One",
+            "employment_type": "",
+            "id": "/job/McLean-VA/Senior-Data-Analyst--Commercial-Bank_R1007553-1",
+            "location": "McLean, VA",
+            "posted_at": "",
+            "source": "workday",
+            "title": "Senior Data Analyst -Commercial Bank",
+            "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Senior-Data-Analyst--Commercial-Bank_R1007553-1"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "workday:capitalone.wd12.Capital_One:/job/McLean-VA/Senior-Data-Analyst--Commercial-Bank_R1007553-1"
+        },
         "/job/McLean-VA/Senior-Data-Analyst_R1004617-1": {
           "alerted": true,
           "category": "Low priority",
@@ -710162,6 +710694,25 @@
           },
           "letter_sent": true,
           "score": 0
+        },
+        "/job/McLean-VA/Senior-Manager--Data-Analysis--Commercial-Banking-_R1007555-1": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-30T17:38:25+00:00",
+          "job": {
+            "company": "Capital One",
+            "employment_type": "",
+            "id": "/job/McLean-VA/Senior-Manager--Data-Analysis--Commercial-Banking-_R1007555-1",
+            "location": "McLean, VA",
+            "posted_at": "",
+            "source": "workday",
+            "title": "Senior Manager, Data Analysis (Commercial Banking)",
+            "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Senior-Manager--Data-Analysis--Commercial-Banking-_R1007555-1"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "workday:capitalone.wd12.Capital_One:/job/McLean-VA/Senior-Manager--Data-Analysis--Commercial-Banking-_R1007555-1"
         },
         "/job/McLean-VA/Senior-Manager--Data-Analysis_R1002197-1": {
           "alerted": true,
