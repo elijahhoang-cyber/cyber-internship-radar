@@ -273215,6 +273215,25 @@
           "letter_sent": true,
           "score": 0
         },
+        "6116456004": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-31T11:19:20+00:00",
+          "job": {
+            "company": "Grafana Labs",
+            "id": "6116456004",
+            "location": "Netherlands (Remote)",
+            "posted_at": "2026-12-31T04:32:15-05:00",
+            "source": "greenhouse",
+            "title": "Commercial Account Executive, Acquisition | Remote | Netherlands",
+            "updated_at": "2026-12-31T04:32:15-05:00",
+            "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6116456004"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:grafanalabs:6116456004"
+        },
         "6116462004": {
           "alerted": true,
           "category": "Low priority",
@@ -684712,6 +684731,36 @@
           "score": 0,
           "tohuman_future": true,
           "tohuman_key": "usajobs:federal:898152100"
+        },
+        "898287600": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-31T11:19:20+00:00",
+          "job": {
+            "closes_at": "2027-01-07T23:59:59.9970",
+            "company": "Naval Air Systems Command",
+            "employment_type": "",
+            "hiring_paths": [
+              "fed-transition",
+              "disability",
+              "fed-internal-search",
+              "land",
+              "mspouse",
+              "special-authorities",
+              "vet"
+            ],
+            "id": "898287600",
+            "intern_type": false,
+            "location": "Patuxent River, Maryland",
+            "posted_at": "2026-12-31T00:00:00.0000",
+            "source": "usajobs",
+            "title": "INTERDISCIPLINARY ENGINEER/ SCIENTIST",
+            "url": "https://www.usajobs.gov:443/job/898287600"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "usajobs:federal:898287600"
         }
       },
       "started_at": "2026-11-04T04:38:10+00:00"
