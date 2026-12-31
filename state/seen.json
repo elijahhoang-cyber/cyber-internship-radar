@@ -59833,6 +59833,25 @@
           "tohuman_future": true,
           "tohuman_key": "ashby:perplexity:0205dea3-f7dd-4f16-81a0-34538b8390c8"
         },
+        "02f2a323-29f1-4b87-a27f-50f809e61f89": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-31T18:52:43+00:00",
+          "job": {
+            "company": "perplexity",
+            "id": "02f2a323-29f1-4b87-a27f-50f809e61f89",
+            "intern_type": false,
+            "location": "New York City",
+            "posted_at": "2026-12-31T18:16:27.265+00:00",
+            "source": "ashby",
+            "title": "Commercial Account Manager",
+            "url": "https://jobs.ashbyhq.com/Perplexity/02f2a323-29f1-4b87-a27f-50f809e61f89"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "ashby:perplexity:02f2a323-29f1-4b87-a27f-50f809e61f89"
+        },
         "043d6a58-87a1-4e3c-bf47-4dc351b94cf4": {
           "alerted": true,
           "category": "Low priority",
@@ -60440,6 +60459,25 @@
           },
           "letter_sent": true,
           "score": 0
+        },
+        "2d9bdfe6-7dba-4888-a3ce-21b00b5b82de": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-31T18:52:43+00:00",
+          "job": {
+            "company": "perplexity",
+            "id": "2d9bdfe6-7dba-4888-a3ce-21b00b5b82de",
+            "intern_type": false,
+            "location": "New York City",
+            "posted_at": "2026-12-31T18:18:00.793+00:00",
+            "source": "ashby",
+            "title": "Enterprise Account Manager",
+            "url": "https://jobs.ashbyhq.com/Perplexity/2d9bdfe6-7dba-4888-a3ce-21b00b5b82de"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "ashby:perplexity:2d9bdfe6-7dba-4888-a3ce-21b00b5b82de"
         },
         "2df92d4a-48eb-422f-af9c-4a963fd6135c": {
           "alerted": true,
@@ -61359,6 +61397,25 @@
           },
           "letter_sent": true,
           "score": 0
+        },
+        "72c3d982-2a58-4ef0-8d1b-d9cbcb7f6539": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-31T18:52:43+00:00",
+          "job": {
+            "company": "perplexity",
+            "id": "72c3d982-2a58-4ef0-8d1b-d9cbcb7f6539",
+            "intern_type": false,
+            "location": "New York City",
+            "posted_at": "2026-12-31T18:19:10.269+00:00",
+            "source": "ashby",
+            "title": "Regional Sales Director, Enterprise Expansion",
+            "url": "https://jobs.ashbyhq.com/Perplexity/72c3d982-2a58-4ef0-8d1b-d9cbcb7f6539"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "ashby:perplexity:72c3d982-2a58-4ef0-8d1b-d9cbcb7f6539"
         },
         "72fffe1a-8425-451a-a630-8671eb2a4a3a": {
           "alerted": true,
@@ -123146,6 +123203,25 @@
           "tohuman_future": true,
           "tohuman_key": "greenhouse:block:5506113008"
         },
+        "5507709008": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-31T18:52:43+00:00",
+          "job": {
+            "company": "Block",
+            "id": "5507709008",
+            "location": "Bay Area, CA, United States of America",
+            "posted_at": "2026-12-31T09:07:06-05:00",
+            "source": "greenhouse",
+            "title": "Designer",
+            "updated_at": "2026-12-31T09:07:06-05:00",
+            "url": "http://block.xyz/careers/jobs/5507709008?gh_jid=5507709008"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:block:5507709008"
+        },
         "5508143008": {
           "alerted": true,
           "category": "Low priority",
@@ -183420,6 +183496,82 @@
           "score": 0,
           "tohuman_future": true,
           "tohuman_key": "greenhouse:coreweave:4739270006"
+        },
+        "4739273006": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-31T18:52:43+00:00",
+          "job": {
+            "company": "CoreWeave",
+            "id": "4739273006",
+            "location": "New York, NY",
+            "posted_at": "2026-12-31T10:06:36-05:00",
+            "source": "greenhouse",
+            "title": "Manager, Treasury",
+            "updated_at": "2026-12-31T10:06:36-05:00",
+            "url": "https://coreweave.com/careers/job?4739273006&board=coreweave&gh_jid=4739273006"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:coreweave:4739273006"
+        },
+        "4739368006": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-31T18:52:43+00:00",
+          "job": {
+            "company": "CoreWeave",
+            "id": "4739368006",
+            "location": "San Francisco, CA",
+            "posted_at": "2026-12-31T11:43:26-05:00",
+            "source": "greenhouse",
+            "title": "Director - Partner Program",
+            "updated_at": "2026-12-31T11:43:26-05:00",
+            "url": "https://coreweave.com/careers/job?4739368006&board=coreweave&gh_jid=4739368006"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:coreweave:4739368006"
+        },
+        "4739370006": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-31T18:52:43+00:00",
+          "job": {
+            "company": "CoreWeave",
+            "id": "4739370006",
+            "location": "San Francisco, CA",
+            "posted_at": "2026-12-31T11:42:54-05:00",
+            "source": "greenhouse",
+            "title": "Revenue Operations Manager",
+            "updated_at": "2026-12-31T13:09:03-05:00",
+            "url": "https://coreweave.com/careers/job?4739370006&board=coreweave&gh_jid=4739370006"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:coreweave:4739370006"
+        },
+        "4739372006": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-31T18:52:43+00:00",
+          "job": {
+            "company": "CoreWeave",
+            "id": "4739372006",
+            "location": "San Francisco, CA",
+            "posted_at": "2026-12-31T11:42:30-05:00",
+            "source": "greenhouse",
+            "title": "Sales Development Representative - SFO",
+            "updated_at": "2026-12-31T11:42:30-05:00",
+            "url": "https://coreweave.com/careers/job?4739372006&board=coreweave&gh_jid=4739372006"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:coreweave:4739372006"
         }
       },
       "started_at": "2026-11-04T04:15:02+00:00"
@@ -208632,6 +208784,25 @@
           "score": 0,
           "tohuman_future": true,
           "tohuman_key": "greenhouse:databricks:8980004002"
+        },
+        "8980038002": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-31T18:52:43+00:00",
+          "job": {
+            "company": "Databricks",
+            "id": "8980038002",
+            "location": "Bellevue, Washington; Mountain View, California; San Francisco, California; Seattle, Washington",
+            "posted_at": "2026-12-31T13:52:20-05:00",
+            "source": "greenhouse",
+            "title": "Revenue Operations Manager",
+            "updated_at": "2026-12-31T13:52:20-05:00",
+            "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8980038002"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:databricks:8980038002"
         },
         "8980040002": {
           "alerted": true,
@@ -308012,6 +308183,25 @@
           "score": 0,
           "tohuman_future": true,
           "tohuman_key": "greenhouse:klaviyo:8242557003"
+        },
+        "8245000003": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-31T18:52:43+00:00",
+          "job": {
+            "company": "Klaviyo",
+            "id": "8245000003",
+            "location": "Boston, MA; Denver, CO; San Francisco, CA",
+            "posted_at": "2026-12-31T11:40:27-05:00",
+            "source": "greenhouse",
+            "title": "Industry Advisor, Retail",
+            "updated_at": "2026-12-31T11:40:27-05:00",
+            "url": "https://www.klaviyo.com/careers/jobs/8245000003?gh_jid=8245000003"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:klaviyo:8245000003"
         }
       },
       "started_at": "2026-11-04T04:15:02+00:00"
@@ -346493,6 +346683,25 @@
           "tohuman_future": true,
           "tohuman_key": "greenhouse:mongodb:8501248"
         },
+        "8506530": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-31T18:52:43+00:00",
+          "job": {
+            "company": "MongoDB",
+            "id": "8506530",
+            "location": "Dublin, Ireland",
+            "posted_at": "2026-12-31T10:45:40-05:00",
+            "source": "greenhouse",
+            "title": "Senior Manager, Strategic Intelligence",
+            "updated_at": "2026-12-31T10:45:40-05:00",
+            "url": "https://www.mongodb.com/careers/job/?gh_jid=8506530"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:mongodb:8506530"
+        },
         "8507403": {
           "alerted": true,
           "category": "Low priority",
@@ -348767,6 +348976,25 @@
           "score": 0,
           "tohuman_future": true,
           "tohuman_key": "greenhouse:neo4j:4739145006"
+        },
+        "4739249006": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-31T18:52:43+00:00",
+          "job": {
+            "company": "Neo4j",
+            "id": "4739249006",
+            "location": "Remote: Southeast US",
+            "posted_at": "2026-12-31T07:48:28-05:00",
+            "source": "greenhouse",
+            "title": "Engagement Manager, Professional Services' US (East)",
+            "updated_at": "2026-12-31T07:48:28-05:00",
+            "url": "https://boards.greenhouse.io/neo4j/jobs/4739249006?gh_jid=4739249006"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:neo4j:4739249006"
         }
       },
       "started_at": "2026-11-04T04:15:02+00:00"
@@ -409065,6 +409293,25 @@
           "tohuman_future": true,
           "tohuman_key": "greenhouse:robinhood:8521264"
         },
+        "8521435": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-31T18:52:43+00:00",
+          "job": {
+            "company": "Robinhood",
+            "id": "8521435",
+            "location": "New York, NY",
+            "posted_at": "2026-12-31T12:04:49-05:00",
+            "source": "greenhouse",
+            "title": "Regional Workplace Operations Manager",
+            "updated_at": "2026-12-31T12:04:49-05:00",
+            "url": "https://boards.greenhouse.io/robinhood/jobs/8521435?t=gh_src=&gh_jid=8521435"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:robinhood:8521435"
+        },
         "8522739": {
           "alerted": true,
           "category": "Low priority",
@@ -435211,6 +435458,25 @@
           "letter_sent": true,
           "score": 0
         },
+        "8114968": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-31T18:52:43+00:00",
+          "job": {
+            "company": "Rubrik Job Board",
+            "id": "8114968",
+            "location": "Austin, TX",
+            "posted_at": "2026-12-31T08:25:22-05:00",
+            "source": "greenhouse",
+            "title": "Account Executive, Identity Sales, Healthcare Central & West",
+            "updated_at": "2026-12-31T08:43:30-05:00",
+            "url": "https://www.rubrik.com/company/careers/departments/job.8114968?gh_jid=8114968"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:rubrik:8114968"
+        },
         "8122039": {
           "alerted": true,
           "category": "Low priority",
@@ -439616,6 +439882,25 @@
           "tohuman_future": true,
           "tohuman_key": "greenhouse:rubrik:8393528"
         },
+        "8393549": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-31T18:52:43+00:00",
+          "job": {
+            "company": "Rubrik Job Board",
+            "id": "8393549",
+            "location": "Chicago, IL",
+            "posted_at": "2026-12-31T08:38:19-05:00",
+            "source": "greenhouse",
+            "title": "Healthcare Account Executive, North Central",
+            "updated_at": "2026-12-31T08:38:19-05:00",
+            "url": "https://www.rubrik.com/company/careers/departments/job.8393549?gh_jid=8393549"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:rubrik:8393549"
+        },
         "8393718": {
           "alerted": true,
           "category": "Low priority",
@@ -439653,6 +439938,25 @@
           "score": 0,
           "tohuman_future": true,
           "tohuman_key": "greenhouse:rubrik:8393753"
+        },
+        "8394027": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-31T18:52:43+00:00",
+          "job": {
+            "company": "Rubrik Job Board",
+            "id": "8394027",
+            "location": "San Francisco, CA",
+            "posted_at": "2026-12-31T08:29:31-05:00",
+            "source": "greenhouse",
+            "title": "Account Executive, Identity Sales",
+            "updated_at": "2026-12-31T08:43:57-05:00",
+            "url": "https://www.rubrik.com/company/careers/departments/job.8394027?gh_jid=8394027"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:rubrik:8394027"
         },
         "8394140": {
           "alerted": true,
@@ -441383,6 +441687,25 @@
           "score": 0,
           "tohuman_future": true,
           "tohuman_key": "greenhouse:rubrik:8494864"
+        },
+        "8496794": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-31T18:52:43+00:00",
+          "job": {
+            "company": "Rubrik Job Board",
+            "id": "8496794",
+            "location": "San Francisco, CA",
+            "posted_at": "2026-12-31T08:41:41-05:00",
+            "source": "greenhouse",
+            "title": "Regional Vice President, Strategics - West",
+            "updated_at": "2026-12-31T08:42:16-05:00",
+            "url": "https://www.rubrik.com/company/careers/departments/job.8496794?gh_jid=8496794"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:rubrik:8496794"
         },
         "8498463": {
           "alerted": true,
@@ -549398,6 +549721,25 @@
           "tohuman_future": true,
           "tohuman_key": "greenhouse:spacex:8998120002"
         },
+        "8998122002": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-31T18:52:43+00:00",
+          "job": {
+            "company": "SpaceX",
+            "id": "8998122002",
+            "location": "Bastrop, TX",
+            "posted_at": "2026-12-31T11:53:50-05:00",
+            "source": "greenhouse",
+            "title": "Environmental Health & Safety Specialist, Construction Safety - Level 4/5",
+            "updated_at": "2026-12-31T11:53:50-05:00",
+            "url": "https://boards.greenhouse.io/spacex/jobs/8998122002?gh_jid=8998122002"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:spacex:8998122002"
+        },
         "8998126002": {
           "alerted": true,
           "category": "Low priority",
@@ -550785,6 +551127,44 @@
           "tohuman_future": true,
           "tohuman_key": "greenhouse:spacex:9002812002"
         },
+        "9002818002": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-31T18:52:43+00:00",
+          "job": {
+            "company": "SpaceX",
+            "id": "9002818002",
+            "location": "Hawthorne, CA",
+            "posted_at": "2026-12-31T11:49:23-05:00",
+            "source": "greenhouse",
+            "title": "Telecoms Infrastructure Counsel, Starlink",
+            "updated_at": "2026-12-31T11:49:23-05:00",
+            "url": "https://boards.greenhouse.io/spacex/jobs/9002818002?gh_jid=9002818002"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:spacex:9002818002"
+        },
+        "9002833002": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-31T18:52:43+00:00",
+          "job": {
+            "company": "SpaceX",
+            "id": "9002833002",
+            "location": "Washington, DC",
+            "posted_at": "2026-12-31T11:49:25-05:00",
+            "source": "greenhouse",
+            "title": "Telecoms Infrastructure Counsel, Starlink",
+            "updated_at": "2026-12-31T11:49:25-05:00",
+            "url": "https://boards.greenhouse.io/spacex/jobs/9002833002?gh_jid=9002833002"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:spacex:9002833002"
+        },
         "9002838002": {
           "alerted": true,
           "category": "Low priority",
@@ -550975,6 +551355,25 @@
           "tohuman_future": true,
           "tohuman_key": "greenhouse:spacex:9003106002"
         },
+        "9003117002": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-31T18:52:43+00:00",
+          "job": {
+            "company": "SpaceX",
+            "id": "9003117002",
+            "location": "Hawthorne, CA",
+            "posted_at": "2026-12-31T11:49:11-05:00",
+            "source": "greenhouse",
+            "title": "HR Business Partner (Corporate)",
+            "updated_at": "2026-12-31T11:49:11-05:00",
+            "url": "https://boards.greenhouse.io/spacex/jobs/9003117002?gh_jid=9003117002"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:spacex:9003117002"
+        },
         "9003545002": {
           "alerted": true,
           "category": "Low priority",
@@ -551031,6 +551430,25 @@
           "score": 0,
           "tohuman_future": true,
           "tohuman_key": "greenhouse:spacex:9003798002"
+        },
+        "9003851002": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-31T18:52:43+00:00",
+          "job": {
+            "company": "SpaceX",
+            "id": "9003851002",
+            "location": "Woodinville, WA",
+            "posted_at": "2026-12-31T13:10:01-05:00",
+            "source": "greenhouse",
+            "title": "Hardware Reliability Specialist (Starlink Aviation)",
+            "updated_at": "2026-12-31T13:10:01-05:00",
+            "url": "https://boards.greenhouse.io/spacex/jobs/9003851002?gh_jid=9003851002"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:spacex:9003851002"
         },
         "9003853002": {
           "alerted": true,
@@ -551107,6 +551525,25 @@
           "score": 0,
           "tohuman_future": true,
           "tohuman_key": "greenhouse:spacex:9003866002"
+        },
+        "9003938002": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-31T18:52:43+00:00",
+          "job": {
+            "company": "SpaceX",
+            "id": "9003938002",
+            "location": "Redmond, WA",
+            "posted_at": "2026-12-31T12:21:20-05:00",
+            "source": "greenhouse",
+            "title": "RF Characterization Engineer (RFIC Engineering)",
+            "updated_at": "2026-12-31T12:21:20-05:00",
+            "url": "https://boards.greenhouse.io/spacex/jobs/9003938002?gh_jid=9003938002"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:spacex:9003938002"
         },
         "9003951002": {
           "alerted": true,
@@ -551430,6 +551867,25 @@
           "score": 0,
           "tohuman_future": true,
           "tohuman_key": "greenhouse:spacex:9004187002"
+        },
+        "9004456002": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-31T18:52:43+00:00",
+          "job": {
+            "company": "SpaceX",
+            "id": "9004456002",
+            "location": "Cape Canaveral, FL",
+            "posted_at": "2026-12-31T11:23:53-05:00",
+            "source": "greenhouse",
+            "title": "Welding Superintendent, Travel",
+            "updated_at": "2026-12-31T11:23:53-05:00",
+            "url": "https://boards.greenhouse.io/spacex/jobs/9004456002?gh_jid=9004456002"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:spacex:9004456002"
         }
       },
       "started_at": "2026-11-04T04:15:02+00:00"
@@ -618261,6 +618717,25 @@
           "tohuman_future": true,
           "tohuman_key": "greenhouse:zoominfo:8995959002"
         },
+        "9001165002": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-31T18:52:43+00:00",
+          "job": {
+            "company": "ZoomInfo Technologies LLC",
+            "id": "9001165002",
+            "location": "Waltham, Massachusetts, United States",
+            "posted_at": "2026-12-31T13:22:36-05:00",
+            "source": "greenhouse",
+            "title": "Mid-Market  Account Executive",
+            "updated_at": "2026-12-31T13:27:36-05:00",
+            "url": "https://www.zoominfo.com/careers?gh_jid=9001165002"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:zoominfo:9001165002"
+        },
         "9003890002": {
           "alerted": true,
           "category": "Low priority",
@@ -629777,6 +630252,25 @@
           "score": 0,
           "tohuman_future": true,
           "tohuman_key": "greenhouse:zscaler:5324348007"
+        },
+        "5324362007": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-31T18:52:43+00:00",
+          "job": {
+            "company": "Zscaler",
+            "id": "5324362007",
+            "location": "Santa Clara, California, USA",
+            "posted_at": "2026-12-31T12:54:41-05:00",
+            "source": "greenhouse",
+            "title": "Sr. Staff Software Development Engineer - API & Cloud Platform ",
+            "updated_at": "2026-12-31T12:54:41-05:00",
+            "url": "https://job-boards.greenhouse.io/zscaler/jobs/5324362007"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:zscaler:5324362007"
         },
         "5324364007": {
           "alerted": true,
