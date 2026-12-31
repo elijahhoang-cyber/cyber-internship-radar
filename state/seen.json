@@ -209240,6 +209240,25 @@
           "score": 0,
           "tohuman_future": true,
           "tohuman_key": "greenhouse:databricks:8999628002"
+        },
+        "9004186002": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-31T03:22:42+00:00",
+          "job": {
+            "company": "Databricks",
+            "id": "9004186002",
+            "location": "Remote - India",
+            "posted_at": "2026-12-30T21:54:37-05:00",
+            "source": "greenhouse",
+            "title": "Manager - FDE (Forward Deployed Engineering)",
+            "updated_at": "2026-12-30T21:54:37-05:00",
+            "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=9004186002"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:databricks:9004186002"
         }
       },
       "started_at": "2026-11-04T04:15:02+00:00"
@@ -264067,6 +264086,44 @@
           "score": 0,
           "tohuman_future": true,
           "tohuman_key": "greenhouse:flexport:8521552"
+        },
+        "8522712": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-31T03:22:42+00:00",
+          "job": {
+            "company": "Flexport",
+            "id": "8522712",
+            "location": "Chicago, Illinois, United States",
+            "posted_at": "2026-12-30T18:01:13-05:00",
+            "source": "greenhouse",
+            "title": "Senior Financial Analyst, North America Sales & Operations Finance",
+            "updated_at": "2026-12-30T18:01:13-05:00",
+            "url": "https://job-boards.greenhouse.io/flexport/jobs/8522712"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:flexport:8522712"
+        },
+        "8522714": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-31T03:22:42+00:00",
+          "job": {
+            "company": "Flexport",
+            "id": "8522714",
+            "location": "Dallas, Texas, United States",
+            "posted_at": "2026-12-30T18:01:15-05:00",
+            "source": "greenhouse",
+            "title": "Senior Financial Analyst, North America Sales & Operations Finance",
+            "updated_at": "2026-12-30T18:01:15-05:00",
+            "url": "https://job-boards.greenhouse.io/flexport/jobs/8522714"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:flexport:8522714"
         }
       },
       "started_at": "2026-11-04T04:15:02+00:00"
@@ -297981,6 +298038,25 @@
           },
           "letter_sent": true,
           "score": 0
+        },
+        "8633246002": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-31T03:22:42+00:00",
+          "job": {
+            "company": "Jane Street",
+            "id": "8633246002",
+            "location": "London, England, United Kingdom",
+            "posted_at": "2026-12-30T20:50:22-05:00",
+            "source": "greenhouse",
+            "title": "Cybersecurity Engineer - Vulnerability Management",
+            "updated_at": "2026-12-30T20:50:22-05:00",
+            "url": "https://www.janestreet.com/join-jane-street/apply/8633246002?gh_jid=8633246002"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:janestreet:8633246002"
         },
         "8635672002": {
           "alerted": true,
@@ -356588,6 +356664,25 @@
           "tohuman_future": true,
           "tohuman_key": "greenhouse:nuro:8439237"
         },
+        "8470421": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-31T03:22:42+00:00",
+          "job": {
+            "company": "Nuro",
+            "id": "8470421",
+            "location": "Mountain View, California (HQ)",
+            "posted_at": "2026-12-30T20:01:39-05:00",
+            "source": "greenhouse",
+            "title": "2027 Summer Intern, Embedded Software Engineer",
+            "updated_at": "2026-12-30T20:01:39-05:00",
+            "url": "https://nuro.ai/careersitem?gh_jid=8470421"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:nuro:8470421"
+        },
         "8470431": {
           "alerted": true,
           "category": "Low priority",
@@ -408950,6 +409045,25 @@
           "score": 0,
           "tohuman_future": true,
           "tohuman_key": "greenhouse:robinhood:8521264"
+        },
+        "8522739": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-31T03:22:42+00:00",
+          "job": {
+            "company": "Robinhood",
+            "id": "8522739",
+            "location": "Denver, CO",
+            "posted_at": "2026-12-30T18:26:48-05:00",
+            "source": "greenhouse",
+            "title": "Customer Experience Representative, Trump Accounts",
+            "updated_at": "2026-12-30T18:41:46-05:00",
+            "url": "https://boards.greenhouse.io/robinhood/jobs/8522739?t=gh_src=&gh_jid=8522739"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:robinhood:8522739"
         }
       },
       "started_at": "2026-11-04T04:15:02+00:00"
@@ -434278,6 +434392,25 @@
           "tohuman_future": true,
           "tohuman_key": "greenhouse:rocketlab:8246841003"
         },
+        "8246867003": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-31T03:22:42+00:00",
+          "job": {
+            "company": "Rocket Lab Corporation",
+            "id": "8246867003",
+            "location": "Long Beach, CA",
+            "posted_at": "2026-12-30T21:40:04-05:00",
+            "source": "greenhouse",
+            "title": "Spacecraft Operations Intern Summer 2027",
+            "updated_at": "2026-12-30T21:40:04-05:00",
+            "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8246867003"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:rocketlab:8246867003"
+        },
         "8246873003": {
           "alerted": true,
           "category": "Low priority",
@@ -438970,6 +439103,25 @@
           "tohuman_future": true,
           "tohuman_key": "greenhouse:rubrik:8382805"
         },
+        "8384265": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-31T03:22:42+00:00",
+          "job": {
+            "company": "Rubrik Job Board",
+            "id": "8384265",
+            "location": "Austin, TX",
+            "posted_at": "2026-12-30T21:05:42-05:00",
+            "source": "greenhouse",
+            "title": "Global Area Vice President, Identity Sales",
+            "updated_at": "2026-12-30T21:06:15-05:00",
+            "url": "https://www.rubrik.com/company/careers/departments/job.8384265?gh_jid=8384265"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:rubrik:8384265"
+        },
         "8384365": {
           "alerted": true,
           "category": "Low priority",
@@ -440149,6 +440301,25 @@
           "tohuman_future": true,
           "tohuman_key": "greenhouse:rubrik:8406183"
         },
+        "8406347": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-31T03:22:42+00:00",
+          "job": {
+            "company": "Rubrik Job Board",
+            "id": "8406347",
+            "location": "Chicago, IL",
+            "posted_at": "2026-12-30T21:01:04-05:00",
+            "source": "greenhouse",
+            "title": "Regional Director, Identity Sales",
+            "updated_at": "2026-12-30T21:01:33-05:00",
+            "url": "https://www.rubrik.com/company/careers/departments/job.8406347?gh_jid=8406347"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:rubrik:8406347"
+        },
         "8406397": {
           "alerted": true,
           "category": "Low priority",
@@ -440661,6 +440832,25 @@
           "score": 0,
           "tohuman_future": true,
           "tohuman_key": "greenhouse:rubrik:8463864"
+        },
+        "8464375": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-31T03:22:42+00:00",
+          "job": {
+            "company": "Rubrik Job Board",
+            "id": "8464375",
+            "location": "Sao Paulo, Brazil",
+            "posted_at": "2026-12-30T21:07:52-05:00",
+            "source": "greenhouse",
+            "title": "Sr. Sales Engineer, LatAm - Brazil",
+            "updated_at": "2026-12-30T21:08:26-05:00",
+            "url": "https://www.rubrik.com/company/careers/departments/job.8464375?gh_jid=8464375"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:rubrik:8464375"
         },
         "8467698": {
           "alerted": true,
@@ -536421,6 +536611,25 @@
           "tohuman_future": true,
           "tohuman_key": "greenhouse:spacex:8973360002"
         },
+        "8973362002": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-31T03:22:42+00:00",
+          "job": {
+            "company": "SpaceX",
+            "id": "8973362002",
+            "location": "Palo Alto, CA",
+            "posted_at": "2026-12-30T19:24:03-05:00",
+            "source": "greenhouse",
+            "title": "Cyber Assurance Analyst - GRC | Third Party Risk Management (TPRM)",
+            "updated_at": "2026-12-30T19:24:03-05:00",
+            "url": "https://boards.greenhouse.io/spacex/jobs/8973362002?gh_jid=8973362002"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:spacex:8973362002"
+        },
         "8973364002": {
           "alerted": true,
           "category": "Low priority",
@@ -548543,6 +548752,25 @@
           "tohuman_future": true,
           "tohuman_key": "greenhouse:spacex:8997873002"
         },
+        "8997875002": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-31T03:22:42+00:00",
+          "job": {
+            "company": "SpaceX",
+            "id": "8997875002",
+            "location": "Bastrop, TX",
+            "posted_at": "2026-12-30T19:22:54-05:00",
+            "source": "greenhouse",
+            "title": "Production Coordinator, Tool & Die",
+            "updated_at": "2026-12-30T19:22:54-05:00",
+            "url": "https://boards.greenhouse.io/spacex/jobs/8997875002?gh_jid=8997875002"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:spacex:8997875002"
+        },
         "8997879002": {
           "alerted": true,
           "category": "Low priority",
@@ -550177,6 +550405,25 @@
           "tohuman_future": true,
           "tohuman_key": "greenhouse:spacex:9001098002"
         },
+        "9001129002": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-31T03:22:42+00:00",
+          "job": {
+            "company": "SpaceX",
+            "id": "9001129002",
+            "location": "Hawthorne, CA",
+            "posted_at": "2026-12-30T18:43:22-05:00",
+            "source": "greenhouse",
+            "title": "Sr. Cyber Assurance Analyst, SOX ",
+            "updated_at": "2026-12-30T18:43:22-05:00",
+            "url": "https://boards.greenhouse.io/spacex/jobs/9001129002?gh_jid=9001129002"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:spacex:9001129002"
+        },
         "9001131002": {
           "alerted": true,
           "category": "Low priority",
@@ -550309,6 +550556,44 @@
           "score": 0,
           "tohuman_future": true,
           "tohuman_key": "greenhouse:spacex:9001199002"
+        },
+        "9001228002": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-31T03:22:42+00:00",
+          "job": {
+            "company": "SpaceX",
+            "id": "9001228002",
+            "location": "Bastrop, TX",
+            "posted_at": "2026-12-30T19:22:13-05:00",
+            "source": "greenhouse",
+            "title": "Sr. PCB Reliability Engineer (Starmind)",
+            "updated_at": "2026-12-30T19:22:13-05:00",
+            "url": "https://boards.greenhouse.io/spacex/jobs/9001228002?gh_jid=9001228002"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:spacex:9001228002"
+        },
+        "9001233002": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-31T03:22:42+00:00",
+          "job": {
+            "company": "SpaceX",
+            "id": "9001233002",
+            "location": "Bastrop, TX",
+            "posted_at": "2026-12-30T19:22:55-05:00",
+            "source": "greenhouse",
+            "title": "Reliability Engineer (Starmind)",
+            "updated_at": "2026-12-30T19:22:55-05:00",
+            "url": "https://boards.greenhouse.io/spacex/jobs/9001233002?gh_jid=9001233002"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:spacex:9001233002"
         },
         "9001240002": {
           "alerted": true,
@@ -550481,6 +550766,44 @@
           "tohuman_future": true,
           "tohuman_key": "greenhouse:spacex:9002812002"
         },
+        "9002838002": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-31T03:22:42+00:00",
+          "job": {
+            "company": "SpaceX",
+            "id": "9002838002",
+            "location": "Hawthorne, CA",
+            "posted_at": "2026-12-30T19:33:46-05:00",
+            "source": "greenhouse",
+            "title": "Food Services Specialist - Restaurants ",
+            "updated_at": "2026-12-30T19:33:46-05:00",
+            "url": "https://boards.greenhouse.io/spacex/jobs/9002838002?gh_jid=9002838002"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:spacex:9002838002"
+        },
+        "9002849002": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-31T03:22:42+00:00",
+          "job": {
+            "company": "SpaceX",
+            "id": "9002849002",
+            "location": "Hawthorne, CA",
+            "posted_at": "2026-12-30T19:33:48-05:00",
+            "source": "greenhouse",
+            "title": "Food Services Specialist - Stocking",
+            "updated_at": "2026-12-30T19:33:48-05:00",
+            "url": "https://boards.greenhouse.io/spacex/jobs/9002849002?gh_jid=9002849002"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:spacex:9002849002"
+        },
         "9003028002": {
           "alerted": true,
           "category": "Low priority",
@@ -550594,6 +550917,25 @@
           "score": 0,
           "tohuman_future": true,
           "tohuman_key": "greenhouse:spacex:9003060002"
+        },
+        "9003100002": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-31T03:22:42+00:00",
+          "job": {
+            "company": "SpaceX",
+            "id": "9003100002",
+            "location": "Redmond, WA",
+            "posted_at": "2026-12-30T20:18:55-05:00",
+            "source": "greenhouse",
+            "title": "Process Safety Engineer, Satellites",
+            "updated_at": "2026-12-30T20:18:55-05:00",
+            "url": "https://boards.greenhouse.io/spacex/jobs/9003100002?gh_jid=9003100002"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:spacex:9003100002"
         },
         "9003106002": {
           "alerted": true,
@@ -550747,6 +551089,44 @@
           "tohuman_future": true,
           "tohuman_key": "greenhouse:spacex:9003866002"
         },
+        "9003951002": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-31T03:22:42+00:00",
+          "job": {
+            "company": "SpaceX",
+            "id": "9003951002",
+            "location": "Redmond, WA",
+            "posted_at": "2026-12-30T18:59:09-05:00",
+            "source": "greenhouse",
+            "title": "Manufacturing Specialist, Components Test",
+            "updated_at": "2026-12-30T18:59:09-05:00",
+            "url": "https://boards.greenhouse.io/spacex/jobs/9003951002?gh_jid=9003951002"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:spacex:9003951002"
+        },
+        "9003982002": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-31T03:22:42+00:00",
+          "job": {
+            "company": "SpaceX",
+            "id": "9003982002",
+            "location": "Redmond, WA",
+            "posted_at": "2026-12-30T19:00:14-05:00",
+            "source": "greenhouse",
+            "title": "Software Engineer, Hardware Test & Automation (Starlink)",
+            "updated_at": "2026-12-30T19:00:14-05:00",
+            "url": "https://boards.greenhouse.io/spacex/jobs/9003982002?gh_jid=9003982002"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:spacex:9003982002"
+        },
         "9004057002": {
           "alerted": true,
           "category": "Low priority",
@@ -550766,6 +551146,25 @@
           "tohuman_future": true,
           "tohuman_key": "greenhouse:spacex:9004057002"
         },
+        "9004073002": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-31T03:22:42+00:00",
+          "job": {
+            "company": "SpaceX",
+            "id": "9004073002",
+            "location": "Hawthorne, CA",
+            "posted_at": "2026-12-30T18:51:39-05:00",
+            "source": "greenhouse",
+            "title": "Tax Analyst",
+            "updated_at": "2026-12-30T18:51:39-05:00",
+            "url": "https://boards.greenhouse.io/spacex/jobs/9004073002?gh_jid=9004073002"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:spacex:9004073002"
+        },
         "9004075002": {
           "alerted": true,
           "category": "Low priority",
@@ -550784,6 +551183,25 @@
           "score": 0,
           "tohuman_future": true,
           "tohuman_key": "greenhouse:spacex:9004075002"
+        },
+        "9004098002": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-31T03:22:42+00:00",
+          "job": {
+            "company": "SpaceX",
+            "id": "9004098002",
+            "location": "Redmond, WA",
+            "posted_at": "2026-12-30T19:23:59-05:00",
+            "source": "greenhouse",
+            "title": "Hardware Reliability Engineer (Starlink)",
+            "updated_at": "2026-12-30T19:23:59-05:00",
+            "url": "https://boards.greenhouse.io/spacex/jobs/9004098002?gh_jid=9004098002"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:spacex:9004098002"
         },
         "9004116002": {
           "alerted": true,
@@ -550822,6 +551240,177 @@
           "score": 0,
           "tohuman_future": true,
           "tohuman_key": "greenhouse:spacex:9004134002"
+        },
+        "9004147002": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-31T03:22:42+00:00",
+          "job": {
+            "company": "SpaceX",
+            "id": "9004147002",
+            "location": "Hawthorne, CA",
+            "posted_at": "2026-12-30T19:15:05-05:00",
+            "source": "greenhouse",
+            "title": "Sr. Tax Analyst",
+            "updated_at": "2026-12-30T19:15:05-05:00",
+            "url": "https://boards.greenhouse.io/spacex/jobs/9004147002?gh_jid=9004147002"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:spacex:9004147002"
+        },
+        "9004152002": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-31T03:22:42+00:00",
+          "job": {
+            "company": "SpaceX",
+            "id": "9004152002",
+            "location": "Palo Alto, CA",
+            "posted_at": "2026-12-30T18:43:24-05:00",
+            "source": "greenhouse",
+            "title": "Sr. Cyber Assurance Analyst, SOX ",
+            "updated_at": "2026-12-30T18:43:24-05:00",
+            "url": "https://boards.greenhouse.io/spacex/jobs/9004152002?gh_jid=9004152002"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:spacex:9004152002"
+        },
+        "9004153002": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-31T03:22:42+00:00",
+          "job": {
+            "company": "SpaceX",
+            "id": "9004153002",
+            "location": "Austin, TX",
+            "posted_at": "2026-12-30T18:43:26-05:00",
+            "source": "greenhouse",
+            "title": "Sr. Cyber Assurance Analyst, SOX ",
+            "updated_at": "2026-12-30T18:43:26-05:00",
+            "url": "https://boards.greenhouse.io/spacex/jobs/9004153002?gh_jid=9004153002"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:spacex:9004153002"
+        },
+        "9004154002": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-31T03:22:42+00:00",
+          "job": {
+            "company": "SpaceX",
+            "id": "9004154002",
+            "location": "Starbase, TX",
+            "posted_at": "2026-12-30T18:43:28-05:00",
+            "source": "greenhouse",
+            "title": "Sr. Cyber Assurance Analyst, SOX ",
+            "updated_at": "2026-12-30T18:43:28-05:00",
+            "url": "https://boards.greenhouse.io/spacex/jobs/9004154002?gh_jid=9004154002"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:spacex:9004154002"
+        },
+        "9004155002": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-31T03:22:42+00:00",
+          "job": {
+            "company": "SpaceX",
+            "id": "9004155002",
+            "location": "Bastrop, TX",
+            "posted_at": "2026-12-30T18:43:30-05:00",
+            "source": "greenhouse",
+            "title": "Sr. Cyber Assurance Analyst, SOX ",
+            "updated_at": "2026-12-30T18:43:30-05:00",
+            "url": "https://boards.greenhouse.io/spacex/jobs/9004155002?gh_jid=9004155002"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:spacex:9004155002"
+        },
+        "9004156002": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-31T03:22:42+00:00",
+          "job": {
+            "company": "SpaceX",
+            "id": "9004156002",
+            "location": "Redmond, WA",
+            "posted_at": "2026-12-30T18:43:33-05:00",
+            "source": "greenhouse",
+            "title": "Sr. Cyber Assurance Analyst, SOX ",
+            "updated_at": "2026-12-30T18:43:33-05:00",
+            "url": "https://boards.greenhouse.io/spacex/jobs/9004156002?gh_jid=9004156002"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:spacex:9004156002"
+        },
+        "9004157002": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-31T03:22:42+00:00",
+          "job": {
+            "company": "SpaceX",
+            "id": "9004157002",
+            "location": "Washington, DC",
+            "posted_at": "2026-12-30T18:43:35-05:00",
+            "source": "greenhouse",
+            "title": "Sr. Cyber Assurance Analyst, SOX ",
+            "updated_at": "2026-12-30T18:43:35-05:00",
+            "url": "https://boards.greenhouse.io/spacex/jobs/9004157002?gh_jid=9004157002"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:spacex:9004157002"
+        },
+        "9004177002": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-31T03:22:42+00:00",
+          "job": {
+            "company": "SpaceX",
+            "id": "9004177002",
+            "location": "Irvine, CA",
+            "posted_at": "2026-12-30T20:00:06-05:00",
+            "source": "greenhouse",
+            "title": "RFIC Layout Designer (Starshield Silicon)",
+            "updated_at": "2026-12-30T20:00:17-05:00",
+            "url": "https://boards.greenhouse.io/spacex/jobs/9004177002?gh_jid=9004177002"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:spacex:9004177002"
+        },
+        "9004187002": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2026-12-31T03:22:42+00:00",
+          "job": {
+            "company": "SpaceX",
+            "id": "9004187002",
+            "location": "Cape Canaveral, FL",
+            "posted_at": "2026-12-30T22:10:11-05:00",
+            "source": "greenhouse",
+            "title": "Travel Combo Welder",
+            "updated_at": "2026-12-30T22:10:11-05:00",
+            "url": "https://boards.greenhouse.io/spacex/jobs/9004187002?gh_jid=9004187002"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:spacex:9004187002"
         }
       },
       "started_at": "2026-11-04T04:15:02+00:00"
