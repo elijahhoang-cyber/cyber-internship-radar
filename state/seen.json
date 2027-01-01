@@ -719806,6 +719806,25 @@
           "letter_sent": true,
           "score": 0
         },
+        "/job/Mexico-City-Mexico/Lead-Software-Engineer---Full-Stack-Engineer_R1008133": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2027-01-01T13:23:00+00:00",
+          "job": {
+            "company": "Capital One",
+            "employment_type": "",
+            "id": "/job/Mexico-City-Mexico/Lead-Software-Engineer---Full-Stack-Engineer_R1008133",
+            "location": "Mexico City, Mexico",
+            "posted_at": "",
+            "source": "workday",
+            "title": "Lead Software Engineer - Full Stack Engineer",
+            "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Mexico-City-Mexico/Lead-Software-Engineer---Full-Stack-Engineer_R1008133"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "workday:capitalone.wd12.Capital_One:/job/Mexico-City-Mexico/Lead-Software-Engineer---Full-Stack-Engineer_R1008133"
+        },
         "/job/Mexico-City-Mexico/Lead-Software-Engineer---Full-Stack-Engineer_R242848": {
           "alerted": true,
           "category": "Low priority",
@@ -720013,6 +720032,25 @@
           "score": 0,
           "tohuman_future": true,
           "tohuman_key": "workday:capitalone.wd12.Capital_One:/job/Mexico-City-Mexico/Senior-Manager--Strategy---Operations_R1007760"
+        },
+        "/job/Mexico-City-Mexico/Senior-Software-Engineer---Full-Stack_R1008131": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2027-01-01T13:23:00+00:00",
+          "job": {
+            "company": "Capital One",
+            "employment_type": "",
+            "id": "/job/Mexico-City-Mexico/Senior-Software-Engineer---Full-Stack_R1008131",
+            "location": "Mexico City, Mexico",
+            "posted_at": "",
+            "source": "workday",
+            "title": "Senior Software Engineer - Full Stack",
+            "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Mexico-City-Mexico/Senior-Software-Engineer---Full-Stack_R1008131"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "workday:capitalone.wd12.Capital_One:/job/Mexico-City-Mexico/Senior-Software-Engineer---Full-Stack_R1008131"
         },
         "/job/Mexico-City-Mexico/Senior-Software-Engineer---Full-Stack_R243129": {
           "alerted": true,
