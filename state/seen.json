@@ -123810,6 +123810,25 @@
           "score": 0,
           "tohuman_future": true,
           "tohuman_key": "greenhouse:block:5521727008"
+        },
+        "5522132008": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2027-01-02T01:48:23+00:00",
+          "job": {
+            "company": "Block",
+            "id": "5522132008",
+            "location": "New York, NY, United States of America",
+            "posted_at": "2027-01-01T19:28:26-05:00",
+            "source": "greenhouse",
+            "title": "Creative Director, Block",
+            "updated_at": "2027-01-01T19:28:26-05:00",
+            "url": "http://block.xyz/careers/jobs/5522132008?gh_jid=5522132008"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:block:5522132008"
         }
       },
       "started_at": "2026-11-04T04:15:02+00:00"
@@ -546642,6 +546661,25 @@
           "score": 0,
           "tohuman_future": true,
           "tohuman_key": "greenhouse:spacex:8990111002"
+        },
+        "8990335002": {
+          "alerted": true,
+          "category": "Low priority",
+          "first_seen": "2027-01-02T01:48:23+00:00",
+          "job": {
+            "company": "SpaceX",
+            "id": "8990335002",
+            "location": "Redmond, WA",
+            "posted_at": "2027-01-01T18:38:53-05:00",
+            "source": "greenhouse",
+            "title": "Sourcing Specialist, Indirect (Starlink)",
+            "updated_at": "2027-01-01T18:38:53-05:00",
+            "url": "https://boards.greenhouse.io/spacex/jobs/8990335002?gh_jid=8990335002"
+          },
+          "letter_sent": true,
+          "score": 0,
+          "tohuman_future": true,
+          "tohuman_key": "greenhouse:spacex:8990335002"
         },
         "8990454002": {
           "alerted": true,
